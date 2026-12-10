@@ -182,13 +182,15 @@ async function bootstrap(): Promise<void> {
     characterStyle = style;
     syncCharStyleControls();
   };
-  detective.loadSpriteAtlas('/characters/detective_25d').then((ok) => {
+  const spriteLoadPromise = detective.loadSpriteAtlas('/characters/detective_25d').then((ok) => {
     if (ok) {
+      characterStyle = '25d_sprite';
       syncCharStyleControls();
     } else {
       characterStyle = '3d_block';
       syncCharStyleControls();
     }
+    return ok;
   });
 
   // Character lighting synced with T16 relighting
@@ -1138,7 +1140,7 @@ async function bootstrap(): Promise<void> {
     }
   );
 
-  // For non-detective_office T18 scenes, land directly in Technical Sandbox cleanly
+  // For non-detective_office T18 scenes, land in clean full-viewport Game Preview (2.5D playable, debug UI hidden by default)
   if (!isMainGameScene) {
     gameMode.setAppMode('sandbox');
     detective.teleport(spawnSnap.x, spawnSnap.z, 0.22);
@@ -1153,9 +1155,12 @@ async function bootstrap(): Promise<void> {
       return;
     }
     if (e.key === 'Tab') {
-      if (!isMainGameScene) return;
       e.preventDefault();
-      gameMode.setAppMode(gameMode.getAppMode() === 'game' ? 'sandbox' : 'game');
+      if (!isMainGameScene) {
+        setGamePreview(!gamePreview);
+      } else {
+        gameMode.setAppMode(gameMode.getAppMode() === 'game' ? 'sandbox' : 'game');
+      }
     } else if (e.key === 'h' || e.key === 'H') {
       if (gameMode.getAppMode() === 'game') {
         gameMode.setAppMode('sandbox');
@@ -1765,6 +1770,13 @@ async function bootstrap(): Promise<void> {
   syncRelightingControls();
   syncCameraControls();
   syncPhase4Controls();
+  if (!isMainGameScene) {
+    setGamePreview(true);
+  }
+
+  // Ensure 2.5D detective sprite atlas is ready before revealing the scene (eliminates 3D block flash on load)
+  loadingText.textContent = 'Loading 2.5D detective sprite...';
+  await spriteLoadPromise;
 
   // Hide loading overlay
   loadingOverlay.classList.add('done');
@@ -1935,9 +1947,10 @@ async function bootstrap(): Promise<void> {
 
       const isBasePose = applyCameraRig();
 
-      // Update Detective & Path visualization (hide debug path ribbon in Game Mode)
+      // Update Detective & Path visualization (hide debug path ribbon in Game Mode or clean Game Preview)
       detective.update(dt, camera);
-      debugOverlays.setPath(gameMode.getAppMode() === 'sandbox' ? detective.getRemainingWaypoints() : []);
+      const showDebugPath = gameMode.getAppMode() === 'sandbox' && !gamePreview;
+      debugOverlays.setPath(showDebugPath ? detective.getRemainingWaypoints() : []);
 
       // Update Room Backdrop uniforms & renderer selection
       roomBackdrop.update(camera, elapsedSec, isBasePose, detective.getWorldZ());
