@@ -190,12 +190,43 @@ def build_cam_to_world_frame(n_floor_cam: np.ndarray, cam_height_m: float) -> di
     }
 
 
+def fit_plane_ransac(
+    pts: np.ndarray,
+    inlier_thresh: float = 0.08,
+    iters: int = 80,
+) -> tuple[np.ndarray, float, float]:
+    """Robust 3-point RANSAC plane fit + SVD refit on inliers (rejects window/doorframe outliers)."""
+    n = len(pts)
+    if n < 24:
+        return fit_plane_svd(pts)
+    rng = np.random.default_rng(123)
+    best_inliers = None
+    best_cnt = -1
+    for _ in range(iters):
+        idx = rng.choice(n, 3, replace=False)
+        p0, p1, p2 = pts[idx[0]], pts[idx[1]], pts[idx[2]]
+        v = np.cross(p1 - p0, p2 - p0)
+        vn = float(np.linalg.norm(v))
+        if vn < 1e-5:
+            continue
+        nv = v / vn
+        inl = np.abs((pts - p0) @ nv) < inlier_thresh
+        cnt = int(inl.sum())
+        if cnt > best_cnt:
+            best_cnt = cnt
+            best_inliers = inl
+    if best_inliers is None or best_cnt < 12:
+        return fit_plane_svd(pts)
+    return fit_plane_svd(pts[best_inliers])
+
+
 def calibrate_camera(
     depth_m: np.ndarray,
     normals_opengl: np.ndarray,
     walkable_mask: np.ndarray,
     semantic_floor_mask: np.ndarray | None,
     semantic_wall_mask: np.ndarray | None = None,
+    seatable_mask: np.ndarray | None = None,
 ) -> tuple[dict[str, float], dict[str, Any], dict[str, Any]]:
     """
     Sweep vertical FOV and compare optical_axis_z vs euclidean_ray conventions
@@ -225,6 +256,7 @@ def calibrate_camera(
 
     # Optional Manhattan wall samples (supports BOTH 2-wall corner rooms AND 3-wall straight-on rooms!)
     wall_planes: dict[str, tuple[np.ndarray, np.ndarray, np.ndarray]] = {}
+    wall_t07_normals: dict[str, np.ndarray] = {}
     if semantic_wall_mask is not None:
         wall_valid = semantic_wall_mask & np.isfinite(depth_m) & (depth_m > 1.0) & (depth_m < 11.0)
         wall_masks = {
@@ -241,19 +273,31 @@ def calibrate_camera(
                     sy[si].astype(np.float64),
                     depth_m[sy[si], sx[si]].astype(np.float64),
                 )
+                nt = np.median(normals_opengl[sy[si], sx[si]], axis=0).astype(np.float64)
+                wall_t07_normals[wkey] = nt / (np.linalg.norm(nt) + 1e-8)
     has_manhattan_walls = (
         ("L" in wall_planes and "R" in wall_planes)
         or ("B" in wall_planes and ("L" in wall_planes or "R" in wall_planes))
     )
     # Check if L and R are opposite parallel walls (3-wall view) vs perpendicular corner (2-wall view) using T07 normals!
     lr_are_parallel = False
-    if "L" in wall_planes and "R" in wall_planes:
-        nL_t07 = np.median(normals_opengl[wall_planes["L"][1].astype(int), wall_planes["L"][0].astype(int)], axis=0)
-        nR_t07 = np.median(normals_opengl[wall_planes["R"][1].astype(int), wall_planes["R"][0].astype(int)], axis=0)
-        nL_t07 /= np.linalg.norm(nL_t07) + 1e-8
-        nR_t07 /= np.linalg.norm(nR_t07) + 1e-8
-        t07_lr_deg = float(math.degrees(math.acos(np.clip(np.dot(nL_t07, nR_t07), -1.0, 1.0))))
+    if "L" in wall_t07_normals and "R" in wall_t07_normals:
+        t07_lr_deg = float(math.degrees(math.acos(np.clip(np.dot(wall_t07_normals["L"], wall_t07_normals["R"]), -1.0, 1.0))))
         lr_are_parallel = t07_lr_deg > 130.0
+
+    # Optional T05 seatable_surfaces samples for ergonomic human-scale disambiguation
+    # (chairs/sofas/beds worldwide sit ~0.44-0.46m off the floor; breaks 1-point perspective FOV flatness)
+    seat_samples = None
+    if seatable_mask is not None:
+        valid_seat = seatable_mask & np.isfinite(depth_m) & (depth_m > 0.5) & (depth_m < 10.0)
+        if valid_seat.sum() >= 500:
+            sy, sx = np.nonzero(valid_seat)
+            si = rng.choice(len(sx), size=min(4000, len(sx)), replace=False)
+            seat_samples = (
+                sx[si].astype(np.float64),
+                sy[si].astype(np.float64),
+                depth_m[sy[si], sx[si]].astype(np.float64),
+            )
 
     # T07 median floor normal in OpenGL camera space
     n_floor_samples = normals_opengl[ys_s.astype(int), xs_s.astype(int)]
@@ -280,13 +324,17 @@ def calibrate_camera(
             lf_angle_deg = None
             rf_angle_deg = None
             manhattan_err_deg = 0.0
+            t07_wall_err_deg = 0.0
             if has_manhattan_walls:
                 fitted_w: dict[str, np.ndarray] = {}
+                t07_w_errs = []
                 for wkey, (wx, wy, wd) in wall_planes.items():
-                    nw, _, _ = fit_plane_svd(backproject_points(wx, wy, wd, intr, convention=conv))
-                    if nw[2] < 0:
+                    nw, _, _ = fit_plane_ransac(backproject_points(wx, wy, wd, intr, convention=conv))
+                    if np.dot(nw, wall_t07_normals[wkey]) < 0:
                         nw = -nw
                     fitted_w[wkey] = nw
+                    t07_w_errs.append(float(math.degrees(math.acos(np.clip(np.dot(nw, wall_t07_normals[wkey]), -1.0, 1.0)))))
+                t07_wall_err_deg = float(np.mean(t07_w_errs)) if t07_w_errs else 0.0
 
                 err_terms = []
                 if "L" in fitted_w:
@@ -296,17 +344,17 @@ def calibrate_camera(
                     rf_angle_deg = float(math.degrees(math.acos(np.clip(abs(np.dot(fitted_w["R"], n_fit)), 0.0, 1.0))))
                     err_terms.append(abs(rf_angle_deg - 90.0))
                 if "L" in fitted_w and "R" in fitted_w and not lr_are_parallel:
-                    walls_angle_deg = float(math.degrees(math.acos(np.clip(np.dot(fitted_w["L"], fitted_w["R"]), -1.0, 1.0))))
+                    walls_angle_deg = float(math.degrees(math.acos(np.clip(abs(np.dot(fitted_w["L"], fitted_w["R"])), 0.0, 1.0))))
                     err_terms.append(abs(walls_angle_deg - 90.0))
                 elif "B" in fitted_w:
                     bf_deg = float(math.degrees(math.acos(np.clip(abs(np.dot(fitted_w["B"], n_fit)), 0.0, 1.0))))
                     err_terms.append(abs(bf_deg - 90.0))
                     if "L" in fitted_w:
-                        bl_deg = float(math.degrees(math.acos(np.clip(np.dot(fitted_w["B"], fitted_w["L"]), -1.0, 1.0))))
+                        bl_deg = float(math.degrees(math.acos(np.clip(abs(np.dot(fitted_w["B"], fitted_w["L"])), 0.0, 1.0))))
                         walls_angle_deg = bl_deg
                         err_terms.append(abs(bl_deg - 90.0))
                     if "R" in fitted_w:
-                        br_deg = float(math.degrees(math.acos(np.clip(np.dot(fitted_w["B"], fitted_w["R"]), -1.0, 1.0))))
+                        br_deg = float(math.degrees(math.acos(np.clip(abs(np.dot(fitted_w["B"], fitted_w["R"])), 0.0, 1.0))))
                         walls_angle_deg = br_deg if walls_angle_deg is None else 0.5 * (walls_angle_deg + br_deg)
                         err_terms.append(abs(br_deg - 90.0))
                 manhattan_err_deg = float(sum(err_terms))
@@ -317,12 +365,28 @@ def calibrate_camera(
             elif cam_h > 2.2:
                 height_penalty = (cam_h - 2.2) * 0.5
 
+            # Ergonomic seat-height prior (~0.45m) to resolve 1-point perspective FOV flatness without hardcoding
+            seat_height_err = 0.0
+            if seat_samples is not None:
+                s_pts = backproject_points(seat_samples[0], seat_samples[1], seat_samples[2], intr, convention=conv)
+                # Signed height above floor plane: n_fit · p + d_fit
+                s_heights = s_pts @ n_fit + d_fit
+                seat_med_m = float(np.median(s_heights))
+                seat_height_err = abs(seat_med_m - 0.45)
+
             # Scale-invariant relative floor flatness (prevents small-FOV shrinkage bias AND rejects curved euclidean_ray)
             rel_rms = rms / max(cam_h, 0.5)
             if has_manhattan_walls:
-                score = rel_rms * 30.0 + 0.04 * manhattan_err_deg + 0.015 * ang_err_deg + height_penalty
+                score = (
+                    rel_rms * 30.0
+                    + 0.04 * manhattan_err_deg
+                    + 0.015 * ang_err_deg
+                    + 0.02 * t07_wall_err_deg
+                    + 2.5 * seat_height_err
+                    + height_penalty
+                )
             else:
-                score = rel_rms * 30.0 + 0.04 * ang_err_deg + height_penalty
+                score = rel_rms * 30.0 + 0.04 * ang_err_deg + 2.5 * seat_height_err + height_penalty
 
             entry = {
                 "convention": conv,
@@ -563,10 +627,15 @@ def compile_scene(scene_id: str, char_radius_m: float = 0.20, cell_size_m: float
         with open(optional_labels_path) as f:
             optional_labels = json.load(f)
 
-    # 2. Camera Calibration (optical_axis_z vs euclidean_ray + Manhattan FOV sweep)
+    # 2. Camera Calibration (optical_axis_z vs euclidean_ray + Manhattan FOV sweep + ergonomic seat scale prior)
     walkable_ai = reasoning_masks["walkable_floor"]
     intr, pose, calib_diag = calibrate_camera(
-        depth_m, normals_opengl, walkable_ai, sem_floor_mask, sem_wall_mask
+        depth_m,
+        normals_opengl,
+        walkable_ai,
+        sem_floor_mask,
+        sem_wall_mask,
+        reasoning_masks.get("seatable_surfaces"),
     )
     R_c2w = np.array(pose["R_cam_to_world"], dtype=np.float64)
     cam_pos = np.array(pose["position"], dtype=np.float64)

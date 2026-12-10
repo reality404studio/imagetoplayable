@@ -788,7 +788,7 @@ export class DetectiveCharacter {
       this.spriteMesh.geometry = newGeo;
       this.castShadowMesh.geometry.dispose();
       this.castShadowMesh.geometry = newGeo.clone();
-      this.castShadowMat.uniforms.uCharHeightM.value = manifest.world_height_m ?? 1.65;
+      this.castShadowMat.uniforms.uCharHeightM.value = manifest.world_height_m ?? 1.63;
 
       this.spriteReady = true;
       this.applySpriteFrame('idle_S.png', false, 0, 1);

@@ -1,9 +1,9 @@
 {
   "character_id": "detective_25d",
   "character_label": "Protagonist (2.5D NB3 + Omni 20f Volumetric Sprite)",
-  "world_height_m": 1.65,
+  "world_height_m": 1.63,
   "stand_height_px": 460,
-  "plane_height_m": 1.8365,
+  "plane_height_m": 1.8143,
   "frame_size": [
     384,
     512
