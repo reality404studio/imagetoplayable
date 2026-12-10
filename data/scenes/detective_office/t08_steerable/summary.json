@@ -1,0 +1,63 @@
+{
+  "task": "T08_Steerable_Perception",
+  "experiments": {
+    "window_glass_depth": {
+      "glass_first_surface": {
+        "prompt": "[TASK: MONOCULAR_METRIC_DEPTH] Produce a metric depth visualization for this image using strictly this continuous rainbow color gradient in meters (do not use any other colormap): black at 0m, dark red at 0.38m, red at 0.80m, orange at 1.28m, yellow at 1.83m, yellow-green at 2.47m, green at 3.23m, aquamarine at 4.14m, cyan at 5.28m, sky blue at 6.73m, blue at 8.71m, violet at 11.6m, magenta at 16.5m, pink at 27.4m, pale pink at 50m, and white at infinity. Along receding ground planes, start at the true physical distance of the bottom image border (~1m on close-ups, ~2m in rooms, ~5-7m cyan/sky blue in street scenes) and blend smoothly without original colors, textures, or shadows. In the case of transparent surfaces (e.g. glass, window), you will predict the depth of the first surface, even if it is transparent.",
+        "window_roi_median_m": 5.521,
+        "window_roi_p90_m": 6.779,
+        "cached": false,
+        "est_cost_usd": 0.044399
+      },
+      "glass_see_through": {
+        "prompt": "[TASK: MONOCULAR_METRIC_DEPTH] Produce a metric depth visualization for this image using strictly this continuous rainbow color gradient in meters (do not use any other colormap): black at 0m, dark red at 0.38m, red at 0.80m, orange at 1.28m, yellow at 1.83m, yellow-green at 2.47m, green at 3.23m, aquamarine at 4.14m, cyan at 5.28m, sky blue at 6.73m, blue at 8.71m, violet at 11.6m, magenta at 16.5m, pink at 27.4m, pale pink at 50m, and white at infinity. Along receding ground planes, start at the true physical distance of the bottom image border (~1m on close-ups, ~2m in rooms, ~5-7m cyan/sky blue in street scenes) and blend smoothly without original colors, textures, or shadows. In the case of transparent surfaces (e.g. glass, window), ignore them. Predict the depth of the scene visible through these transparent objects.",
+        "window_roi_median_m": 6.629,
+        "window_roi_p90_m": 45.961,
+        "cached": false,
+        "est_cost_usd": 0.044108
+      },
+      "median_delta_m": 1.108
+    },
+    "mirror_normals": {
+      "mirror_first_surface": {
+        "prompt": "[TASK: SURFACE_NORMAL_ESTIMATION] Generate a camera-space 3D surface normal map aligned 1:1 with every pixel of this image (+x right, +y up, +z toward viewer; R = (1 - nx)/2 * 255, G = (1 + ny)/2 * 255, B = (1 + nz)/2 * 255): camera-facing (+Z) is light blue (128, 128, 255), left-facing (-X) is pinkish red (255, 128, 128), right-facing (+X) is teal (0, 128, 128), upward-facing (+Y) is light green (128, 255, 128), downward-facing (-Y) is purple (128, 0, 128), tilted up+camera is pale cyan (128, 218, 218), tilted down+camera is indigo-violet (128, 37, 218), tilted left+camera is orchid pink (218, 128, 218), and tilted right+camera is medium blue (37, 128, 218). Preserve flat planes, smooth curved surfaces, thin structures, and sharp orientation boundaries while stripping away all lighting, shadows, and textures. In the case of reflective surfaces (e.g. mirror, water surface), you will predict the surface normals of the first surface, even if it is reflective.",
+        "mirror_roi_mean_normal": [
+          -0.7591,
+          -0.107,
+          0.6422
+        ],
+        "mirror_roi_normal_std": 0.065,
+        "cached": false,
+        "est_cost_usd": 0.056376
+      },
+      "mirror_reflection": {
+        "prompt": "[TASK: SURFACE_NORMAL_ESTIMATION] Generate a camera-space 3D surface normal map aligned 1:1 with every pixel of this image (+x right, +y up, +z toward viewer; R = (1 - nx)/2 * 255, G = (1 + ny)/2 * 255, B = (1 + nz)/2 * 255): camera-facing (+Z) is light blue (128, 128, 255), left-facing (-X) is pinkish red (255, 128, 128), right-facing (+X) is teal (0, 128, 128), upward-facing (+Y) is light green (128, 255, 128), downward-facing (-Y) is purple (128, 0, 128), tilted up+camera is pale cyan (128, 218, 218), tilted down+camera is indigo-violet (128, 37, 218), tilted left+camera is orchid pink (218, 128, 218), and tilted right+camera is medium blue (37, 128, 218). Preserve flat planes, smooth curved surfaces, thin structures, and sharp orientation boundaries while stripping away all lighting, shadows, and textures. In the case of reflections (e.g. through a mirror), you will not predict the surface normal of the mirror surface. You will instead estimate the surface normals of the object through the mirror.",
+        "mirror_roi_mean_normal": [
+          -0.3898,
+          -0.0144,
+          0.9208
+        ],
+        "mirror_roi_normal_std": 0.3342,
+        "cached": false,
+        "est_cost_usd": 0.064357
+      },
+      "mirror_roi_mean_angle_diff_deg": 34.12
+    },
+    "framed_picture_depth": {
+      "painting_flat": {
+        "prompt": "[TASK: MONOCULAR_METRIC_DEPTH] Produce a metric depth visualization for this image using strictly this continuous rainbow color gradient in meters (do not use any other colormap): black at 0m, dark red at 0.38m, red at 0.80m, orange at 1.28m, yellow at 1.83m, yellow-green at 2.47m, green at 3.23m, aquamarine at 4.14m, cyan at 5.28m, sky blue at 6.73m, blue at 8.71m, violet at 11.6m, magenta at 16.5m, pink at 27.4m, pale pink at 50m, and white at infinity. Along receding ground planes, start at the true physical distance of the bottom image border (~1m on close-ups, ~2m in rooms, ~5-7m cyan/sky blue in street scenes) and blend smoothly without original colors, textures, or shadows. Consider the painting as a flat surface.",
+        "frame_roi_median_m": 5.041,
+        "frame_roi_std_m": 0.1102,
+        "cached": false,
+        "est_cost_usd": 0.043034
+      },
+      "painting_3d_scene": {
+        "prompt": "[TASK: MONOCULAR_METRIC_DEPTH] Produce a metric depth visualization for this image using strictly this continuous rainbow color gradient in meters (do not use any other colormap): black at 0m, dark red at 0.38m, red at 0.80m, orange at 1.28m, yellow at 1.83m, yellow-green at 2.47m, green at 3.23m, aquamarine at 4.14m, cyan at 5.28m, sky blue at 6.73m, blue at 8.71m, violet at 11.6m, magenta at 16.5m, pink at 27.4m, pale pink at 50m, and white at infinity. Along receding ground planes, start at the true physical distance of the bottom image border (~1m on close-ups, ~2m in rooms, ~5-7m cyan/sky blue in street scenes) and blend smoothly without original colors, textures, or shadows. You will not consider the painting as a flat surface, estimate the depth of the scene represented in the painting.",
+        "frame_roi_median_m": 4.937,
+        "frame_roi_std_m": 0.0937,
+        "cached": false,
+        "est_cost_usd": 0.044375
+      }
+    }
+  }
+}

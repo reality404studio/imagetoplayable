@@ -1,0 +1,87 @@
+{
+  "task": "T15_Object_State_Changes",
+  "states": {
+    "drawer_open": {
+      "web": "states/state_drawer_open.webp",
+      "raw_web": "states/state_drawer_open_raw.webp",
+      "drift": {
+        "bg_mae_255": 1.333,
+        "bg_psnr_db": 39.22,
+        "target_roi_mae_255": 5.513
+      },
+      "cost_usd": 0.038943,
+      "method": "nb3_image_edit+roi_composite"
+    },
+    "door_open": {
+      "web": "states/state_door_open.webp",
+      "raw_web": "states/state_door_open_raw.webp",
+      "drift": {
+        "bg_mae_255": 1.671,
+        "bg_psnr_db": 36.92,
+        "target_roi_mae_255": 16.879
+      },
+      "cost_usd": 0.040116,
+      "method": "nb3_image_edit+roi_composite"
+    },
+    "photo_backside": {
+      "web": "states/state_photo_backside.png",
+      "alpha": {
+        "mode": "RGBA",
+        "size": [
+          1152,
+          864
+        ],
+        "has_true_transparency": true,
+        "opaque_pct": 32.89,
+        "transparent_pct": 66.84,
+        "semi_edge_pct": 0.26,
+        "content_bbox_xyxy": [
+          273,
+          71,
+          877,
+          793
+        ]
+      },
+      "cost_usd": 0.040331,
+      "method": "nb3_transparent_clue_generation"
+    },
+    "key": {
+      "sprite_web": "states/sprite_key.png",
+      "alpha": {
+        "mode": "RGBA",
+        "size": [
+          1024,
+          1024
+        ],
+        "has_true_transparency": true,
+        "opaque_pct": 12.63,
+        "transparent_pct": 87.1,
+        "semi_edge_pct": 0.27,
+        "content_bbox_xyxy": [
+          196,
+          131,
+          915,
+          830
+        ]
+      },
+      "under_desk_taken_web": "states/state_under_desk_key_taken.webp",
+      "under_desk_drift": {
+        "bg_mae_255": 1.079,
+        "bg_psnr_db": 38.78,
+        "target_roi_mae_255": 0.0
+      },
+      "cost_usd": 0.07853,
+      "method": "nb3_transparent_sprite+nb3_inpaint_removal"
+    },
+    "lamp_off": {
+      "web": "states/state_lamp_off.webp",
+      "global_diff": {
+        "bg_mae_255": 2.568,
+        "bg_psnr_db": 33.85,
+        "target_roi_mae_255": 0.0
+      },
+      "cost_usd": 0.040427,
+      "method": "nb3_global_relight_lamp_off"
+    }
+  }
+}

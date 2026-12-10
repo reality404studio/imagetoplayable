@@ -1,0 +1,389 @@
+{
+  "character_id": "detective_25d",
+  "character_label": "Protagonist (2.5D NB3 + Omni 20f Volumetric Sprite)",
+  "world_height_m": 1.65,
+  "stand_height_px": 460,
+  "plane_height_m": 1.8365,
+  "frame_size": [
+    384,
+    512
+  ],
+  "pivot_uv": [
+    0.5,
+    0.96875
+  ],
+  "depth_max_half_thickness_m": 0.35,
+  "has_pvp_depth": true,
+  "has_pvp_normal": true,
+  "stride_cycle_m": 1.32,
+  "directions": [
+    "S",
+    "SE",
+    "E",
+    "NE",
+    "N"
+  ],
+  "mirror_map": {
+    "SW": "SE",
+    "W": "E",
+    "NW": "NE"
+  },
+  "frame_maps": {
+    "idle_S.png": {
+      "depth": "idle_S_depth.png",
+      "normal": "idle_S_normal.png"
+    },
+    "idle_SE.png": {
+      "depth": "idle_SE_depth.png",
+      "normal": "idle_SE_normal.png"
+    },
+    "idle_E.png": {
+      "depth": "idle_E_depth.png",
+      "normal": "idle_E_normal.png"
+    },
+    "idle_NE.png": {
+      "depth": "idle_NE_depth.png",
+      "normal": "idle_NE_normal.png"
+    },
+    "idle_N.png": {
+      "depth": "idle_N_depth.png",
+      "normal": "idle_N_normal.png"
+    },
+    "walk_S_0.png": {
+      "depth": "walk_S_0_depth.png",
+      "normal": "walk_S_0_normal.png"
+    },
+    "walk_S_1.png": {
+      "depth": "walk_S_1_depth.png",
+      "normal": "walk_S_1_normal.png"
+    },
+    "walk_S_2.png": {
+      "depth": "walk_S_2_depth.png",
+      "normal": "walk_S_2_normal.png"
+    },
+    "walk_S_3.png": {
+      "depth": "walk_S_3_depth.png",
+      "normal": "walk_S_3_normal.png"
+    },
+    "walk_S_4.png": {
+      "depth": "walk_S_4_depth.png",
+      "normal": "walk_S_4_normal.png"
+    },
+    "walk_S_5.png": {
+      "depth": "walk_S_5_depth.png",
+      "normal": "walk_S_5_normal.png"
+    },
+    "walk_SE_0.png": {
+      "depth": "walk_SE_0_depth.png",
+      "normal": "walk_SE_0_normal.png"
+    },
+    "walk_SE_1.png": {
+      "depth": "walk_SE_1_depth.png",
+      "normal": "walk_SE_1_normal.png"
+    },
+    "walk_SE_2.png": {
+      "depth": "walk_SE_2_depth.png",
+      "normal": "walk_SE_2_normal.png"
+    },
+    "walk_SE_3.png": {
+      "depth": "walk_SE_3_depth.png",
+      "normal": "walk_SE_3_normal.png"
+    },
+    "walk_SE_4.png": {
+      "depth": "walk_SE_4_depth.png",
+      "normal": "walk_SE_4_normal.png"
+    },
+    "walk_SE_5.png": {
+      "depth": "walk_SE_5_depth.png",
+      "normal": "walk_SE_5_normal.png"
+    },
+    "walk_E_0.png": {
+      "depth": "walk_E_0_depth.png",
+      "normal": "walk_E_0_normal.png"
+    },
+    "walk_E_1.png": {
+      "depth": "walk_E_1_depth.png",
+      "normal": "walk_E_1_normal.png"
+    },
+    "walk_E_2.png": {
+      "depth": "walk_E_2_depth.png",
+      "normal": "walk_E_2_normal.png"
+    },
+    "walk_E_3.png": {
+      "depth": "walk_E_3_depth.png",
+      "normal": "walk_E_3_normal.png"
+    },
+    "walk_E_4.png": {
+      "depth": "walk_E_4_depth.png",
+      "normal": "walk_E_4_normal.png"
+    },
+    "walk_E_5.png": {
+      "depth": "walk_E_5_depth.png",
+      "normal": "walk_E_5_normal.png"
+    },
+    "walk_NE_0.png": {
+      "depth": "walk_NE_0_depth.png",
+      "normal": "walk_NE_0_normal.png"
+    },
+    "walk_NE_1.png": {
+      "depth": "walk_NE_1_depth.png",
+      "normal": "walk_NE_1_normal.png"
+    },
+    "walk_NE_2.png": {
+      "depth": "walk_NE_2_depth.png",
+      "normal": "walk_NE_2_normal.png"
+    },
+    "walk_NE_3.png": {
+      "depth": "walk_NE_3_depth.png",
+      "normal": "walk_NE_3_normal.png"
+    },
+    "walk_NE_4.png": {
+      "depth": "walk_NE_4_depth.png",
+      "normal": "walk_NE_4_normal.png"
+    },
+    "walk_NE_5.png": {
+      "depth": "walk_NE_5_depth.png",
+      "normal": "walk_NE_5_normal.png"
+    },
+    "walk_N_0.png": {
+      "depth": "walk_N_0_depth.png",
+      "normal": "walk_N_0_normal.png"
+    },
+    "walk_N_1.png": {
+      "depth": "walk_N_1_depth.png",
+      "normal": "walk_N_1_normal.png"
+    },
+    "walk_N_2.png": {
+      "depth": "walk_N_2_depth.png",
+      "normal": "walk_N_2_normal.png"
+    },
+    "walk_N_3.png": {
+      "depth": "walk_N_3_depth.png",
+      "normal": "walk_N_3_normal.png"
+    },
+    "walk_N_4.png": {
+      "depth": "walk_N_4_depth.png",
+      "normal": "walk_N_4_normal.png"
+    },
+    "walk_N_5.png": {
+      "depth": "walk_N_5_depth.png",
+      "normal": "walk_N_5_normal.png"
+    },
+    "sit_sofa_se.png": {
+      "depth": "sit_sofa_se_depth.png",
+      "normal": "sit_sofa_se_normal.png"
+    },
+    "sit_chair_sw.png": {
+      "depth": "sit_chair_sw_depth.png",
+      "normal": "sit_chair_sw_normal.png"
+    }
+  },
+  "animations": {
+    "idle": {
+      "fps": 2,
+      "frames": {
+        "S": [
+          "idle_S.png"
+        ],
+        "SE": [
+          "idle_SE.png"
+        ],
+        "E": [
+          "idle_E.png"
+        ],
+        "NE": [
+          "idle_NE.png"
+        ],
+        "N": [
+          "idle_N.png"
+        ]
+      }
+    },
+    "walk": {
+      "fps": 20,
+      "frames": {
+        "S": [
+          "walk_S_0.png",
+          "walk_S_1.png",
+          "walk_S_2.png",
+          "walk_S_3.png",
+          "walk_S_4.png",
+          "walk_S_5.png"
+        ],
+        "SE": [
+          "walk_SE_0.png",
+          "walk_SE_1.png",
+          "walk_SE_2.png",
+          "walk_SE_3.png",
+          "walk_SE_4.png",
+          "walk_SE_5.png"
+        ],
+        "E": [
+          "walk_E_0.png",
+          "walk_E_1.png",
+          "walk_E_2.png",
+          "walk_E_3.png",
+          "walk_E_4.png",
+          "walk_E_5.png"
+        ],
+        "NE": [
+          "walk_NE_0.png",
+          "walk_NE_1.png",
+          "walk_NE_2.png",
+          "walk_NE_3.png",
+          "walk_NE_4.png",
+          "walk_NE_5.png"
+        ],
+        "N": [
+          "walk_N_0.png",
+          "walk_N_1.png",
+          "walk_N_2.png",
+          "walk_N_3.png",
+          "walk_N_4.png",
+          "walk_N_5.png"
+        ]
+      },
+      "sheets": {
+        "E": {
+          "file": "walk_E_sheet.png",
+          "depth": "walk_E_sheet_depth.png",
+          "normal": "walk_E_sheet_normal.png",
+          "cols": 4,
+          "rows": 5,
+          "count": 20,
+          "cell_size": [
+            288,
+            384
+          ],
+          "loop_diag": {
+            "fps": 24.0,
+            "total_frames": 96,
+            "loop_start": 51,
+            "loop_len_raw": 30,
+            "loop_duration_s": 1.25,
+            "seam_pose_err": 0.00833,
+            "seam_vel_err": 0.00928,
+            "leg_spread_range": 10.0,
+            "score": 0.01293
+          }
+        },
+        "S": {
+          "file": "walk_S_sheet.png",
+          "depth": "walk_S_sheet_depth.png",
+          "normal": "walk_S_sheet_normal.png",
+          "cols": 4,
+          "rows": 5,
+          "count": 20,
+          "cell_size": [
+            288,
+            384
+          ],
+          "loop_diag": {
+            "fps": 24.0,
+            "total_frames": 96,
+            "loop_start": 56,
+            "loop_len_raw": 37,
+            "loop_duration_s": 1.542,
+            "seam_pose_err": 0.00911,
+            "seam_vel_err": 0.00999,
+            "lower_motion": 0.00644,
+            "leg_spread_range": 2.0,
+            "score": 0.01277
+          }
+        },
+        "SE": {
+          "file": "walk_SE_sheet.png",
+          "depth": "walk_SE_sheet_depth.png",
+          "normal": "walk_SE_sheet_normal.png",
+          "cols": 4,
+          "rows": 5,
+          "count": 20,
+          "cell_size": [
+            288,
+            384
+          ],
+          "loop_diag": {
+            "fps": 24.0,
+            "total_frames": 96,
+            "loop_start": 30,
+            "loop_len_raw": 30,
+            "loop_duration_s": 1.25,
+            "seam_pose_err": 0.00768,
+            "seam_vel_err": 0.00829,
+            "leg_spread_range": 10.6,
+            "score": 0.01204
+          }
+        },
+        "NE": {
+          "file": "walk_NE_sheet.png",
+          "depth": "walk_NE_sheet_depth.png",
+          "normal": "walk_NE_sheet_normal.png",
+          "cols": 4,
+          "rows": 5,
+          "count": 20,
+          "cell_size": [
+            288,
+            384
+          ],
+          "loop_diag": {
+            "fps": 24.0,
+            "total_frames": 96,
+            "loop_start": 21,
+            "loop_len_raw": 31,
+            "loop_duration_s": 1.292,
+            "seam_pose_err": 0.0098,
+            "seam_vel_err": 0.01268,
+            "leg_spread_range": 11.25,
+            "score": 0.01536
+          }
+        },
+        "N": {
+          "file": "walk_N_sheet.png",
+          "depth": "walk_N_sheet_depth.png",
+          "normal": "walk_N_sheet_normal.png",
+          "cols": 4,
+          "rows": 5,
+          "count": 20,
+          "cell_size": [
+            288,
+            384
+          ],
+          "loop_diag": {
+            "fps": 24.0,
+            "total_frames": 96,
+            "loop_start": 34,
+            "loop_len_raw": 35,
+            "loop_duration_s": 1.458,
+            "seam_pose_err": 0.00585,
+            "seam_vel_err": 0.00776,
+            "lower_motion": 0.00615,
+            "leg_spread_range": 2.0,
+            "score": 0.00959
+          }
+        }
+      }
+    },
+    "sit_sofa": {
+      "fps": 1,
+      "seat_offset_x_m": 0.14,
+      "seat_offset_y_m": 0.02,
+      "seat_offset_z_m": 0.0,
+      "frames": {
+        "default": [
+          "sit_sofa_se.png"
+        ]
+      }
+    },
+    "sit_chair": {
+      "fps": 1,
+      "seat_offset_x_m": -0.02,
+      "seat_offset_y_m": 0.05,
+      "seat_offset_z_m": 0.16,
+      "frames": {
+        "default": [
+          "sit_chair_sw.png"
+        ]
+      }
+    }
+  }
+}

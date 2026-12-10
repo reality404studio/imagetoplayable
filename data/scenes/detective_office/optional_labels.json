@@ -1,0 +1,22 @@
+{
+  "furn_01": { "display_name": "Leather Sofa", "clue_id": "clue_wake_sofa" },
+  "furn_02": { "display_name": "Detective Desk", "clue_id": "clue_desk" },
+  "furn_03": { "display_name": "Side Table" },
+  "furn_04": { "display_name": "Wall Mirror", "clue_id": "clue_mirror" },
+  "furn_05": { "display_name": "Swivel Chair" },
+  "furn_06": { "display_name": "Bookshelf", "clue_id": "clue_binders" },
+  "furn_07": { "display_name": "Trench Coat", "clue_id": "clue_coat" },
+  "furn_08": { "display_name": "Coat Rack" },
+  "furn_09": { "display_name": "Wall Clock" },
+  "prop_01": { "display_name": "Typewriter", "clue_id": "clue_typewriter" },
+  "prop_02": { "display_name": "Rolled Bandage", "clue_id": "clue_bandage" },
+  "prop_03": { "display_name": "Detective License Certificate", "clue_id": "clue_certificate" },
+  "prop_04": { "display_name": "Green Banker's Lamp" },
+  "prop_05": { "display_name": "Case Folder & Photos", "clue_id": "clue_folder" },
+  "prop_06": { "display_name": "Rotary Telephone", "clue_id": "clue_phone" },
+  "prop_07": { "display_name": "Teacup (Front)", "clue_id": "clue_teacups" },
+  "prop_08": { "display_name": "Teacup (Back)", "clue_id": "clue_teacups" },
+  "prop_09": { "display_name": "Medicine Bottle", "clue_id": "clue_medicine" },
+  "prop_10": { "display_name": "Partially Covered Photograph", "clue_id": "clue_photo" },
+  "prop_11": { "display_name": "Desk Papers" }
+}

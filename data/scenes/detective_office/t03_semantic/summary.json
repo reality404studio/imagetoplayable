@@ -1,0 +1,159 @@
+{
+  "task": "T03_Semantic_Segmentation",
+  "classes": [
+    "floor",
+    "wall",
+    "ceiling",
+    "furniture",
+    "paper and documents",
+    "glass",
+    "metal",
+    "fabric"
+  ],
+  "legend": [
+    {
+      "label": "floor",
+      "color": [
+        255,
+        0,
+        0
+      ]
+    },
+    {
+      "label": "wall",
+      "color": [
+        128,
+        255,
+        255
+      ]
+    },
+    {
+      "label": "ceiling",
+      "color": [
+        255,
+        255,
+        0
+      ]
+    },
+    {
+      "label": "furniture",
+      "color": [
+        255,
+        0,
+        255
+      ]
+    },
+    {
+      "label": "paper and documents",
+      "color": [
+        0,
+        255,
+        0
+      ]
+    },
+    {
+      "label": "glass",
+      "color": [
+        0,
+        0,
+        255
+      ]
+    },
+    {
+      "label": "metal",
+      "color": [
+        255,
+        128,
+        128
+      ]
+    },
+    {
+      "label": "fabric",
+      "color": [
+        0,
+        128,
+        128
+      ]
+    }
+  ],
+  "prompt": "[TASK: SEMANTIC_SEGMENTATION] Generate a semantic segmentation map where each pixel is assigned one of the following RGB colors (do not use black (0, 0, 0) or any unlisted color):\nfloor: RGB(255, 0, 0)\nwall: RGB(128, 255, 255)\nceiling: RGB(255, 255, 0)\nfurniture: RGB(255, 0, 255)\npaper and documents: RGB(0, 255, 0)\nglass: RGB(0, 0, 255)\nmetal: RGB(255, 128, 128)\nfabric: RGB(0, 128, 128)",
+  "detected_classes": [
+    "floor",
+    "wall",
+    "ceiling",
+    "furniture",
+    "paper and documents",
+    "glass",
+    "metal",
+    "fabric"
+  ],
+  "cached": false,
+  "latency_s": 27.07,
+  "est_cost_usd": 0.057244,
+  "masks": [
+    {
+      "index": 0,
+      "id": 1,
+      "label": "floor",
+      "area_px": 1026829,
+      "area_pct": 24.674,
+      "mask_file": "masks/sem_00_floor.png"
+    },
+    {
+      "index": 1,
+      "id": 2,
+      "label": "wall",
+      "area_px": 1066176,
+      "area_pct": 25.619,
+      "mask_file": "masks/sem_01_wall.png"
+    },
+    {
+      "index": 2,
+      "id": 3,
+      "label": "ceiling",
+      "area_px": 121892,
+      "area_pct": 2.929,
+      "mask_file": "masks/sem_02_ceiling.png"
+    },
+    {
+      "index": 3,
+      "id": 4,
+      "label": "furniture",
+      "area_px": 1244212,
+      "area_pct": 29.897,
+      "mask_file": "masks/sem_03_furniture.png"
+    },
+    {
+      "index": 4,
+      "id": 5,
+      "label": "paper and documents",
+      "area_px": 74733,
+      "area_pct": 1.796,
+      "mask_file": "masks/sem_04_paper_and_documents.png"
+    },
+    {
+      "index": 5,
+      "id": 6,
+      "label": "glass",
+      "area_px": 393188,
+      "area_pct": 9.448,
+      "mask_file": "masks/sem_05_glass.png"
+    },
+    {
+      "index": 6,
+      "id": 7,
+      "label": "metal",
+      "area_px": 164803,
+      "area_pct": 3.96,
+      "mask_file": "masks/sem_06_metal.png"
+    },
+    {
+      "index": 7,
+      "id": 8,
+      "label": "fabric",
+      "area_px": 66795,
+      "area_pct": 1.605,
+      "mask_file": "masks/sem_07_fabric.png"
+    }
+  ]
+}

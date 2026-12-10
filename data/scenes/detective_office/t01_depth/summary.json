@@ -1,0 +1,30 @@
+{
+  "task": "T01_Metric_Depth",
+  "preset": "default_calibrated",
+  "depth_convention": "optical_axis_z_meters_monocular_estimate",
+  "prompt": "[TASK: MONOCULAR_METRIC_DEPTH] Produce a metric depth visualization for this image using strictly this continuous rainbow color gradient in meters (do not use any other colormap): black at 0m, dark red at 0.38m, red at 0.80m, orange at 1.28m, yellow at 1.83m, yellow-green at 2.47m, green at 3.23m, aquamarine at 4.14m, cyan at 5.28m, sky blue at 6.73m, blue at 8.71m, violet at 11.6m, magenta at 16.5m, pink at 27.4m, pale pink at 50m, and white at infinity. Along receding ground planes, start at the true physical distance of the bottom image border (~1m on close-ups, ~2m in rooms, ~5-7m cyan/sky blue in street scenes) and blend smoothly without original colors, textures, or shadows.",
+  "cached": true,
+  "latency_s": 0.0,
+  "est_cost_usd": 0.0,
+  "valid_pixel_pct": 100.0,
+  "mean_hilbert_proj_err": 0.00717,
+  "max_hilbert_proj_err": 0.54072,
+  "depth_min_m": 1.377,
+  "depth_p05_m": 1.718,
+  "depth_median_m": 4.324,
+  "depth_p95_m": 27.055,
+  "depth_max_m": 100.0,
+  "probes_m": {
+    "SideTable": 1.686,
+    "Sofa": 2.716,
+    "NearFloor": 2.82,
+    "Desk": 3.387,
+    "Chair": 3.354,
+    "BackFloor": 6.347,
+    "Bookshelf": 6.31,
+    "Door": 4.508,
+    "WindowOut": 42.404
+  },
+  "depth_ordering_ok": true,
+  "u16_encoding_max_m": 15.0
+}

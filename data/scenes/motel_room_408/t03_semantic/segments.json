@@ -1,0 +1,233 @@
+{
+  "image_size": {
+    "height": 756,
+    "width": 1344
+  },
+  "num_segments": 8,
+  "segments": [
+    {
+      "id": 1,
+      "label": "floor",
+      "color_rgb": [
+        255,
+        0,
+        0
+      ],
+      "color_hex": "#FF0000",
+      "area_px": 227843,
+      "area_frac": 0.224241,
+      "bbox_xyxy": [
+        175,
+        459,
+        1344,
+        756
+      ],
+      "bbox_yxyx_norm_1000": [
+        607,
+        130,
+        1000,
+        1000
+      ],
+      "interior_xy": [
+        562,
+        648
+      ]
+    },
+    {
+      "id": 2,
+      "label": "wall",
+      "color_rgb": [
+        128,
+        255,
+        255
+      ],
+      "color_hex": "#80FFFF",
+      "area_px": 455890,
+      "area_frac": 0.448682,
+      "bbox_xyxy": [
+        0,
+        0,
+        1344,
+        756
+      ],
+      "bbox_yxyx_norm_1000": [
+        0,
+        0,
+        1000,
+        1000
+      ],
+      "interior_xy": [
+        1228,
+        262
+      ]
+    },
+    {
+      "id": 3,
+      "label": "ceiling",
+      "color_rgb": [
+        255,
+        255,
+        0
+      ],
+      "color_hex": "#FFFF00",
+      "area_px": 63394,
+      "area_frac": 0.062392,
+      "bbox_xyxy": [
+        315,
+        0,
+        1344,
+        85
+      ],
+      "bbox_yxyx_norm_1000": [
+        0,
+        234,
+        112,
+        1000
+      ],
+      "interior_xy": [
+        835,
+        40
+      ]
+    },
+    {
+      "id": 4,
+      "label": "furniture",
+      "color_rgb": [
+        255,
+        0,
+        255
+      ],
+      "color_hex": "#FF00FF",
+      "area_px": 124368,
+      "area_frac": 0.122402,
+      "bbox_xyxy": [
+        301,
+        190,
+        1306,
+        717
+      ],
+      "bbox_yxyx_norm_1000": [
+        251,
+        224,
+        948,
+        972
+      ],
+      "interior_xy": [
+        383,
+        467
+      ]
+    },
+    {
+      "id": 5,
+      "label": "paper and documents",
+      "color_rgb": [
+        0,
+        255,
+        0
+      ],
+      "color_hex": "#00FF00",
+      "area_px": 1850,
+      "area_frac": 0.001821,
+      "bbox_xyxy": [
+        792,
+        385,
+        1339,
+        549
+      ],
+      "bbox_yxyx_norm_1000": [
+        509,
+        589,
+        726,
+        996
+      ],
+      "interior_xy": [
+        1027,
+        481
+      ]
+    },
+    {
+      "id": 6,
+      "label": "glass",
+      "color_rgb": [
+        0,
+        0,
+        255
+      ],
+      "color_hex": "#0000FF",
+      "area_px": 41654,
+      "area_frac": 0.040995,
+      "bbox_xyxy": [
+        596,
+        159,
+        960,
+        496
+      ],
+      "bbox_yxyx_norm_1000": [
+        210,
+        443,
+        656,
+        714
+      ],
+      "interior_xy": [
+        748,
+        256
+      ]
+    },
+    {
+      "id": 7,
+      "label": "metal",
+      "color_rgb": [
+        255,
+        128,
+        128
+      ],
+      "color_hex": "#FF8080",
+      "area_px": 11695,
+      "area_frac": 0.01151,
+      "bbox_xyxy": [
+        0,
+        56,
+        1344,
+        756
+      ],
+      "bbox_yxyx_norm_1000": [
+        74,
+        0,
+        1000,
+        1000
+      ],
+      "interior_xy": [
+        682,
+        390
+      ]
+    },
+    {
+      "id": 8,
+      "label": "fabric",
+      "color_rgb": [
+        0,
+        128,
+        128
+      ],
+      "color_hex": "#008080",
+      "area_px": 88802,
+      "area_frac": 0.087398,
+      "bbox_xyxy": [
+        476,
+        118,
+        1325,
+        530
+      ],
+      "bbox_yxyx_norm_1000": [
+        156,
+        354,
+        701,
+        986
+      ],
+      "interior_xy": [
+        547,
+        332
+      ]
+    }
+  ]
+}

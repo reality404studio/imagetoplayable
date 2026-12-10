@@ -1,0 +1,96 @@
+{
+  "task": "T06_Point_Box_Segmentation",
+  "targets": [
+    {
+      "name": "box_rotary_phone",
+      "box_2d": [
+        438,
+        410,
+        502,
+        462
+      ],
+      "mask_hex_color": "#E63946"
+    },
+    {
+      "name": "point_bankers_lamp",
+      "point": [
+        395,
+        395
+      ],
+      "mask_hex_color": "#00B4D8"
+    },
+    {
+      "name": "point_rolled_bandage",
+      "point": [
+        900,
+        205
+      ],
+      "mask_hex_color": "#FFB703"
+    },
+    {
+      "name": "box_detective_certificate",
+      "box_2d": [
+        278,
+        616,
+        352,
+        664
+      ],
+      "mask_hex_color": "#8338EC"
+    },
+    {
+      "name": "point_trench_coat",
+      "point": [
+        480,
+        945
+      ],
+      "mask_hex_color": "#2A9D8F"
+    }
+  ],
+  "prompt": "[TASK: INSTANCE_SEGMENTATION] Generate an image of the flat, solid-color segmentation mask for the objects listed below (coordinates are 0-1000 with y vertical 0=top and x horizontal 0=left; \"point\": [y, x], \"box_2d\": [ymin, xmin, ymax, xmax]). Fill only the single target instance at each point or box with its exact solid mask_hex_color, and fill everything else with solid black (#000000):\n```json\n[\n  {\"box_2d\": [438, 410, 502, 462], \"mask_hex_color\": \"#E63946\"},\n  {\"point\": [395, 395], \"mask_hex_color\": \"#00B4D8\"},\n  {\"point\": [900, 205], \"mask_hex_color\": \"#FFB703\"},\n  {\"box_2d\": [278, 616, 352, 664], \"mask_hex_color\": \"#8338EC\"},\n  {\"point\": [480, 945], \"mask_hex_color\": \"#2A9D8F\"},\n  {\"label\": \"segmentation background\", \"mask_hex_color\": \"#000000\"}\n]\n```",
+  "num_detected": 5,
+  "cached": false,
+  "latency_s": 29.32,
+  "est_cost_usd": 0.077145,
+  "masks": [
+    {
+      "index": 0,
+      "id": 1,
+      "label": "box_1",
+      "area_px": 6950,
+      "area_pct": 0.167,
+      "mask_file": "masks/pb_00_box_1.png"
+    },
+    {
+      "index": 1,
+      "id": 2,
+      "label": "point_2",
+      "area_px": 9023,
+      "area_pct": 0.217,
+      "mask_file": "masks/pb_01_point_2.png"
+    },
+    {
+      "index": 2,
+      "id": 3,
+      "label": "point_3",
+      "area_px": 10168,
+      "area_pct": 0.244,
+      "mask_file": "masks/pb_02_point_3.png"
+    },
+    {
+      "index": 3,
+      "id": 4,
+      "label": "box_4",
+      "area_px": 9665,
+      "area_pct": 0.232,
+      "mask_file": "masks/pb_03_box_4.png"
+    },
+    {
+      "index": 4,
+      "id": 5,
+      "label": "point_5",
+      "area_px": 65541,
+      "area_pct": 1.575,
+      "mask_file": "masks/pb_04_point_5.png"
+    }
+  ]
+}

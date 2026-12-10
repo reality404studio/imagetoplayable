@@ -1,0 +1,207 @@
+{
+  "task": "T02_Instance_Segmentation",
+  "groups": {
+    "furniture_and_room": {
+      "status": "PASS",
+      "targets": [
+        "desk",
+        "chair",
+        "leather sofa",
+        "wooden bookshelf",
+        "side table",
+        "coat rack",
+        "trench coat",
+        "wall mirror",
+        "wall clock"
+      ],
+      "prompt": "Based on this image, generate an image of the corresponding instance segmentation map, where each instance of \"desk, chair, leather sofa, wooden bookshelf, side table, coat rack, trench coat, wall mirror, and wall clock\" is segmented in a distinct color, and the rest of the pixels are solid black. If there is no instance of \"desk, chair, leather sofa, wooden bookshelf, side table, coat rack, trench coat, wall mirror, and wall clock\" visible in the image, just reply \"Nothing to segment.\"",
+      "num_instances": 9,
+      "cached": true,
+      "latency_s": 0.0,
+      "est_cost_usd": 0.0,
+      "masks": [
+        {
+          "index": 0,
+          "id": 1,
+          "label": "instance_1",
+          "area_px": 375924,
+          "area_pct": 9.033,
+          "mask_file": "masks/inst_00_instance_1.png"
+        },
+        {
+          "index": 1,
+          "id": 2,
+          "label": "instance_2",
+          "area_px": 215630,
+          "area_pct": 5.181,
+          "mask_file": "masks/inst_01_instance_2.png"
+        },
+        {
+          "index": 2,
+          "id": 3,
+          "label": "instance_3",
+          "area_px": 112372,
+          "area_pct": 2.7,
+          "mask_file": "masks/inst_02_instance_3.png"
+        },
+        {
+          "index": 3,
+          "id": 4,
+          "label": "instance_4",
+          "area_px": 100403,
+          "area_pct": 2.413,
+          "mask_file": "masks/inst_03_instance_4.png"
+        },
+        {
+          "index": 4,
+          "id": 5,
+          "label": "instance_5",
+          "area_px": 71161,
+          "area_pct": 1.71,
+          "mask_file": "masks/inst_04_instance_5.png"
+        },
+        {
+          "index": 5,
+          "id": 6,
+          "label": "instance_6",
+          "area_px": 65453,
+          "area_pct": 1.573,
+          "mask_file": "masks/inst_05_instance_6.png"
+        },
+        {
+          "index": 6,
+          "id": 7,
+          "label": "instance_7",
+          "area_px": 64937,
+          "area_pct": 1.56,
+          "mask_file": "masks/inst_06_instance_7.png"
+        },
+        {
+          "index": 7,
+          "id": 8,
+          "label": "instance_8",
+          "area_px": 24116,
+          "area_pct": 0.579,
+          "mask_file": "masks/inst_07_instance_8.png"
+        },
+        {
+          "index": 8,
+          "id": 9,
+          "label": "instance_9",
+          "area_px": 10564,
+          "area_pct": 0.254,
+          "mask_file": "masks/inst_08_instance_9.png"
+        }
+      ]
+    },
+    "props_and_clues": {
+      "status": "PASS",
+      "targets": [
+        "green banker's lamp",
+        "rotary telephone",
+        "typewriter",
+        "photograph",
+        "teacup",
+        "rolled bandage",
+        "medicine bottle",
+        "framed certificate",
+        "folder or book on the desk"
+      ],
+      "prompt": "Based on this image, generate an image of the corresponding instance segmentation map, where each instance of \"green banker's lamp, rotary telephone, typewriter, photograph, teacup, rolled bandage, medicine bottle, framed certificate, and folder or book on the desk\" is segmented in a distinct color, and the rest of the pixels are solid black. If there is no instance of \"green banker's lamp, rotary telephone, typewriter, photograph, teacup, rolled bandage, medicine bottle, framed certificate, and folder or book on the desk\" visible in the image, just reply \"Nothing to segment.\"",
+      "num_instances": 11,
+      "cached": false,
+      "latency_s": 74.77,
+      "est_cost_usd": 0.182355,
+      "masks": [
+        {
+          "index": 0,
+          "id": 1,
+          "label": "instance_1",
+          "area_px": 11501,
+          "area_pct": 0.276,
+          "mask_file": "masks/inst_00_instance_1.png"
+        },
+        {
+          "index": 1,
+          "id": 2,
+          "label": "instance_2",
+          "area_px": 10190,
+          "area_pct": 0.245,
+          "mask_file": "masks/inst_01_instance_2.png"
+        },
+        {
+          "index": 2,
+          "id": 3,
+          "label": "instance_3",
+          "area_px": 9170,
+          "area_pct": 0.22,
+          "mask_file": "masks/inst_02_instance_3.png"
+        },
+        {
+          "index": 3,
+          "id": 4,
+          "label": "instance_4",
+          "area_px": 8819,
+          "area_pct": 0.212,
+          "mask_file": "masks/inst_03_instance_4.png"
+        },
+        {
+          "index": 4,
+          "id": 5,
+          "label": "instance_5",
+          "area_px": 6477,
+          "area_pct": 0.156,
+          "mask_file": "masks/inst_04_instance_5.png"
+        },
+        {
+          "index": 5,
+          "id": 6,
+          "label": "instance_6",
+          "area_px": 6069,
+          "area_pct": 0.146,
+          "mask_file": "masks/inst_05_instance_6.png"
+        },
+        {
+          "index": 6,
+          "id": 7,
+          "label": "instance_7",
+          "area_px": 5604,
+          "area_pct": 0.135,
+          "mask_file": "masks/inst_06_instance_7.png"
+        },
+        {
+          "index": 7,
+          "id": 8,
+          "label": "instance_8",
+          "area_px": 5107,
+          "area_pct": 0.123,
+          "mask_file": "masks/inst_07_instance_8.png"
+        },
+        {
+          "index": 8,
+          "id": 9,
+          "label": "instance_9",
+          "area_px": 3982,
+          "area_pct": 0.096,
+          "mask_file": "masks/inst_08_instance_9.png"
+        },
+        {
+          "index": 9,
+          "id": 10,
+          "label": "instance_10",
+          "area_px": 1441,
+          "area_pct": 0.035,
+          "mask_file": "masks/inst_09_instance_10.png"
+        },
+        {
+          "index": 10,
+          "id": 11,
+          "label": "instance_11",
+          "area_px": 960,
+          "area_pct": 0.023,
+          "mask_file": "masks/inst_10_instance_11.png"
+        }
+      ]
+    }
+  }
+}

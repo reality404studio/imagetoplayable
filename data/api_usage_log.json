@@ -1,0 +1,2370 @@
+{
+  "budget_cap_usd": 6.5,
+  "max_calls": 140,
+  "live_calls": 103,
+  "cache_hits": 46,
+  "estimated_spent_usd": 8.126047,
+  "calls": [
+    {
+      "timestamp": "2026-12-09T14:57:21.190522+00:00",
+      "task_label": "phase1_candidate_a",
+      "cache_key": "09d094a5248f73b28b807841",
+      "cached": false,
+      "model": "gemini-nano-banana-3",
+      "image_size": "2K",
+      "thinking_level": "medium",
+      "latency_s": 27.093,
+      "est_cost_usd": 0.091857,
+      "usage": {
+        "total_input_tokens": 478,
+        "total_output_tokens": 1680,
+        "total_thought_tokens": 1358,
+        "total_tokens": 3516
+      },
+      "image_count": 1,
+      "abstained": false
+    },
+    {
+      "timestamp": "2026-12-09T14:57:45.613347+00:00",
+      "task_label": "phase1_candidate_b",
+      "cache_key": "52b517b04ef153bd339c792b",
+      "cached": false,
+      "model": "gemini-nano-banana-3",
+      "image_size": "2K",
+      "thinking_level": "medium",
+      "latency_s": 24.095,
+      "est_cost_usd": 0.092022,
+      "usage": {
+        "total_input_tokens": 468,
+        "total_output_tokens": 1680,
+        "total_thought_tokens": 1364,
+        "total_tokens": 3512
+      },
+      "image_count": 1,
+      "abstained": false
+    },
+    {
+      "timestamp": "2026-12-09T14:58:10.218243+00:00",
+      "task_label": "phase1_candidate_c",
+      "cache_key": "372f737dbafd0fc06730bd2c",
+      "cached": false,
+      "model": "gemini-nano-banana-3",
+      "image_size": "2K",
+      "thinking_level": "medium",
+      "latency_s": 24.257,
+      "est_cost_usd": 0.092103,
+      "usage": {
+        "total_input_tokens": 462,
+        "total_output_tokens": 1680,
+        "total_thought_tokens": 1367,
+        "total_tokens": 3509
+      },
+      "image_count": 1,
+      "abstained": false
+    },
+    {
+      "timestamp": "2026-12-09T15:11:44.978617+00:00",
+      "task_label": "phase1_style2_a_restyle",
+      "cache_key": "0f6f6a60d2a5d68d0b3fc88e",
+      "cached": false,
+      "model": "gemini-nano-banana-3",
+      "image_size": "2K",
+      "thinking_level": "medium",
+      "latency_s": 115.332,
+      "est_cost_usd": 0.234174,
+      "usage": {
+        "total_input_tokens": 1456,
+        "total_output_tokens": 1680,
+        "total_thought_tokens": 6053,
+        "total_tokens": 9189
+      },
+      "image_count": 1,
+      "abstained": false
+    },
+    {
+      "timestamp": "2026-12-09T15:12:13.269670+00:00",
+      "task_label": "phase1_style2_b_native",
+      "cache_key": "1c4d65ae9406c32c956fea89",
+      "cached": false,
+      "model": "gemini-nano-banana-3",
+      "image_size": "2K",
+      "thinking_level": "medium",
+      "latency_s": 27.971,
+      "est_cost_usd": 0.117295,
+      "usage": {
+        "total_input_tokens": 497,
+        "total_output_tokens": 1680,
+        "total_thought_tokens": 2205,
+        "total_tokens": 4382
+      },
+      "image_count": 1,
+      "abstained": false
+    },
+    {
+      "timestamp": "2026-12-09T15:16:17.732358+00:00",
+      "task_label": "detective_office_t01_depth_default_calibrated",
+      "cache_key": "1bcc5800f92ae489596d8e1a",
+      "cached": false,
+      "model": "gemini-nano-banana-3",
+      "image_size": "1K",
+      "thinking_level": "minimal",
+      "latency_s": 21.371,
+      "est_cost_usd": 0.043582,
+      "usage": {
+        "total_input_tokens": 1355,
+        "total_output_tokens": 1120,
+        "total_thought_tokens": 795,
+        "total_tokens": 3270
+      },
+      "image_count": 1,
+      "abstained": false
+    },
+    {
+      "timestamp": "2026-12-09T15:16:26.918104+00:00",
+      "task_label": "detective_office_t01_depth_default_calibrated",
+      "cache_key": "1bcc5800f92ae489596d8e1a",
+      "cached": true,
+      "model": "gemini-nano-banana-3",
+      "image_size": "1K",
+      "est_cost_usd": 0.0
+    },
+    {
+      "timestamp": "2026-12-09T15:17:15.925024+00:00",
+      "task_label": "detective_office_t02_instance_furniture_and_room",
+      "cache_key": "3dc011251cbceb31f0fbef59",
+      "cached": false,
+      "model": "gemini-nano-banana-3",
+      "image_size": "1K",
+      "thinking_level": "high",
+      "latency_s": 47.013,
+      "est_cost_usd": 0.095393,
+      "usage": {
+        "total_input_tokens": 1229,
+        "total_output_tokens": 1120,
+        "total_thought_tokens": 5995,
+        "total_tokens": 8344
+      },
+      "image_count": 1,
+      "abstained": false
+    },
+    {
+      "timestamp": "2026-12-09T15:17:36.259358+00:00",
+      "task_label": "detective_office_t01_depth_default_calibrated",
+      "cache_key": "1bcc5800f92ae489596d8e1a",
+      "cached": true,
+      "model": "gemini-nano-banana-3",
+      "image_size": "1K",
+      "est_cost_usd": 0.0
+    },
+    {
+      "timestamp": "2026-12-09T15:17:37.651214+00:00",
+      "task_label": "detective_office_t02_instance_furniture_and_room",
+      "cache_key": "3dc011251cbceb31f0fbef59",
+      "cached": true,
+      "model": "gemini-nano-banana-3",
+      "image_size": "1K",
+      "est_cost_usd": 0.0
+    },
+    {
+      "timestamp": "2026-12-09T15:18:54.312411+00:00",
+      "task_label": "detective_office_t02_instance_props_and_clues",
+      "cache_key": "4318655abdc4738733b75cd9",
+      "cached": false,
+      "model": "gemini-nano-banana-3",
+      "image_size": "1K",
+      "thinking_level": "high",
+      "latency_s": 74.775,
+      "est_cost_usd": 0.182355,
+      "usage": {
+        "total_input_tokens": 1243,
+        "total_output_tokens": 2332,
+        "total_thought_tokens": 11053,
+        "total_tokens": 14628
+      },
+      "image_count": 1,
+      "abstained": false
+    },
+    {
+      "timestamp": "2026-12-09T15:19:23.277661+00:00",
+      "task_label": "detective_office_t03_semantic_8classes",
+      "cache_key": "29ede8275c6628ff85928403",
+      "cached": false,
+      "model": "gemini-nano-banana-3",
+      "image_size": "1K",
+      "thinking_level": "medium",
+      "latency_s": 27.069,
+      "est_cost_usd": 0.057244,
+      "usage": {
+        "total_input_tokens": 1303,
+        "total_output_tokens": 1120,
+        "total_thought_tokens": 2169,
+        "total_tokens": 4592
+      },
+      "image_count": 1,
+      "abstained": false
+    },
+    {
+      "timestamp": "2026-12-09T15:20:12.115905+00:00",
+      "task_label": "detective_office_t04_ref_chair_front_of_desk",
+      "cache_key": "25818f33a7d8b7cf2100ad5a",
+      "cached": false,
+      "model": "gemini-nano-banana-3",
+      "image_size": "1K",
+      "thinking_level": "high",
+      "latency_s": 32.786,
+      "est_cost_usd": 0.076716,
+      "usage": {
+        "total_input_tokens": 1177,
+        "total_output_tokens": 1783,
+        "total_thought_tokens": 2146,
+        "total_tokens": 5106
+      },
+      "image_count": 1,
+      "abstained": false
+    },
+    {
+      "timestamp": "2026-12-09T15:20:53.489424+00:00",
+      "task_label": "detective_office_t04_ref_coat_closest_to_door",
+      "cache_key": "a6edc711321052326857efbd",
+      "cached": false,
+      "model": "gemini-nano-banana-3",
+      "image_size": "1K",
+      "thinking_level": "high",
+      "latency_s": 39.813,
+      "est_cost_usd": 0.076574,
+      "usage": {
+        "total_input_tokens": 1176,
+        "total_output_tokens": 1859,
+        "total_thought_tokens": 1904,
+        "total_tokens": 4939
+      },
+      "image_count": 1,
+      "abstained": false
+    },
+    {
+      "timestamp": "2026-12-09T15:22:56.026041+00:00",
+      "task_label": "detective_office_t04_ref_photo_covered_by_papers",
+      "cache_key": "9dfbfdad9051cdb642c91bc5",
+      "cached": false,
+      "model": "gemini-nano-banana-3",
+      "image_size": "1K",
+      "thinking_level": "high",
+      "latency_s": 121.082,
+      "est_cost_usd": 0.231794,
+      "usage": {
+        "total_input_tokens": 1176,
+        "total_output_tokens": 4140,
+        "total_thought_tokens": 10583,
+        "total_tokens": 15899
+      },
+      "image_count": 1,
+      "abstained": false
+    },
+    {
+      "timestamp": "2026-12-09T15:23:55.825571+00:00",
+      "task_label": "detective_office_t04_ref_bookshelf_case_binders",
+      "cache_key": "366de424c1d9d298258a04b6",
+      "cached": false,
+      "model": "gemini-nano-banana-3",
+      "image_size": "1K",
+      "thinking_level": "high",
+      "latency_s": 58.259,
+      "est_cost_usd": 0.122515,
+      "usage": {
+        "total_input_tokens": 1177,
+        "total_output_tokens": 2458,
+        "total_thought_tokens": 4701,
+        "total_tokens": 8336
+      },
+      "image_count": 1,
+      "abstained": false
+    },
+    {
+      "timestamp": "2026-12-09T15:26:44.056388+00:00",
+      "task_label": "detective_office_t05_reason_walkable_floor",
+      "cache_key": "ee1021b5d4138b7c7c84cbbe",
+      "cached": false,
+      "model": "gemini-nano-banana-3",
+      "image_size": "1K",
+      "thinking_level": "high",
+      "latency_s": 166.656,
+      "est_cost_usd": 0.303013,
+      "usage": {
+        "total_input_tokens": 1202,
+        "total_output_tokens": 2819,
+        "total_thought_tokens": 21664,
+        "total_tokens": 25685
+      },
+      "image_count": 1,
+      "abstained": false
+    },
+    {
+      "timestamp": "2026-12-09T15:28:58.572711+00:00",
+      "task_label": "detective_office_t05_reason_seatable_surfaces",
+      "cache_key": "8dfd3551b4ee7cd42ce041bb",
+      "cached": false,
+      "model": "gemini-nano-banana-3",
+      "image_size": "1K",
+      "thinking_level": "high",
+      "latency_s": 132.957,
+      "est_cost_usd": 0.25615,
+      "usage": {
+        "total_input_tokens": 1200,
+        "total_output_tokens": 2173,
+        "total_thought_tokens": 18916,
+        "total_tokens": 22289
+      },
+      "image_count": 1,
+      "abstained": false
+    },
+    {
+      "timestamp": "2026-12-09T15:30:41.941440+00:00",
+      "task_label": "detective_office_t05_reason_pickup_one_hand",
+      "cache_key": "2cd0369fc6d01668798ee5ff",
+      "cached": false,
+      "model": "gemini-nano-banana-3",
+      "image_size": "1K",
+      "thinking_level": "high",
+      "latency_s": 101.916,
+      "est_cost_usd": 0.182441,
+      "usage": {
+        "total_input_tokens": 1201,
+        "total_output_tokens": 2359,
+        "total_thought_tokens": 10987,
+        "total_tokens": 14547
+      },
+      "image_count": 1,
+      "abstained": false
+    },
+    {
+      "timestamp": "2026-12-09T15:32:12.947928+00:00",
+      "task_label": "detective_office_t05_reason_flat_placement",
+      "cache_key": "233cc66497037675d9bf231c",
+      "cached": false,
+      "model": "gemini-nano-banana-3",
+      "image_size": "1K",
+      "thinking_level": "high",
+      "latency_s": 89.537,
+      "est_cost_usd": 0.155072,
+      "usage": {
+        "total_input_tokens": 1201,
+        "total_output_tokens": 1994,
+        "total_thought_tokens": 9345,
+        "total_tokens": 12540
+      },
+      "image_count": 1,
+      "abstained": false
+    },
+    {
+      "timestamp": "2026-12-09T15:33:38.674386+00:00",
+      "task_label": "detective_office_t05_reason_hidden_key",
+      "cache_key": "2a9e97bc293130accaf099b3",
+      "cached": false,
+      "model": "gemini-nano-banana-3",
+      "image_size": "1K",
+      "thinking_level": "high",
+      "latency_s": 84.253,
+      "est_cost_usd": 0.149101,
+      "usage": {
+        "total_input_tokens": 1201,
+        "total_output_tokens": 2102,
+        "total_thought_tokens": 8424,
+        "total_tokens": 11727
+      },
+      "image_count": 1,
+      "abstained": false
+    },
+    {
+      "timestamp": "2026-12-09T15:34:52.160220+00:00",
+      "task_label": "detective_office_t05_reason_crawl_under",
+      "cache_key": "69e1a4c9e524f0d67fdf98bb",
+      "cached": false,
+      "model": "gemini-nano-banana-3",
+      "image_size": "1K",
+      "thinking_level": "high",
+      "latency_s": 72.009,
+      "est_cost_usd": 0.146543,
+      "usage": {
+        "total_input_tokens": 1202,
+        "total_output_tokens": 2429,
+        "total_thought_tokens": 7187,
+        "total_tokens": 10818
+      },
+      "image_count": 1,
+      "abstained": false
+    },
+    {
+      "timestamp": "2026-12-09T15:36:08.249285+00:00",
+      "task_label": "detective_office_t05_reason_owner_identity",
+      "cache_key": "d730b7358af52f09453b2cab",
+      "cached": false,
+      "model": "gemini-nano-banana-3",
+      "image_size": "1K",
+      "thinking_level": "high",
+      "latency_s": 74.658,
+      "est_cost_usd": 0.156556,
+      "usage": {
+        "total_input_tokens": 1204,
+        "total_output_tokens": 3290,
+        "total_thought_tokens": 5605,
+        "total_tokens": 10099
+      },
+      "image_count": 1,
+      "abstained": false
+    },
+    {
+      "timestamp": "2026-12-09T15:36:39.037748+00:00",
+      "task_label": "detective_office_t06_point_box_5targets",
+      "cache_key": "10991bdc61b710046c2d8e83",
+      "cached": false,
+      "model": "gemini-nano-banana-3",
+      "image_size": "1K",
+      "thinking_level": "medium",
+      "latency_s": 29.318,
+      "est_cost_usd": 0.077145,
+      "usage": {
+        "total_input_tokens": 1443,
+        "total_output_tokens": 1761,
+        "total_thought_tokens": 2215,
+        "total_tokens": 5419
+      },
+      "image_count": 1,
+      "abstained": false
+    },
+    {
+      "timestamp": "2026-12-09T15:37:21.372235+00:00",
+      "task_label": "detective_office_t07_normals_structural_9_anchor",
+      "cache_key": "4fed380e925924d4707ec6f0",
+      "cached": false,
+      "model": "gemini-nano-banana-3",
+      "image_size": "1K",
+      "thinking_level": "medium",
+      "latency_s": 26.242,
+      "est_cost_usd": 0.058877,
+      "usage": {
+        "total_input_tokens": 1438,
+        "total_output_tokens": 1120,
+        "total_thought_tokens": 2312,
+        "total_tokens": 4870
+      },
+      "image_count": 1,
+      "abstained": false
+    },
+    {
+      "timestamp": "2026-12-09T15:37:41.817466+00:00",
+      "task_label": "detective_office_t08_depth_glass_first_surface",
+      "cache_key": "1ebc6f96160325d79e0f4d69",
+      "cached": false,
+      "model": "gemini-nano-banana-3",
+      "image_size": "1K",
+      "thinking_level": "minimal",
+      "latency_s": 17.592,
+      "est_cost_usd": 0.044399,
+      "usage": {
+        "total_input_tokens": 1386,
+        "total_output_tokens": 1120,
+        "total_thought_tokens": 872,
+        "total_tokens": 3378
+      },
+      "image_count": 1,
+      "abstained": false
+    },
+    {
+      "timestamp": "2026-12-09T15:38:01.328004+00:00",
+      "task_label": "detective_office_t08_depth_glass_see_through",
+      "cache_key": "d05f852ab4b136e072f3addf",
+      "cached": false,
+      "model": "gemini-nano-banana-3",
+      "image_size": "1K",
+      "thinking_level": "minimal",
+      "latency_s": 18.841,
+      "est_cost_usd": 0.044108,
+      "usage": {
+        "total_input_tokens": 1385,
+        "total_output_tokens": 1120,
+        "total_thought_tokens": 843,
+        "total_tokens": 3348
+      },
+      "image_count": 1,
+      "abstained": false
+    },
+    {
+      "timestamp": "2026-12-09T15:38:26.857997+00:00",
+      "task_label": "detective_office_t08_normals_mirror_first_surface",
+      "cache_key": "ea478100f5cc3f82ddcae4b5",
+      "cached": false,
+      "model": "gemini-nano-banana-3",
+      "image_size": "1K",
+      "thinking_level": "medium",
+      "latency_s": 24.812,
+      "est_cost_usd": 0.056376,
+      "usage": {
+        "total_input_tokens": 1471,
+        "total_output_tokens": 1120,
+        "total_thought_tokens": 2057,
+        "total_tokens": 4648
+      },
+      "image_count": 1,
+      "abstained": false
+    },
+    {
+      "timestamp": "2026-12-09T15:38:57.697840+00:00",
+      "task_label": "detective_office_t08_normals_mirror_reflection",
+      "cache_key": "0815bf9bc4447abfbdbf60c1",
+      "cached": false,
+      "model": "gemini-nano-banana-3",
+      "image_size": "1K",
+      "thinking_level": "medium",
+      "latency_s": 30.056,
+      "est_cost_usd": 0.064357,
+      "usage": {
+        "total_input_tokens": 1478,
+        "total_output_tokens": 1120,
+        "total_thought_tokens": 2854,
+        "total_tokens": 5452
+      },
+      "image_count": 1,
+      "abstained": false
+    },
+    {
+      "timestamp": "2026-12-09T15:39:15.754335+00:00",
+      "task_label": "detective_office_t08_depth_painting_flat",
+      "cache_key": "7d4e278448238631a9250857",
+      "cached": false,
+      "model": "gemini-nano-banana-3",
+      "image_size": "1K",
+      "thinking_level": "minimal",
+      "latency_s": 17.28,
+      "est_cost_usd": 0.043034,
+      "usage": {
+        "total_input_tokens": 1363,
+        "total_output_tokens": 1120,
+        "total_thought_tokens": 739,
+        "total_tokens": 3222
+      },
+      "image_count": 1,
+      "abstained": false
+    },
+    {
+      "timestamp": "2026-12-09T15:39:34.716825+00:00",
+      "task_label": "detective_office_t08_depth_painting_3d_scene",
+      "cache_key": "418451974a3c66b04033531c",
+      "cached": false,
+      "model": "gemini-nano-banana-3",
+      "image_size": "1K",
+      "thinking_level": "minimal",
+      "latency_s": 18.229,
+      "est_cost_usd": 0.044375,
+      "usage": {
+        "total_input_tokens": 1377,
+        "total_output_tokens": 1120,
+        "total_thought_tokens": 871,
+        "total_tokens": 3368
+      },
+      "image_count": 1,
+      "abstained": false
+    },
+    {
+      "timestamp": "2026-12-09T16:27:02.063301+00:00",
+      "task_label": "T13_novel_view_view_desk_seated",
+      "cache_key": "e2a49fb3000c46553192981f",
+      "cached": false,
+      "model": "gemini-nano-banana-3",
+      "image_size": "1K",
+      "thinking_level": "medium",
+      "latency_s": 27.054,
+      "est_cost_usd": 0.056224,
+      "usage": {
+        "total_input_tokens": 1356,
+        "total_output_tokens": 1120,
+        "total_thought_tokens": 2059,
+        "total_tokens": 4535
+      },
+      "image_count": 1,
+      "abstained": false
+    },
+    {
+      "timestamp": "2026-12-09T16:27:17.583868+00:00",
+      "task_label": "T13_depth_view_desk_seated",
+      "cache_key": "cccd2419cf991811da721a67",
+      "cached": false,
+      "model": "gemini-nano-banana-3",
+      "image_size": "1K",
+      "thinking_level": "minimal",
+      "latency_s": 14.775,
+      "est_cost_usd": 0.043552,
+      "usage": {
+        "total_input_tokens": 1355,
+        "total_output_tokens": 1120,
+        "total_thought_tokens": 792,
+        "total_tokens": 3267
+      },
+      "image_count": 1,
+      "abstained": false
+    },
+    {
+      "timestamp": "2026-12-09T16:27:43.777243+00:00",
+      "task_label": "T13_novel_view_view_desk_seated",
+      "cache_key": "e2a49fb3000c46553192981f",
+      "cached": true,
+      "model": "gemini-nano-banana-3",
+      "image_size": "1K",
+      "est_cost_usd": 0.0
+    },
+    {
+      "timestamp": "2026-12-09T16:27:44.303558+00:00",
+      "task_label": "T13_depth_view_desk_seated",
+      "cache_key": "cccd2419cf991811da721a67",
+      "cached": true,
+      "model": "gemini-nano-banana-3",
+      "image_size": "1K",
+      "est_cost_usd": 0.0
+    },
+    {
+      "timestamp": "2026-12-09T16:28:06.776155+00:00",
+      "task_label": "T13_novel_view_view_under_desk",
+      "cache_key": "8b6c997b06c49c3391f251ef",
+      "cached": false,
+      "model": "gemini-nano-banana-3",
+      "image_size": "1K",
+      "thinking_level": "medium",
+      "latency_s": 21.911,
+      "est_cost_usd": 0.053279,
+      "usage": {
+        "total_input_tokens": 1346,
+        "total_output_tokens": 1120,
+        "total_thought_tokens": 1766,
+        "total_tokens": 4232
+      },
+      "image_count": 1,
+      "abstained": false
+    },
+    {
+      "timestamp": "2026-12-09T16:28:20.541432+00:00",
+      "task_label": "T13_depth_view_under_desk",
+      "cache_key": "6b44fe00debfeaa7c0586c2a",
+      "cached": false,
+      "model": "gemini-nano-banana-3",
+      "image_size": "1K",
+      "thinking_level": "minimal",
+      "latency_s": 13.223,
+      "est_cost_usd": 0.043463,
+      "usage": {
+        "total_input_tokens": 1355,
+        "total_output_tokens": 1120,
+        "total_thought_tokens": 783,
+        "total_tokens": 3258
+      },
+      "image_count": 1,
+      "abstained": false
+    },
+    {
+      "timestamp": "2026-12-09T16:28:48.071244+00:00",
+      "task_label": "T13_novel_view_view_window_exterior",
+      "cache_key": "3d3768175b80dfd1512c2d8d",
+      "cached": false,
+      "model": "gemini-nano-banana-3",
+      "image_size": "1K",
+      "thinking_level": "medium",
+      "latency_s": 27.081,
+      "est_cost_usd": 0.061267,
+      "usage": {
+        "total_input_tokens": 1358,
+        "total_output_tokens": 1120,
+        "total_thought_tokens": 2563,
+        "total_tokens": 5041
+      },
+      "image_count": 1,
+      "abstained": false
+    },
+    {
+      "timestamp": "2026-12-09T16:29:03.261448+00:00",
+      "task_label": "T13_depth_view_window_exterior",
+      "cache_key": "5fb5be978fded3972a14de93",
+      "cached": false,
+      "model": "gemini-nano-banana-3",
+      "image_size": "1K",
+      "thinking_level": "minimal",
+      "latency_s": 14.552,
+      "est_cost_usd": 0.044162,
+      "usage": {
+        "total_input_tokens": 1355,
+        "total_output_tokens": 1120,
+        "total_thought_tokens": 853,
+        "total_tokens": 3328
+      },
+      "image_count": 1,
+      "abstained": false
+    },
+    {
+      "timestamp": "2026-12-09T16:29:18.772900+00:00",
+      "task_label": "T13_novel_view_view_open_drawer",
+      "cache_key": "4367e5eb3740a3d0e5151ed0",
+      "cached": false,
+      "model": "gemini-nano-banana-3",
+      "image_size": "1K",
+      "thinking_level": "medium",
+      "latency_s": 14.768,
+      "est_cost_usd": 0.045837,
+      "usage": {
+        "total_input_tokens": 1338,
+        "total_output_tokens": 1120,
+        "total_thought_tokens": 1023,
+        "total_tokens": 3481
+      },
+      "image_count": 1,
+      "abstained": false
+    },
+    {
+      "timestamp": "2026-12-09T16:29:32.065284+00:00",
+      "task_label": "T13_depth_view_open_drawer",
+      "cache_key": "63f3dced14e7f7409c44688c",
+      "cached": false,
+      "model": "gemini-nano-banana-3",
+      "image_size": "1K",
+      "thinking_level": "minimal",
+      "latency_s": 12.732,
+      "est_cost_usd": 0.042402,
+      "usage": {
+        "total_input_tokens": 1355,
+        "total_output_tokens": 1120,
+        "total_thought_tokens": 677,
+        "total_tokens": 3152
+      },
+      "image_count": 1,
+      "abstained": false
+    },
+    {
+      "timestamp": "2026-12-09T16:29:58.571879+00:00",
+      "task_label": "T14_sprite_photo",
+      "cache_key": "0670166e8f4acddc1f55ae87",
+      "cached": false,
+      "model": "gemini-nano-banana-3",
+      "image_size": "1K",
+      "thinking_level": "minimal",
+      "latency_s": 12.835,
+      "est_cost_usd": 0.039408,
+      "usage": {
+        "total_input_tokens": 1299,
+        "total_output_tokens": 1120,
+        "total_thought_tokens": 386,
+        "total_tokens": 2805
+      },
+      "image_count": 1,
+      "abstained": false
+    },
+    {
+      "timestamp": "2026-12-09T16:30:13.670994+00:00",
+      "task_label": "T14_inpaint_no_photo",
+      "cache_key": "89bd28138ef97804eb9bdb75",
+      "cached": false,
+      "model": "gemini-nano-banana-3",
+      "image_size": "1K",
+      "thinking_level": "minimal",
+      "latency_s": 14.717,
+      "est_cost_usd": 0.039282,
+      "usage": {
+        "total_input_tokens": 1308,
+        "total_output_tokens": 1120,
+        "total_thought_tokens": 372,
+        "total_tokens": 2800
+      },
+      "image_count": 1,
+      "abstained": false
+    },
+    {
+      "timestamp": "2026-12-09T16:30:26.483271+00:00",
+      "task_label": "T14_sprite_coat",
+      "cache_key": "98201b0d37c6cd81b5e09058",
+      "cached": false,
+      "model": "gemini-nano-banana-3",
+      "image_size": "1K",
+      "thinking_level": "minimal",
+      "latency_s": 11.814,
+      "est_cost_usd": 0.039157,
+      "usage": {
+        "total_input_tokens": 1278,
+        "total_output_tokens": 1120,
+        "total_thought_tokens": 364,
+        "total_tokens": 2762
+      },
+      "image_count": 1,
+      "abstained": false
+    },
+    {
+      "timestamp": "2026-12-09T16:30:39.622633+00:00",
+      "task_label": "T14_inpaint_no_coat",
+      "cache_key": "a56eb83c56c3564c373357f1",
+      "cached": false,
+      "model": "gemini-nano-banana-3",
+      "image_size": "1K",
+      "thinking_level": "minimal",
+      "latency_s": 12.72,
+      "est_cost_usd": 0.03978,
+      "usage": {
+        "total_input_tokens": 1293,
+        "total_output_tokens": 1120,
+        "total_thought_tokens": 424,
+        "total_tokens": 2837
+      },
+      "image_count": 1,
+      "abstained": false
+    },
+    {
+      "timestamp": "2026-12-09T16:30:52.504100+00:00",
+      "task_label": "T14_sprite_phone",
+      "cache_key": "05dac5c1773e94552aa952ac",
+      "cached": false,
+      "model": "gemini-nano-banana-3",
+      "image_size": "1K",
+      "thinking_level": "minimal",
+      "latency_s": 11.955,
+      "est_cost_usd": 0.039196,
+      "usage": {
+        "total_input_tokens": 1271,
+        "total_output_tokens": 1120,
+        "total_thought_tokens": 369,
+        "total_tokens": 2760
+      },
+      "image_count": 1,
+      "abstained": false
+    },
+    {
+      "timestamp": "2026-12-09T16:31:06.001728+00:00",
+      "task_label": "T14_inpaint_no_phone",
+      "cache_key": "55395e26aeb51e134423bd2d",
+      "cached": false,
+      "model": "gemini-nano-banana-3",
+      "image_size": "1K",
+      "thinking_level": "minimal",
+      "latency_s": 13.087,
+      "est_cost_usd": 0.039108,
+      "usage": {
+        "total_input_tokens": 1292,
+        "total_output_tokens": 1120,
+        "total_thought_tokens": 357,
+        "total_tokens": 2769
+      },
+      "image_count": 1,
+      "abstained": false
+    },
+    {
+      "timestamp": "2026-12-09T16:31:35.438243+00:00",
+      "task_label": "T15_state_drawer_open",
+      "cache_key": "006c7e36e2f4991c3267b061",
+      "cached": false,
+      "model": "gemini-nano-banana-3",
+      "image_size": "1K",
+      "thinking_level": "minimal",
+      "latency_s": 15.896,
+      "est_cost_usd": 0.038943,
+      "usage": {
+        "total_input_tokens": 1289,
+        "total_output_tokens": 1120,
+        "total_thought_tokens": 341,
+        "total_tokens": 2750
+      },
+      "image_count": 1,
+      "abstained": false
+    },
+    {
+      "timestamp": "2026-12-09T16:31:49.895883+00:00",
+      "task_label": "T15_state_door_open",
+      "cache_key": "67185d5236ce2405f1d4d8e7",
+      "cached": false,
+      "model": "gemini-nano-banana-3",
+      "image_size": "1K",
+      "thinking_level": "minimal",
+      "latency_s": 13.466,
+      "est_cost_usd": 0.040116,
+      "usage": {
+        "total_input_tokens": 1304,
+        "total_output_tokens": 1120,
+        "total_thought_tokens": 456,
+        "total_tokens": 2880
+      },
+      "image_count": 1,
+      "abstained": false
+    },
+    {
+      "timestamp": "2026-12-09T16:32:03.576280+00:00",
+      "task_label": "T15_state_photo_backside",
+      "cache_key": "fb6e4d328ee47566d2713a31",
+      "cached": false,
+      "model": "gemini-nano-banana-3",
+      "image_size": "1K",
+      "thinking_level": "minimal",
+      "latency_s": 12.767,
+      "est_cost_usd": 0.040331,
+      "usage": {
+        "total_input_tokens": 1314,
+        "total_output_tokens": 1120,
+        "total_thought_tokens": 476,
+        "total_tokens": 2910
+      },
+      "image_count": 1,
+      "abstained": false
+    },
+    {
+      "timestamp": "2026-12-09T16:32:17.224344+00:00",
+      "task_label": "T15_sprite_key",
+      "cache_key": "53df201af81a114f2bfa7b45",
+      "cached": false,
+      "model": "gemini-nano-banana-3",
+      "image_size": "1K",
+      "thinking_level": "minimal",
+      "latency_s": 13.226,
+      "est_cost_usd": 0.038965,
+      "usage": {
+        "total_input_tokens": 1270,
+        "total_output_tokens": 1120,
+        "total_thought_tokens": 346,
+        "total_tokens": 2736
+      },
+      "image_count": 1,
+      "abstained": false
+    },
+    {
+      "timestamp": "2026-12-09T16:32:31.306949+00:00",
+      "task_label": "T15_state_under_desk_key_taken",
+      "cache_key": "53e27771ea8cbd32c1b6a043",
+      "cached": false,
+      "model": "gemini-nano-banana-3",
+      "image_size": "1K",
+      "thinking_level": "minimal",
+      "latency_s": 13.698,
+      "est_cost_usd": 0.039568,
+      "usage": {
+        "total_input_tokens": 1272,
+        "total_output_tokens": 1120,
+        "total_thought_tokens": 406,
+        "total_tokens": 2798
+      },
+      "image_count": 1,
+      "abstained": false
+    },
+    {
+      "timestamp": "2026-12-09T16:32:45.555017+00:00",
+      "task_label": "T15_T16_state_lamp_off",
+      "cache_key": "037b4cba568e7dbda667df0b",
+      "cached": false,
+      "model": "gemini-nano-banana-3",
+      "image_size": "1K",
+      "thinking_level": "minimal",
+      "latency_s": 13.834,
+      "est_cost_usd": 0.040427,
+      "usage": {
+        "total_input_tokens": 1318,
+        "total_output_tokens": 1120,
+        "total_thought_tokens": 485,
+        "total_tokens": 2923
+      },
+      "image_count": 1,
+      "abstained": false
+    },
+    {
+      "timestamp": "2026-12-09T16:33:50.593273+00:00",
+      "task_label": "detective_25d_step1_turnaround_master",
+      "cache_key": "09910809ab723d62834d13ef",
+      "cached": false,
+      "model": "gemini-nano-banana-3",
+      "image_size": "1K",
+      "thinking_level": "medium",
+      "latency_s": 21.982,
+      "est_cost_usd": 0.047692,
+      "usage": {
+        "total_input_tokens": 1448,
+        "total_output_tokens": 1120,
+        "total_thought_tokens": 1192,
+        "total_tokens": 3760
+      },
+      "image_count": 1,
+      "abstained": false
+    },
+    {
+      "timestamp": "2026-12-09T16:37:00.747500+00:00",
+      "task_label": "protagonist_25d_step1_turnaround_master",
+      "cache_key": "236a19c33a86d149e95412a7",
+      "cached": false,
+      "model": "gemini-nano-banana-3",
+      "image_size": "1K",
+      "thinking_level": "medium",
+      "latency_s": 22.578,
+      "est_cost_usd": 0.052163,
+      "usage": {
+        "total_input_tokens": 1649,
+        "total_output_tokens": 1120,
+        "total_thought_tokens": 1609,
+        "total_tokens": 4378
+      },
+      "image_count": 1,
+      "abstained": false
+    },
+    {
+      "timestamp": "2026-12-09T16:38:46.948772+00:00",
+      "task_label": "protagonist_25d_step1_turnaround_boyish",
+      "cache_key": "4d7f02d7f35e53e757ca6413",
+      "cached": false,
+      "model": "gemini-nano-banana-3",
+      "image_size": "1K",
+      "thinking_level": "medium",
+      "latency_s": 23.429,
+      "est_cost_usd": 0.053538,
+      "usage": {
+        "total_input_tokens": 1719,
+        "total_output_tokens": 1120,
+        "total_thought_tokens": 1736,
+        "total_tokens": 4575
+      },
+      "image_count": 1,
+      "abstained": false
+    },
+    {
+      "timestamp": "2026-12-09T16:41:06.833533+00:00",
+      "task_label": "protagonist_25d_step2_walk_S",
+      "cache_key": "3dc5358000bc181cd2cf3a7d",
+      "cached": false,
+      "model": "gemini-nano-banana-3",
+      "image_size": "1K",
+      "thinking_level": "medium",
+      "latency_s": 22.632,
+      "est_cost_usd": 0.053115,
+      "usage": {
+        "total_input_tokens": 1710,
+        "total_output_tokens": 1120,
+        "total_thought_tokens": 1695,
+        "total_tokens": 4525
+      },
+      "image_count": 1,
+      "abstained": false
+    },
+    {
+      "timestamp": "2026-12-09T16:41:34.479442+00:00",
+      "task_label": "protagonist_25d_step2_walk_SE",
+      "cache_key": "9d8cc7fdc6b4a6db633100f5",
+      "cached": false,
+      "model": "gemini-nano-banana-3",
+      "image_size": "1K",
+      "thinking_level": "medium",
+      "latency_s": 27.148,
+      "est_cost_usd": 0.059432,
+      "usage": {
+        "total_input_tokens": 1715,
+        "total_output_tokens": 1120,
+        "total_thought_tokens": 2326,
+        "total_tokens": 5161
+      },
+      "image_count": 1,
+      "abstained": false
+    },
+    {
+      "timestamp": "2026-12-09T16:42:02.512402+00:00",
+      "task_label": "protagonist_25d_step2_walk_E",
+      "cache_key": "67f1ae44d09d968c614fd293",
+      "cached": false,
+      "model": "gemini-nano-banana-3",
+      "image_size": "1K",
+      "thinking_level": "medium",
+      "latency_s": 27.595,
+      "est_cost_usd": 0.066505,
+      "usage": {
+        "total_input_tokens": 1710,
+        "total_output_tokens": 1120,
+        "total_thought_tokens": 3034,
+        "total_tokens": 5864
+      },
+      "image_count": 1,
+      "abstained": false
+    },
+    {
+      "timestamp": "2026-12-09T16:42:30.099960+00:00",
+      "task_label": "protagonist_25d_step2_walk_NE",
+      "cache_key": "7d8998c01807bb6e2dad81b3",
+      "cached": false,
+      "model": "gemini-nano-banana-3",
+      "image_size": "1K",
+      "thinking_level": "medium",
+      "latency_s": 27.164,
+      "est_cost_usd": 0.062854,
+      "usage": {
+        "total_input_tokens": 1716,
+        "total_output_tokens": 1120,
+        "total_thought_tokens": 2668,
+        "total_tokens": 5504
+      },
+      "image_count": 1,
+      "abstained": false
+    },
+    {
+      "timestamp": "2026-12-09T16:42:58.669385+00:00",
+      "task_label": "protagonist_25d_step2_walk_N",
+      "cache_key": "db7808b37c5d9f3ecafa5230",
+      "cached": false,
+      "model": "gemini-nano-banana-3",
+      "image_size": "1K",
+      "thinking_level": "medium",
+      "latency_s": 28.144,
+      "est_cost_usd": 0.063508,
+      "usage": {
+        "total_input_tokens": 1712,
+        "total_output_tokens": 1120,
+        "total_thought_tokens": 2734,
+        "total_tokens": 5566
+      },
+      "image_count": 1,
+      "abstained": false
+    },
+    {
+      "timestamp": "2026-12-09T16:43:16.043861+00:00",
+      "task_label": "protagonist_25d_step3_sit_sofa_se",
+      "cache_key": "d642fdc16d5bd9668e8a098d",
+      "cached": false,
+      "model": "gemini-nano-banana-3",
+      "image_size": "1K",
+      "thinking_level": "medium",
+      "latency_s": 15.608,
+      "est_cost_usd": 0.04896,
+      "usage": {
+        "total_input_tokens": 1627,
+        "total_output_tokens": 1120,
+        "total_thought_tokens": 1292,
+        "total_tokens": 4039
+      },
+      "image_count": 1,
+      "abstained": false
+    },
+    {
+      "timestamp": "2026-12-09T16:43:33.298585+00:00",
+      "task_label": "protagonist_25d_step3_sit_chair_sw",
+      "cache_key": "742de967a373593bbf86c2ec",
+      "cached": false,
+      "model": "gemini-nano-banana-3",
+      "image_size": "1K",
+      "thinking_level": "medium",
+      "latency_s": 16.774,
+      "est_cost_usd": 0.049961,
+      "usage": {
+        "total_input_tokens": 1634,
+        "total_output_tokens": 1120,
+        "total_thought_tokens": 1391,
+        "total_tokens": 4145
+      },
+      "image_count": 1,
+      "abstained": false
+    },
+    {
+      "timestamp": "2026-12-09T17:01:34.185040+00:00",
+      "task_label": "protagonist_25d_step3_profile_sit_sofa_se",
+      "cache_key": "61646de152e624f162f5f8e5",
+      "cached": false,
+      "model": "gemini-nano-banana-3",
+      "image_size": "1K",
+      "thinking_level": "medium",
+      "latency_s": 27.224,
+      "est_cost_usd": 0.059548,
+      "usage": {
+        "total_input_tokens": 1672,
+        "total_output_tokens": 1120,
+        "total_thought_tokens": 2344,
+        "total_tokens": 5136
+      },
+      "image_count": 1,
+      "abstained": false
+    },
+    {
+      "timestamp": "2026-12-09T17:01:57.449182+00:00",
+      "task_label": "protagonist_25d_step3_profile_sit_chair_sw",
+      "cache_key": "07ca43cbfd8224e7ab1bd8c5",
+      "cached": false,
+      "model": "gemini-nano-banana-3",
+      "image_size": "1K",
+      "thinking_level": "medium",
+      "latency_s": 22.695,
+      "est_cost_usd": 0.054445,
+      "usage": {
+        "total_input_tokens": 1663,
+        "total_output_tokens": 1120,
+        "total_thought_tokens": 1835,
+        "total_tokens": 4618
+      },
+      "image_count": 1,
+      "abstained": false
+    },
+    {
+      "timestamp": "2026-12-09T17:14:05.039542+00:00",
+      "task_label": "T15_state_desk_seated_no_photo",
+      "cache_key": "03b329f71947323f7393c2aa",
+      "cached": false,
+      "model": "gemini-nano-banana-3",
+      "image_size": "1K",
+      "thinking_level": "minimal",
+      "latency_s": 13.251,
+      "est_cost_usd": 0.039765,
+      "usage": {
+        "total_input_tokens": 1343,
+        "total_output_tokens": 1120,
+        "total_thought_tokens": 415,
+        "total_tokens": 2878
+      },
+      "image_count": 1,
+      "abstained": false
+    },
+    {
+      "timestamp": "2026-12-09T17:22:08.044950+00:00",
+      "task_label": "protagonist_25d_step2_walk8_E",
+      "cache_key": "9e195d9db7c8a5f185d1636f",
+      "cached": false,
+      "model": "gemini-nano-banana-3",
+      "image_size": "2K",
+      "thinking_level": "medium",
+      "latency_s": 36.401,
+      "est_cost_usd": 0.080638,
+      "usage": {
+        "total_input_tokens": 2225,
+        "total_output_tokens": 1680,
+        "total_thought_tokens": 2690,
+        "total_tokens": 6595
+      },
+      "image_count": 1,
+      "abstained": false
+    },
+    {
+      "timestamp": "2026-12-09T17:23:13.990399+00:00",
+      "task_label": "protagonist_25d_step2_walk8_S",
+      "cache_key": "b210106a68da33be21c96295",
+      "cached": false,
+      "model": "gemini-nano-banana-3",
+      "image_size": "2K",
+      "thinking_level": "medium",
+      "latency_s": 33.211,
+      "est_cost_usd": 0.073249,
+      "usage": {
+        "total_input_tokens": 2306,
+        "total_output_tokens": 1680,
+        "total_thought_tokens": 1939,
+        "total_tokens": 5925
+      },
+      "image_count": 1,
+      "abstained": false
+    },
+    {
+      "timestamp": "2026-12-09T17:23:37.601459+00:00",
+      "task_label": "protagonist_25d_step2_walk8_SE",
+      "cache_key": "73c5be81141bf35a7879b603",
+      "cached": false,
+      "model": "gemini-nano-banana-3",
+      "image_size": "2K",
+      "thinking_level": "medium",
+      "latency_s": 22.289,
+      "est_cost_usd": 0.062565,
+      "usage": {
+        "total_input_tokens": 2230,
+        "total_output_tokens": 1680,
+        "total_thought_tokens": 882,
+        "total_tokens": 4792
+      },
+      "image_count": 1,
+      "abstained": false
+    },
+    {
+      "timestamp": "2026-12-09T17:24:37.034779+00:00",
+      "task_label": "protagonist_25d_step2_walk8_NE",
+      "cache_key": "9c86732288f6031d50d21200",
+      "cached": false,
+      "model": "gemini-nano-banana-3",
+      "image_size": "2K",
+      "thinking_level": "medium",
+      "latency_s": 58.198,
+      "est_cost_usd": 0.118867,
+      "usage": {
+        "total_input_tokens": 2231,
+        "total_output_tokens": 1680,
+        "total_thought_tokens": 6512,
+        "total_tokens": 10423
+      },
+      "image_count": 1,
+      "abstained": false
+    },
+    {
+      "timestamp": "2026-12-09T17:25:14.964790+00:00",
+      "task_label": "protagonist_25d_step2_walk8_N",
+      "cache_key": "abbd63f81acd30b5f7844719",
+      "cached": false,
+      "model": "gemini-nano-banana-3",
+      "image_size": "2K",
+      "thinking_level": "medium",
+      "latency_s": 36.67,
+      "est_cost_usd": 0.073842,
+      "usage": {
+        "total_input_tokens": 2308,
+        "total_output_tokens": 1680,
+        "total_thought_tokens": 1998,
+        "total_tokens": 5986
+      },
+      "image_count": 1,
+      "abstained": false
+    },
+    {
+      "timestamp": "2026-12-09T17:26:39.702754+00:00",
+      "task_label": "protagonist_25d_step2_walk_half_S",
+      "cache_key": "536251db7de6a058f5802e84",
+      "cached": false,
+      "model": "gemini-nano-banana-3",
+      "image_size": "1K",
+      "thinking_level": "medium",
+      "latency_s": 14.034,
+      "est_cost_usd": 0.043222,
+      "usage": {
+        "total_input_tokens": 1775,
+        "total_output_tokens": 1120,
+        "total_thought_tokens": 696,
+        "total_tokens": 3591
+      },
+      "image_count": 1,
+      "abstained": false
+    },
+    {
+      "timestamp": "2026-12-09T17:27:26.384968+00:00",
+      "task_label": "protagonist_25d_step2_walk_half_N",
+      "cache_key": "718020f3639e5ae2036bc7cd",
+      "cached": false,
+      "model": "gemini-nano-banana-3",
+      "image_size": "1K",
+      "thinking_level": "medium",
+      "latency_s": 45.979,
+      "est_cost_usd": 0.078502,
+      "usage": {
+        "total_input_tokens": 1768,
+        "total_output_tokens": 1120,
+        "total_thought_tokens": 4225,
+        "total_tokens": 7113
+      },
+      "image_count": 1,
+      "abstained": false
+    },
+    {
+      "timestamp": "2026-12-09T17:28:22.146752+00:00",
+      "task_label": "protagonist_25d_pvp_depth_turnaround",
+      "cache_key": "047e01e10e84a0aa095463c9",
+      "cached": false,
+      "model": "gemini-nano-banana-3",
+      "image_size": "1K",
+      "thinking_level": "minimal",
+      "latency_s": 17.746,
+      "est_cost_usd": 0.042103,
+      "usage": {
+        "total_input_tokens": 1355,
+        "total_output_tokens": 1120,
+        "total_thought_tokens": 647,
+        "total_tokens": 3122
+      },
+      "image_count": 1,
+      "abstained": false
+    },
+    {
+      "timestamp": "2026-12-09T17:28:42.182989+00:00",
+      "task_label": "protagonist_25d_pvp_normals_turnaround",
+      "cache_key": "46d42619efbe2eb4f13649ee",
+      "cached": false,
+      "model": "gemini-nano-banana-3",
+      "image_size": "1K",
+      "thinking_level": "medium",
+      "latency_s": 19.58,
+      "est_cost_usd": 0.050307,
+      "usage": {
+        "total_input_tokens": 1438,
+        "total_output_tokens": 1120,
+        "total_thought_tokens": 1455,
+        "total_tokens": 4013
+      },
+      "image_count": 1,
+      "abstained": false
+    },
+    {
+      "timestamp": "2026-12-09T17:28:54.886790+00:00",
+      "task_label": "protagonist_25d_pvp_depth_seated",
+      "cache_key": "327c0edf22855f8d39e7689a",
+      "cached": false,
+      "model": "gemini-nano-banana-3",
+      "image_size": "1K",
+      "thinking_level": "minimal",
+      "latency_s": 12.303,
+      "est_cost_usd": 0.043552,
+      "usage": {
+        "total_input_tokens": 1355,
+        "total_output_tokens": 1120,
+        "total_thought_tokens": 792,
+        "total_tokens": 3267
+      },
+      "image_count": 1,
+      "abstained": false
+    },
+    {
+      "timestamp": "2026-12-09T17:29:10.284873+00:00",
+      "task_label": "protagonist_25d_pvp_normals_seated",
+      "cache_key": "7522364e0ef08c7eccff4b82",
+      "cached": false,
+      "model": "gemini-nano-banana-3",
+      "image_size": "1K",
+      "thinking_level": "medium",
+      "latency_s": 15.013,
+      "est_cost_usd": 0.048727,
+      "usage": {
+        "total_input_tokens": 1438,
+        "total_output_tokens": 1120,
+        "total_thought_tokens": 1297,
+        "total_tokens": 3855
+      },
+      "image_count": 1,
+      "abstained": false
+    },
+    {
+      "timestamp": "2026-12-09T17:29:22.837708+00:00",
+      "task_label": "protagonist_25d_pvp_depth_walk_half_S",
+      "cache_key": "a7419c3ad7b286aa3fde493b",
+      "cached": false,
+      "model": "gemini-nano-banana-3",
+      "image_size": "1K",
+      "thinking_level": "minimal",
+      "latency_s": 12.1,
+      "est_cost_usd": 0.040512,
+      "usage": {
+        "total_input_tokens": 1355,
+        "total_output_tokens": 1120,
+        "total_thought_tokens": 488,
+        "total_tokens": 2963
+      },
+      "image_count": 1,
+      "abstained": false
+    },
+    {
+      "timestamp": "2026-12-09T17:29:39.371399+00:00",
+      "task_label": "protagonist_25d_pvp_normals_walk_half_S",
+      "cache_key": "a9ad205001da6f1dc696171d",
+      "cached": false,
+      "model": "gemini-nano-banana-3",
+      "image_size": "1K",
+      "thinking_level": "medium",
+      "latency_s": 16.106,
+      "est_cost_usd": 0.042837,
+      "usage": {
+        "total_input_tokens": 1438,
+        "total_output_tokens": 1120,
+        "total_thought_tokens": 708,
+        "total_tokens": 3266
+      },
+      "image_count": 1,
+      "abstained": false
+    },
+    {
+      "timestamp": "2026-12-09T17:29:52.674721+00:00",
+      "task_label": "protagonist_25d_pvp_depth_walk8_SE",
+      "cache_key": "87fd8176fddaf9948c705e1b",
+      "cached": false,
+      "model": "gemini-nano-banana-3",
+      "image_size": "1K",
+      "thinking_level": "minimal",
+      "latency_s": 12.408,
+      "est_cost_usd": 0.042033,
+      "usage": {
+        "total_input_tokens": 1355,
+        "total_output_tokens": 1120,
+        "total_thought_tokens": 640,
+        "total_tokens": 3115
+      },
+      "image_count": 1,
+      "abstained": false
+    },
+    {
+      "timestamp": "2026-12-09T17:30:09.392523+00:00",
+      "task_label": "protagonist_25d_pvp_normals_walk8_SE",
+      "cache_key": "75c75c1424bd859bfb464dda",
+      "cached": false,
+      "model": "gemini-nano-banana-3",
+      "image_size": "1K",
+      "thinking_level": "medium",
+      "latency_s": 15.974,
+      "est_cost_usd": 0.042397,
+      "usage": {
+        "total_input_tokens": 1438,
+        "total_output_tokens": 1120,
+        "total_thought_tokens": 664,
+        "total_tokens": 3222
+      },
+      "image_count": 1,
+      "abstained": false
+    },
+    {
+      "timestamp": "2026-12-09T17:30:23.550503+00:00",
+      "task_label": "protagonist_25d_pvp_depth_walk8_E",
+      "cache_key": "8013d072932b35cddab1d373",
+      "cached": false,
+      "model": "gemini-nano-banana-3",
+      "image_size": "1K",
+      "thinking_level": "minimal",
+      "latency_s": 13.171,
+      "est_cost_usd": 0.042192,
+      "usage": {
+        "total_input_tokens": 1355,
+        "total_output_tokens": 1120,
+        "total_thought_tokens": 656,
+        "total_tokens": 3131
+      },
+      "image_count": 1,
+      "abstained": false
+    },
+    {
+      "timestamp": "2026-12-09T17:30:42.129157+00:00",
+      "task_label": "protagonist_25d_pvp_normals_walk8_E",
+      "cache_key": "c5062579d291fa8b0db279ae",
+      "cached": false,
+      "model": "gemini-nano-banana-3",
+      "image_size": "1K",
+      "thinking_level": "medium",
+      "latency_s": 17.831,
+      "est_cost_usd": 0.053267,
+      "usage": {
+        "total_input_tokens": 1438,
+        "total_output_tokens": 1120,
+        "total_thought_tokens": 1751,
+        "total_tokens": 4309
+      },
+      "image_count": 1,
+      "abstained": false
+    },
+    {
+      "timestamp": "2026-12-09T17:30:56.449570+00:00",
+      "task_label": "protagonist_25d_pvp_depth_walk8_NE",
+      "cache_key": "b434ba50735d918b727eedfd",
+      "cached": false,
+      "model": "gemini-nano-banana-3",
+      "image_size": "1K",
+      "thinking_level": "minimal",
+      "latency_s": 13.368,
+      "est_cost_usd": 0.041952,
+      "usage": {
+        "total_input_tokens": 1355,
+        "total_output_tokens": 1120,
+        "total_thought_tokens": 632,
+        "total_tokens": 3107
+      },
+      "image_count": 1,
+      "abstained": false
+    },
+    {
+      "timestamp": "2026-12-09T17:31:10.751990+00:00",
+      "task_label": "protagonist_25d_pvp_normals_walk8_NE",
+      "cache_key": "15cb8f3bb6e3ea03f91e89c3",
+      "cached": false,
+      "model": "gemini-nano-banana-3",
+      "image_size": "1K",
+      "thinking_level": "medium",
+      "latency_s": 13.597,
+      "est_cost_usd": 0.041997,
+      "usage": {
+        "total_input_tokens": 1438,
+        "total_output_tokens": 1120,
+        "total_thought_tokens": 624,
+        "total_tokens": 3182
+      },
+      "image_count": 1,
+      "abstained": false
+    },
+    {
+      "timestamp": "2026-12-09T17:31:23.555232+00:00",
+      "task_label": "protagonist_25d_pvp_depth_walk_half_N",
+      "cache_key": "88c8396ef4e48af6375389df",
+      "cached": false,
+      "model": "gemini-nano-banana-3",
+      "image_size": "1K",
+      "thinking_level": "minimal",
+      "latency_s": 12.057,
+      "est_cost_usd": 0.040822,
+      "usage": {
+        "total_input_tokens": 1355,
+        "total_output_tokens": 1120,
+        "total_thought_tokens": 519,
+        "total_tokens": 2994
+      },
+      "image_count": 1,
+      "abstained": false
+    },
+    {
+      "timestamp": "2026-12-09T17:31:38.334894+00:00",
+      "task_label": "protagonist_25d_pvp_normals_walk_half_N",
+      "cache_key": "9326c57754552eccace3e719",
+      "cached": false,
+      "model": "gemini-nano-banana-3",
+      "image_size": "1K",
+      "thinking_level": "medium",
+      "latency_s": 14.465,
+      "est_cost_usd": 0.046537,
+      "usage": {
+        "total_input_tokens": 1438,
+        "total_output_tokens": 1120,
+        "total_thought_tokens": 1078,
+        "total_tokens": 3636
+      },
+      "image_count": 1,
+      "abstained": false
+    },
+    {
+      "timestamp": "2026-12-09T17:41:27.983135+00:00",
+      "task_label": "Phase5_clue_coat_tag",
+      "cache_key": "cf5998e48ac527f29bf4a743",
+      "cached": false,
+      "model": "gemini-nano-banana-3",
+      "image_size": "1K",
+      "thinking_level": "minimal",
+      "latency_s": 14.755,
+      "est_cost_usd": 0.040486,
+      "usage": {
+        "total_input_tokens": 1351,
+        "total_output_tokens": 1120,
+        "total_thought_tokens": 486,
+        "total_tokens": 2957
+      },
+      "image_count": 1,
+      "abstained": false
+    },
+    {
+      "timestamp": "2026-12-09T17:41:42.291663+00:00",
+      "task_label": "Phase5_clue_typewriter_page",
+      "cache_key": "31f2a6b3199685220e214a6f",
+      "cached": false,
+      "model": "gemini-nano-banana-3",
+      "image_size": "1K",
+      "thinking_level": "minimal",
+      "latency_s": 13.787,
+      "est_cost_usd": 0.041005,
+      "usage": {
+        "total_input_tokens": 1370,
+        "total_output_tokens": 1120,
+        "total_thought_tokens": 535,
+        "total_tokens": 3025
+      },
+      "image_count": 1,
+      "abstained": false
+    },
+    {
+      "timestamp": "2026-12-09T17:41:54.458937+00:00",
+      "task_label": "Phase5_clue_license_closeup",
+      "cache_key": "9194aaced407b547f850373f",
+      "cached": false,
+      "model": "gemini-nano-banana-3",
+      "image_size": "1K",
+      "thinking_level": "minimal",
+      "latency_s": 11.852,
+      "est_cost_usd": 0.04145,
+      "usage": {
+        "total_input_tokens": 1340,
+        "total_output_tokens": 1120,
+        "total_thought_tokens": 584,
+        "total_tokens": 3044
+      },
+      "image_count": 1,
+      "abstained": false
+    },
+    {
+      "timestamp": "2026-12-09T23:48:50.989206+00:00",
+      "task_label": "T18_motel_room_408_master",
+      "cache_key": "54d59d857857fe96d857b248",
+      "cached": false,
+      "model": "gemini-nano-banana-3",
+      "image_size": "1K",
+      "thinking_level": "medium",
+      "latency_s": 19.917,
+      "est_cost_usd": 0.053277,
+      "usage": {
+        "total_input_tokens": 305,
+        "total_output_tokens": 1120,
+        "total_thought_tokens": 1922,
+        "total_tokens": 3347
+      },
+      "image_count": 1,
+      "abstained": false
+    },
+    {
+      "timestamp": "2026-12-09T23:49:06.601991+00:00",
+      "task_label": "T18_motel_room_408_t01_depth",
+      "cache_key": "6814037a289a6453758dbb12",
+      "cached": false,
+      "model": "gemini-nano-banana-3",
+      "image_size": "1K",
+      "thinking_level": "minimal",
+      "latency_s": 15.202,
+      "est_cost_usd": 0.045562,
+      "usage": {
+        "total_input_tokens": 1355,
+        "total_output_tokens": 1120,
+        "total_thought_tokens": 993,
+        "total_tokens": 3468
+      },
+      "image_count": 1,
+      "abstained": false
+    },
+    {
+      "timestamp": "2026-12-09T23:50:53.705588+00:00",
+      "task_label": "T18_motel_room_408_master",
+      "cache_key": "54d59d857857fe96d857b248",
+      "cached": true,
+      "model": "gemini-nano-banana-3",
+      "image_size": "1K",
+      "est_cost_usd": 0.0
+    },
+    {
+      "timestamp": "2026-12-09T23:50:53.855391+00:00",
+      "task_label": "T18_motel_room_408_t01_depth",
+      "cache_key": "6814037a289a6453758dbb12",
+      "cached": true,
+      "model": "gemini-nano-banana-3",
+      "image_size": "1K",
+      "est_cost_usd": 0.0
+    },
+    {
+      "timestamp": "2026-12-09T23:51:07.746666+00:00",
+      "task_label": "T18_motel_room_408_t07_normals",
+      "cache_key": "fc47bf250dc5154178338e34",
+      "cached": false,
+      "model": "gemini-nano-banana-3",
+      "image_size": "1K",
+      "thinking_level": "minimal",
+      "latency_s": 13.439,
+      "est_cost_usd": 0.043427,
+      "usage": {
+        "total_input_tokens": 1438,
+        "total_output_tokens": 1120,
+        "total_thought_tokens": 767,
+        "total_tokens": 3325
+      },
+      "image_count": 1,
+      "abstained": false
+    },
+    {
+      "timestamp": "2026-12-09T23:51:19.899722+00:00",
+      "task_label": "T18_motel_room_408_t02_furniture_and_room",
+      "cache_key": "44563d01394efe96cb3d4e23",
+      "cached": false,
+      "model": "gemini-nano-banana-3",
+      "image_size": "1K",
+      "thinking_level": "minimal",
+      "latency_s": 11.502,
+      "est_cost_usd": 0.042069,
+      "usage": {
+        "total_input_tokens": 1213,
+        "total_output_tokens": 1120,
+        "total_thought_tokens": 665,
+        "total_tokens": 2998
+      },
+      "image_count": 1,
+      "abstained": false
+    },
+    {
+      "timestamp": "2026-12-09T23:51:31.913173+00:00",
+      "task_label": "T18_motel_room_408_t02_props_and_clues",
+      "cache_key": "7409d37a07d36002c2729651",
+      "cached": false,
+      "model": "gemini-nano-banana-3",
+      "image_size": "1K",
+      "thinking_level": "minimal",
+      "latency_s": 11.596,
+      "est_cost_usd": 0.040907,
+      "usage": {
+        "total_input_tokens": 1225,
+        "total_output_tokens": 1120,
+        "total_thought_tokens": 547,
+        "total_tokens": 2892
+      },
+      "image_count": 1,
+      "abstained": false
+    },
+    {
+      "timestamp": "2026-12-09T23:51:45.978690+00:00",
+      "task_label": "T18_motel_room_408_t03_semantic",
+      "cache_key": "fa3a552f116226f0cfcbd6fe",
+      "cached": false,
+      "model": "gemini-nano-banana-3",
+      "image_size": "1K",
+      "thinking_level": "minimal",
+      "latency_s": 13.739,
+      "est_cost_usd": 0.045034,
+      "usage": {
+        "total_input_tokens": 1303,
+        "total_output_tokens": 1120,
+        "total_thought_tokens": 948,
+        "total_tokens": 3371
+      },
+      "image_count": 1,
+      "abstained": false
+    },
+    {
+      "timestamp": "2026-12-09T23:51:58.320852+00:00",
+      "task_label": "T18_motel_room_408_t05_walkable_floor",
+      "cache_key": "13cba114c41879d6160dafdd",
+      "cached": false,
+      "model": "gemini-nano-banana-3",
+      "image_size": "1K",
+      "thinking_level": "minimal",
+      "latency_s": 11.96,
+      "est_cost_usd": 0.041163,
+      "usage": {
+        "total_input_tokens": 1202,
+        "total_output_tokens": 1120,
+        "total_thought_tokens": 576,
+        "total_tokens": 2898
+      },
+      "image_count": 1,
+      "abstained": false
+    },
+    {
+      "timestamp": "2026-12-09T23:52:09.640071+00:00",
+      "task_label": "T18_motel_room_408_t05_seatable_surfaces",
+      "cache_key": "2d24e9ade8ccf4a8b0bb99fd",
+      "cached": false,
+      "model": "gemini-nano-banana-3",
+      "image_size": "1K",
+      "thinking_level": "minimal",
+      "latency_s": 11.041,
+      "est_cost_usd": 0.040033,
+      "usage": {
+        "total_input_tokens": 1209,
+        "total_output_tokens": 1120,
+        "total_thought_tokens": 462,
+        "total_tokens": 2791
+      },
+      "image_count": 1,
+      "abstained": false
+    },
+    {
+      "timestamp": "2026-12-09T23:52:21.266425+00:00",
+      "task_label": "T18_motel_room_408_t05_pickup_one_hand",
+      "cache_key": "c8f16f33b6136f5e7a1463e1",
+      "cached": false,
+      "model": "gemini-nano-banana-3",
+      "image_size": "1K",
+      "thinking_level": "minimal",
+      "latency_s": 11.282,
+      "est_cost_usd": 0.040871,
+      "usage": {
+        "total_input_tokens": 1201,
+        "total_output_tokens": 1120,
+        "total_thought_tokens": 547,
+        "total_tokens": 2868
+      },
+      "image_count": 1,
+      "abstained": false
+    },
+    {
+      "timestamp": "2026-12-09T23:52:32.253675+00:00",
+      "task_label": "T18_motel_room_408_t05_flat_placement",
+      "cache_key": "d1a97800870e11f5cbcf42dd",
+      "cached": false,
+      "model": "gemini-nano-banana-3",
+      "image_size": "1K",
+      "thinking_level": "minimal",
+      "latency_s": 10.715,
+      "est_cost_usd": 0.039881,
+      "usage": {
+        "total_input_tokens": 1201,
+        "total_output_tokens": 1120,
+        "total_thought_tokens": 448,
+        "total_tokens": 2769
+      },
+      "image_count": 1,
+      "abstained": false
+    },
+    {
+      "timestamp": "2026-12-09T23:52:45.628379+00:00",
+      "task_label": "T18_motel_room_408_t05_hidden_key",
+      "cache_key": "eac06d2c9b2a484e7baebf59",
+      "cached": false,
+      "model": "gemini-nano-banana-3",
+      "image_size": "1K",
+      "thinking_level": "minimal",
+      "latency_s": 13.083,
+      "est_cost_usd": 0.040814,
+      "usage": {
+        "total_input_tokens": 1203,
+        "total_output_tokens": 1120,
+        "total_thought_tokens": 541,
+        "total_tokens": 2864
+      },
+      "image_count": 1,
+      "abstained": false
+    },
+    {
+      "timestamp": "2026-12-09T23:52:58.315041+00:00",
+      "task_label": "T18_motel_room_408_t05_crawl_under",
+      "cache_key": "f2e1d0ef02b1fdd67a4339af",
+      "cached": false,
+      "model": "gemini-nano-banana-3",
+      "image_size": "1K",
+      "thinking_level": "minimal",
+      "latency_s": 12.402,
+      "est_cost_usd": 0.042369,
+      "usage": {
+        "total_input_tokens": 1206,
+        "total_output_tokens": 1120,
+        "total_thought_tokens": 696,
+        "total_tokens": 3022
+      },
+      "image_count": 1,
+      "abstained": false
+    },
+    {
+      "timestamp": "2026-12-09T23:53:08.603138+00:00",
+      "task_label": "T18_motel_room_408_t05_owner_identity",
+      "cache_key": "c2d772941086a4d9d7479eef",
+      "cached": false,
+      "model": "gemini-nano-banana-3",
+      "image_size": "1K",
+      "thinking_level": "minimal",
+      "latency_s": 10.01,
+      "est_cost_usd": 0.039315,
+      "usage": {
+        "total_input_tokens": 1203,
+        "total_output_tokens": 1120,
+        "total_thought_tokens": 391,
+        "total_tokens": 2714
+      },
+      "image_count": 1,
+      "abstained": false
+    },
+    {
+      "timestamp": "2026-12-09T23:54:09.934988+00:00",
+      "task_label": "T18_motel_room_408_master",
+      "cache_key": "54d59d857857fe96d857b248",
+      "cached": true,
+      "model": "gemini-nano-banana-3",
+      "image_size": "1K",
+      "est_cost_usd": 0.0
+    },
+    {
+      "timestamp": "2026-12-09T23:54:10.082711+00:00",
+      "task_label": "T18_motel_room_408_t01_depth",
+      "cache_key": "6814037a289a6453758dbb12",
+      "cached": true,
+      "model": "gemini-nano-banana-3",
+      "image_size": "1K",
+      "est_cost_usd": 0.0
+    },
+    {
+      "timestamp": "2026-12-09T23:54:10.394749+00:00",
+      "task_label": "T18_motel_room_408_t07_normals",
+      "cache_key": "fc47bf250dc5154178338e34",
+      "cached": true,
+      "model": "gemini-nano-banana-3",
+      "image_size": "1K",
+      "est_cost_usd": 0.0
+    },
+    {
+      "timestamp": "2026-12-09T23:54:11.009633+00:00",
+      "task_label": "T18_motel_room_408_t02_furniture_and_room",
+      "cache_key": "44563d01394efe96cb3d4e23",
+      "cached": true,
+      "model": "gemini-nano-banana-3",
+      "image_size": "1K",
+      "est_cost_usd": 0.0
+    },
+    {
+      "timestamp": "2026-12-09T23:54:11.263147+00:00",
+      "task_label": "T18_motel_room_408_t02_props_and_clues",
+      "cache_key": "7409d37a07d36002c2729651",
+      "cached": true,
+      "model": "gemini-nano-banana-3",
+      "image_size": "1K",
+      "est_cost_usd": 0.0
+    },
+    {
+      "timestamp": "2026-12-09T23:54:11.481998+00:00",
+      "task_label": "T18_motel_room_408_t03_semantic",
+      "cache_key": "fa3a552f116226f0cfcbd6fe",
+      "cached": true,
+      "model": "gemini-nano-banana-3",
+      "image_size": "1K",
+      "est_cost_usd": 0.0
+    },
+    {
+      "timestamp": "2026-12-09T23:54:11.763942+00:00",
+      "task_label": "T18_motel_room_408_t05_walkable_floor",
+      "cache_key": "13cba114c41879d6160dafdd",
+      "cached": true,
+      "model": "gemini-nano-banana-3",
+      "image_size": "1K",
+      "est_cost_usd": 0.0
+    },
+    {
+      "timestamp": "2026-12-09T23:54:11.951428+00:00",
+      "task_label": "T18_motel_room_408_t05_seatable_surfaces",
+      "cache_key": "2d24e9ade8ccf4a8b0bb99fd",
+      "cached": true,
+      "model": "gemini-nano-banana-3",
+      "image_size": "1K",
+      "est_cost_usd": 0.0
+    },
+    {
+      "timestamp": "2026-12-09T23:54:12.129552+00:00",
+      "task_label": "T18_motel_room_408_t05_pickup_one_hand",
+      "cache_key": "c8f16f33b6136f5e7a1463e1",
+      "cached": true,
+      "model": "gemini-nano-banana-3",
+      "image_size": "1K",
+      "est_cost_usd": 0.0
+    },
+    {
+      "timestamp": "2026-12-09T23:54:12.307434+00:00",
+      "task_label": "T18_motel_room_408_t05_flat_placement",
+      "cache_key": "d1a97800870e11f5cbcf42dd",
+      "cached": true,
+      "model": "gemini-nano-banana-3",
+      "image_size": "1K",
+      "est_cost_usd": 0.0
+    },
+    {
+      "timestamp": "2026-12-09T23:54:12.493553+00:00",
+      "task_label": "T18_motel_room_408_t05_hidden_key",
+      "cache_key": "eac06d2c9b2a484e7baebf59",
+      "cached": true,
+      "model": "gemini-nano-banana-3",
+      "image_size": "1K",
+      "est_cost_usd": 0.0
+    },
+    {
+      "timestamp": "2026-12-09T23:54:12.679921+00:00",
+      "task_label": "T18_motel_room_408_t05_crawl_under",
+      "cache_key": "f2e1d0ef02b1fdd67a4339af",
+      "cached": true,
+      "model": "gemini-nano-banana-3",
+      "image_size": "1K",
+      "est_cost_usd": 0.0
+    },
+    {
+      "timestamp": "2026-12-09T23:54:12.858491+00:00",
+      "task_label": "T18_motel_room_408_t05_owner_identity",
+      "cache_key": "c2d772941086a4d9d7479eef",
+      "cached": true,
+      "model": "gemini-nano-banana-3",
+      "image_size": "1K",
+      "est_cost_usd": 0.0
+    },
+    {
+      "timestamp": "2026-12-09T23:55:00.816915+00:00",
+      "task_label": "T18_motel_room_408_master",
+      "cache_key": "54d59d857857fe96d857b248",
+      "cached": true,
+      "model": "gemini-nano-banana-3",
+      "image_size": "1K",
+      "est_cost_usd": 0.0
+    },
+    {
+      "timestamp": "2026-12-09T23:55:00.968219+00:00",
+      "task_label": "T18_motel_room_408_t01_depth",
+      "cache_key": "6814037a289a6453758dbb12",
+      "cached": true,
+      "model": "gemini-nano-banana-3",
+      "image_size": "1K",
+      "est_cost_usd": 0.0
+    },
+    {
+      "timestamp": "2026-12-09T23:55:01.272393+00:00",
+      "task_label": "T18_motel_room_408_t07_normals",
+      "cache_key": "fc47bf250dc5154178338e34",
+      "cached": true,
+      "model": "gemini-nano-banana-3",
+      "image_size": "1K",
+      "est_cost_usd": 0.0
+    },
+    {
+      "timestamp": "2026-12-09T23:55:01.885265+00:00",
+      "task_label": "T18_motel_room_408_t02_furniture_and_room",
+      "cache_key": "44563d01394efe96cb3d4e23",
+      "cached": true,
+      "model": "gemini-nano-banana-3",
+      "image_size": "1K",
+      "est_cost_usd": 0.0
+    },
+    {
+      "timestamp": "2026-12-09T23:55:02.168854+00:00",
+      "task_label": "T18_motel_room_408_t02_props_and_clues",
+      "cache_key": "7409d37a07d36002c2729651",
+      "cached": true,
+      "model": "gemini-nano-banana-3",
+      "image_size": "1K",
+      "est_cost_usd": 0.0
+    },
+    {
+      "timestamp": "2026-12-09T23:55:02.445458+00:00",
+      "task_label": "T18_motel_room_408_t03_semantic",
+      "cache_key": "fa3a552f116226f0cfcbd6fe",
+      "cached": true,
+      "model": "gemini-nano-banana-3",
+      "image_size": "1K",
+      "est_cost_usd": 0.0
+    },
+    {
+      "timestamp": "2026-12-09T23:55:02.760547+00:00",
+      "task_label": "T18_motel_room_408_t05_walkable_floor",
+      "cache_key": "13cba114c41879d6160dafdd",
+      "cached": true,
+      "model": "gemini-nano-banana-3",
+      "image_size": "1K",
+      "est_cost_usd": 0.0
+    },
+    {
+      "timestamp": "2026-12-09T23:55:02.959849+00:00",
+      "task_label": "T18_motel_room_408_t05_seatable_surfaces",
+      "cache_key": "2d24e9ade8ccf4a8b0bb99fd",
+      "cached": true,
+      "model": "gemini-nano-banana-3",
+      "image_size": "1K",
+      "est_cost_usd": 0.0
+    },
+    {
+      "timestamp": "2026-12-09T23:55:03.153983+00:00",
+      "task_label": "T18_motel_room_408_t05_pickup_one_hand",
+      "cache_key": "c8f16f33b6136f5e7a1463e1",
+      "cached": true,
+      "model": "gemini-nano-banana-3",
+      "image_size": "1K",
+      "est_cost_usd": 0.0
+    },
+    {
+      "timestamp": "2026-12-09T23:55:03.365290+00:00",
+      "task_label": "T18_motel_room_408_t05_flat_placement",
+      "cache_key": "d1a97800870e11f5cbcf42dd",
+      "cached": true,
+      "model": "gemini-nano-banana-3",
+      "image_size": "1K",
+      "est_cost_usd": 0.0
+    },
+    {
+      "timestamp": "2026-12-09T23:55:03.570036+00:00",
+      "task_label": "T18_motel_room_408_t05_hidden_key",
+      "cache_key": "eac06d2c9b2a484e7baebf59",
+      "cached": true,
+      "model": "gemini-nano-banana-3",
+      "image_size": "1K",
+      "est_cost_usd": 0.0
+    },
+    {
+      "timestamp": "2026-12-09T23:55:03.752734+00:00",
+      "task_label": "T18_motel_room_408_t05_crawl_under",
+      "cache_key": "f2e1d0ef02b1fdd67a4339af",
+      "cached": true,
+      "model": "gemini-nano-banana-3",
+      "image_size": "1K",
+      "est_cost_usd": 0.0
+    },
+    {
+      "timestamp": "2026-12-09T23:55:03.936459+00:00",
+      "task_label": "T18_motel_room_408_t05_owner_identity",
+      "cache_key": "c2d772941086a4d9d7479eef",
+      "cached": true,
+      "model": "gemini-nano-banana-3",
+      "image_size": "1K",
+      "est_cost_usd": 0.0
+    },
+    {
+      "timestamp": "2026-12-09T23:55:55.295017+00:00",
+      "task_label": "T18_motel_room_408_master",
+      "cache_key": "54d59d857857fe96d857b248",
+      "cached": true,
+      "model": "gemini-nano-banana-3",
+      "image_size": "1K",
+      "est_cost_usd": 0.0
+    },
+    {
+      "timestamp": "2026-12-09T23:55:55.443401+00:00",
+      "task_label": "T18_motel_room_408_t01_depth",
+      "cache_key": "6814037a289a6453758dbb12",
+      "cached": true,
+      "model": "gemini-nano-banana-3",
+      "image_size": "1K",
+      "est_cost_usd": 0.0
+    },
+    {
+      "timestamp": "2026-12-09T23:55:55.752556+00:00",
+      "task_label": "T18_motel_room_408_t07_normals",
+      "cache_key": "fc47bf250dc5154178338e34",
+      "cached": true,
+      "model": "gemini-nano-banana-3",
+      "image_size": "1K",
+      "est_cost_usd": 0.0
+    },
+    {
+      "timestamp": "2026-12-09T23:55:56.348590+00:00",
+      "task_label": "T18_motel_room_408_t02_furniture_and_room",
+      "cache_key": "44563d01394efe96cb3d4e23",
+      "cached": true,
+      "model": "gemini-nano-banana-3",
+      "image_size": "1K",
+      "est_cost_usd": 0.0
+    },
+    {
+      "timestamp": "2026-12-09T23:55:56.611066+00:00",
+      "task_label": "T18_motel_room_408_t02_props_and_clues",
+      "cache_key": "7409d37a07d36002c2729651",
+      "cached": true,
+      "model": "gemini-nano-banana-3",
+      "image_size": "1K",
+      "est_cost_usd": 0.0
+    },
+    {
+      "timestamp": "2026-12-09T23:55:56.837637+00:00",
+      "task_label": "T18_motel_room_408_t03_semantic",
+      "cache_key": "fa3a552f116226f0cfcbd6fe",
+      "cached": true,
+      "model": "gemini-nano-banana-3",
+      "image_size": "1K",
+      "est_cost_usd": 0.0
+    },
+    {
+      "timestamp": "2026-12-09T23:55:57.120022+00:00",
+      "task_label": "T18_motel_room_408_t05_walkable_floor",
+      "cache_key": "13cba114c41879d6160dafdd",
+      "cached": true,
+      "model": "gemini-nano-banana-3",
+      "image_size": "1K",
+      "est_cost_usd": 0.0
+    },
+    {
+      "timestamp": "2026-12-09T23:55:57.306911+00:00",
+      "task_label": "T18_motel_room_408_t05_seatable_surfaces",
+      "cache_key": "2d24e9ade8ccf4a8b0bb99fd",
+      "cached": true,
+      "model": "gemini-nano-banana-3",
+      "image_size": "1K",
+      "est_cost_usd": 0.0
+    },
+    {
+      "timestamp": "2026-12-09T23:55:57.490451+00:00",
+      "task_label": "T18_motel_room_408_t05_pickup_one_hand",
+      "cache_key": "c8f16f33b6136f5e7a1463e1",
+      "cached": true,
+      "model": "gemini-nano-banana-3",
+      "image_size": "1K",
+      "est_cost_usd": 0.0
+    },
+    {
+      "timestamp": "2026-12-09T23:55:57.673951+00:00",
+      "task_label": "T18_motel_room_408_t05_flat_placement",
+      "cache_key": "d1a97800870e11f5cbcf42dd",
+      "cached": true,
+      "model": "gemini-nano-banana-3",
+      "image_size": "1K",
+      "est_cost_usd": 0.0
+    },
+    {
+      "timestamp": "2026-12-09T23:55:57.880741+00:00",
+      "task_label": "T18_motel_room_408_t05_hidden_key",
+      "cache_key": "eac06d2c9b2a484e7baebf59",
+      "cached": true,
+      "model": "gemini-nano-banana-3",
+      "image_size": "1K",
+      "est_cost_usd": 0.0
+    },
+    {
+      "timestamp": "2026-12-09T23:55:58.070567+00:00",
+      "task_label": "T18_motel_room_408_t05_crawl_under",
+      "cache_key": "f2e1d0ef02b1fdd67a4339af",
+      "cached": true,
+      "model": "gemini-nano-banana-3",
+      "image_size": "1K",
+      "est_cost_usd": 0.0
+    },
+    {
+      "timestamp": "2026-12-09T23:55:58.254762+00:00",
+      "task_label": "T18_motel_room_408_t05_owner_identity",
+      "cache_key": "c2d772941086a4d9d7479eef",
+      "cached": true,
+      "model": "gemini-nano-banana-3",
+      "image_size": "1K",
+      "est_cost_usd": 0.0
+    },
+    {
+      "timestamp": "2026-12-10T00:12:26.485239+00:00",
+      "task_label": "protagonist_25d_omni_walk_E",
+      "cache_key": "7ae394c85c8014a0b2647923",
+      "cached": false,
+      "model": "gemini-omni-1.2-flash",
+      "duration": "4s",
+      "resolution": "720p",
+      "latency_s": 24.47,
+      "est_cost_usd": 0.284598,
+      "usage": {
+        "total_input_tokens": 1308,
+        "total_output_tokens": 23168,
+        "total_thought_tokens": 462,
+        "total_tokens": 24938
+      }
+    },
+    {
+      "timestamp": "2026-12-10T00:16:03.963432+00:00",
+      "task_label": "protagonist_25d_omni_walk_S",
+      "cache_key": "204121de07771c8e293d3b28",
+      "cached": false,
+      "model": "gemini-omni-1.2-flash",
+      "duration": "4s",
+      "resolution": "720p",
+      "latency_s": 26.033,
+      "est_cost_usd": 0.284518,
+      "usage": {
+        "total_input_tokens": 1308,
+        "total_output_tokens": 23168,
+        "total_thought_tokens": 454,
+        "total_tokens": 24930
+      }
+    },
+    {
+      "timestamp": "2026-12-10T00:16:28.662729+00:00",
+      "task_label": "protagonist_25d_omni_walk_SE",
+      "cache_key": "590347a2be51a0278f778224",
+      "cached": false,
+      "model": "gemini-omni-1.2-flash",
+      "duration": "4s",
+      "resolution": "720p",
+      "latency_s": 24.577,
+      "est_cost_usd": 0.284916,
+      "usage": {
+        "total_input_tokens": 1313,
+        "total_output_tokens": 23168,
+        "total_thought_tokens": 493,
+        "total_tokens": 24974
+      }
+    },
+    {
+      "timestamp": "2026-12-10T00:16:56.291017+00:00",
+      "task_label": "protagonist_25d_omni_walk_NE",
+      "cache_key": "e19763f0759a12a29c40a806",
+      "cached": false,
+      "model": "gemini-omni-1.2-flash",
+      "duration": "4s",
+      "resolution": "720p",
+      "latency_s": 27.525,
+      "est_cost_usd": 0.287487,
+      "usage": {
+        "total_input_tokens": 1314,
+        "total_output_tokens": 23168,
+        "total_thought_tokens": 750,
+        "total_tokens": 25232
+      }
+    },
+    {
+      "timestamp": "2026-12-10T00:17:22.968595+00:00",
+      "task_label": "protagonist_25d_omni_walk_N",
+      "cache_key": "56198d5505e1304e86c49f62",
+      "cached": false,
+      "model": "gemini-omni-1.2-flash",
+      "duration": "4s",
+      "resolution": "720p",
+      "latency_s": 26.561,
+      "est_cost_usd": 0.285621,
+      "usage": {
+        "total_input_tokens": 1310,
+        "total_output_tokens": 23168,
+        "total_thought_tokens": 564,
+        "total_tokens": 25042
+      }
+    }
+  ]
+}

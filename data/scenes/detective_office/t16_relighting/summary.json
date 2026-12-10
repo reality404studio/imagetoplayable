@@ -1,0 +1,12 @@
+{
+  "task": "T16_Double_Lighting_Evaluation",
+  "metrics": {
+    "baked_lamp_desk_delta_mean": 0.016,
+    "baked_lamp_room_delta_mean": 0.0089,
+    "double_lighting_mae_desk": 0.1034,
+    "double_lighting_mae_room": 0.1323,
+    "shader_on_lamp_off_vs_real_on_mae_desk": 0.0464,
+    "shader_on_baked_vs_real_on_mae_desk": 0.1098,
+    "finding": "Relighting directly on baked lamp-ON RGB multiplies already-bright desk highlights and cannot erase baked shadows when the lamp is turned off (double-lighting artifact). Pairing T07 AI Direct Normals with the T15 AI Lamp-OFF base image removes double-lighting and provides a much cleaner pseudo-albedo foundation for real-time WebGL relighting."
+  }
+}

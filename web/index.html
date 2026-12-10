@@ -1,0 +1,536 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>THE WRONG MAN</title>
+    <link rel="stylesheet" href="/src/style.css" />
+  </head>
+  <body class="mode-game">
+    <div id="app">
+      <!-- Main 16:9 Letterboxed Viewport -->
+      <main id="viewport-wrap">
+        <div id="stage-16x9">
+          <div id="stage-inner">
+            <canvas id="gl-canvas"></canvas>
+            <div id="labels-layer"></div>
+          </div>
+
+          <!-- T06 Point / Box Interactive Overlay -->
+          <div id="t06-overlay">
+            <div id="t06-point-reticle" class="hidden"></div>
+            <div id="t06-box-rect" class="hidden"></div>
+          </div>
+
+          <!-- Minimal Top-Left HUD -->
+          <div id="hud-top-left" class="hud-panel">
+            <div class="hud-title">THE WRONG MAN <span class="hud-tag">PHASE 3 SANDBOX</span></div>
+            <div class="hud-metrics">
+              <span id="hud-fps">-- FPS</span>
+              <span class="sep">•</span>
+              <span id="hud-renderer">Pixel-Exact Depth</span>
+              <span class="sep">•</span>
+              <span id="hud-char-state">Idle</span>
+            </div>
+            <div id="hud-hint" class="hud-hint">Click floor to walk • Click Sofa/Chair to sit • [H] Game Preview</div>
+          </div>
+
+          <!-- Top-Right Controls -->
+          <div id="hud-top-right">
+            <button id="btn-audio-mute" class="hud-btn icon-btn" title="Mute Noir Audio">🔊</button>
+            <button id="btn-game-preview" class="hud-btn sandbox-only-btn" title="Toggle Debug UI (Shortcut: H)">
+              Hide Debug UI [H]
+            </button>
+            <button id="btn-mode-switch" class="hud-btn mode-switch-btn" title="Switch Game / Technical Sandbox (Shortcut: Tab)">
+              Technical Sandbox [Tab]
+            </button>
+          </div>
+
+          <!-- Phase 5 Diegetic Game Mode Effects & Minimal UI -->
+          <div id="game-cursor-pill" class="hidden" aria-hidden="true">Walk</div>
+
+          <!-- Phase 5 Two-Tab Diegetic Evidence Tray (ITEMS | CLUES — zero counters/narration) -->
+          <div id="evidence-tray" class="hidden" aria-label="Evidence Tray">
+            <div class="evidence-tabs" role="tablist">
+              <button id="evidence-tab-items" class="evidence-tab active" role="tab" aria-selected="true">
+                ITEMS<span class="tab-dot hidden"></span>
+              </button>
+              <button id="evidence-tab-clues" class="evidence-tab" role="tab" aria-selected="false">
+                CLUES<span class="tab-dot hidden"></span>
+              </button>
+            </div>
+            <div id="evidence-items-panel" class="evidence-panel"></div>
+            <div id="evidence-clues-panel" class="evidence-panel clues-strip hidden"></div>
+          </div>
+
+          <!-- Subtle Non-Intrusive Acquisition Toast (Bottom-Right) -->
+          <div id="clue-toast" class="hidden" aria-live="polite">
+            <span id="clue-toast-dot" class="clue-cat-dot"></span>
+            <span id="clue-toast-label"></span>
+          </div>
+
+          <button id="btn-chair-examine-desk" class="floating-action-pill hidden">Examine Desk</button>
+
+          <div id="desk-view-hotspots" class="hidden">
+            <button id="btn-desk-photo" class="floating-action-pill">Take Photograph</button>
+            <button id="btn-desk-drawer" class="floating-action-pill">Open Drawer</button>
+            <button id="btn-desk-under" class="floating-action-pill">Look Under Desk</button>
+          </div>
+
+          <div id="drawer-view-hotspots" class="hidden">
+            <button id="btn-drawer-folder" class="floating-action-pill">Case File</button>
+            <button id="btn-drawer-matchbook" class="floating-action-pill">Matchbook &amp; Receipt</button>
+            <button id="btn-drawer-photo" class="floating-action-pill">Torn Photo</button>
+          </div>
+
+          <div id="door-lock-fx" class="hidden" aria-hidden="true">🔒</div>
+          <div id="door-shadow-fx" class="hidden" aria-hidden="true"></div>
+          <div id="phone-ring-fx" class="hidden" aria-hidden="true">
+            <span class="ring-wave"></span>
+            <span class="ring-wave delay-1"></span>
+            <span class="ring-wave delay-2"></span>
+          </div>
+
+          <!-- T13 Cross-Dissolve Transition Curtain (320ms) -->
+          <div id="dissolve-curtain" aria-hidden="true"></div>
+
+          <!-- T13 Novel View Stage HUD -->
+          <div id="novel-view-hud" class="hidden">
+            <div class="novel-hud-bar">
+              <button id="btn-return-office" class="hud-btn accent-btn">← Back [Esc]</button>
+              <div class="novel-hud-info sandbox-only-flex">
+                <span id="novel-view-title">Novel View</span>
+                <span id="novel-view-meta" class="novel-meta">2.5D Depth Parallax • Move mouse to look</span>
+              </div>
+              <button id="btn-novel-depth-toggle" class="hud-btn sandbox-only-btn">Depth Map: OFF</button>
+            </div>
+
+            <!-- Interactive Hotspot in Under-Desk View -->
+            <div id="under-desk-key-hotspot" class="hidden">
+              <button id="btn-take-hidden-key" class="hotspot-btn">🗝 Take Key</button>
+              <div id="key-acquired-badge" class="hotspot-acquired hidden">
+                <span>✓ Key Acquired</span>
+                <button id="btn-inspect-acquired-key" class="mini-link-btn">Inspect</button>
+              </div>
+            </div>
+          </div>
+
+          <!-- Phase 5 Close-Up Magnified Crop / High-Res Image Modal (Zero Narration) -->
+          <div id="closeup-modal" class="hidden" role="dialog" aria-label="Close-up Inspection">
+            <div class="closeup-frame">
+              <div id="closeup-title" class="closeup-title hidden"></div>
+              <button id="btn-closeup-close" class="sprite-close-btn closeup-close" title="Close [Esc]">×</button>
+              <canvas id="closeup-canvas"></canvas>
+              <img id="closeup-img" class="hidden" alt="Close-up inspection" />
+            </div>
+          </div>
+
+          <!-- T14 / T15 Noir RGBA Item Inspection Modal -->
+          <div id="sprite-modal" class="hidden" role="dialog" aria-label="Item Inspection">
+            <div class="sprite-card">
+              <div class="sprite-card-header">
+                <div>
+                  <h2 id="sprite-modal-title">Item</h2>
+                  <p id="sprite-modal-subtitle" class="sprite-subtitle sandbox-only-block">True RGBA Transparency Inspection</p>
+                </div>
+                <button id="btn-sprite-close" class="sprite-close-btn" title="Close [Esc]">×</button>
+              </div>
+              <div id="sprite-stage" class="sprite-stage dark-bg">
+                <img id="sprite-modal-img" alt="Item preview" />
+              </div>
+              <div class="sprite-card-footer">
+                <div id="sprite-modal-metrics" class="sprite-metrics sandbox-only-block"></div>
+                <div class="sprite-actions">
+                  <button id="btn-sprite-bg-toggle" class="action-btn sandbox-only-btn">BG: Noir Dark</button>
+                  <button id="btn-sprite-coat-toggle" class="action-btn hidden">Check Coat</button>
+                  <button id="btn-sprite-coat-pockets" class="action-btn accent hidden">Search Pockets</button>
+                  <button id="btn-sprite-flip" class="action-btn accent hidden">↻ Flip</button>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Phase 5 Intro Screen & Wake Veil -->
+          <div id="game-wake-curtain" class="hidden" aria-hidden="true"></div>
+          <div id="game-intro" role="dialog" aria-label="Intro">
+            <div class="intro-center">
+              <div class="intro-pulse" aria-hidden="true">
+                <span></span>
+              </div>
+              <button id="btn-intro-wake" class="intro-wake-btn">Click anywhere to wake</button>
+            </div>
+            <button id="btn-intro-sandbox" class="intro-sandbox-link">Skip to Technical Sandbox</button>
+          </div>
+
+          <!-- Phase 5 Ending Curtain & Title Card -->
+          <div id="game-ending" class="hidden" role="dialog" aria-label="Ending">
+            <div id="ending-title" class="ending-title">THE WRONG MAN</div>
+            <div id="ending-actions" class="ending-actions">
+              <button id="btn-play-again" class="ending-btn">Play Again</button>
+              <span class="ending-sep">|</span>
+              <button id="btn-ending-sandbox" class="ending-btn">Open Technical Sandbox</button>
+            </div>
+          </div>
+
+          <!-- Loading Overlay -->
+          <div id="loading-overlay">
+            <div class="loading-box">
+              <div class="loading-spinner"></div>
+              <div id="loading-text">Loading detective_office scene &amp; depth maps...</div>
+            </div>
+          </div>
+        </div>
+      </main>
+
+      <!-- Collapsible Right Technical Sandbox Sidebar -->
+      <aside id="sidebar" aria-label="Technical Sandbox Controls">
+        <header class="sidebar-header">
+          <div>
+            <h1>Technical Sandbox</h1>
+            <p id="sidebar-subtitle" class="subtitle">detective_office • optical_axis_z • 54.0° vFOV</p>
+          </div>
+          <span id="sidebar-fps-pill" class="fps-pill">-- FPS</span>
+        </header>
+
+        <div class="sidebar-scroll">
+          <!-- Scene Switcher (Phase 6 T18 Generalization) -->
+          <div class="scene-switcher-bar">
+            <label for="sel-active-scene">Active Scene</label>
+            <select id="sel-active-scene">
+              <option value="detective_office">Detective Office (Main Game + Full T01–T17)</option>
+              <option value="motel_room_408">Motel Room 408 (T18 Zero-Hardcode Generalization)</option>
+            </select>
+          </div>
+
+          <!-- 1. Telemetry & Calibration -->
+          <details open>
+            <summary>Telemetry &amp; Auto-Extraction</summary>
+            <div class="section-body">
+              <div class="kv-grid">
+                <div class="kv"><span>Renderer</span><strong id="tel-renderer">Pixel-Exact</strong></div>
+                <div class="kv"><span>Char State</span><strong id="tel-char-state">idle</strong></div>
+                <div class="kv"><span>Char XZ</span><strong id="tel-char-pos">-0.15, -2.65</strong></div>
+                <div class="kv"><span>NavMesh</span><strong id="tel-nav-area">7.36 m²</strong></div>
+                <div class="kv"><span>Floor RMS</span><strong id="tel-plane-rms">6.1 mm</strong></div>
+                <div class="kv"><span>Auto / Manual</span><strong id="tel-manual">20 Auto / 0 Edit</strong></div>
+              </div>
+            </div>
+          </details>
+
+          <!-- 2. View Layers -->
+          <details open>
+            <summary>View Layers (T01–T07)</summary>
+            <div class="section-body">
+              <div class="pill-grid" id="layer-mode-buttons">
+                <button class="pill active" data-layer="rgb">RGB</button>
+                <button class="pill" data-layer="depth">Depth Map</button>
+                <button class="pill" data-layer="normals_ai">AI Normals</button>
+                <button class="pill" data-layer="normals_depth">Depth Normals</button>
+                <button class="pill" data-layer="instance_furn">Furn Masks</button>
+                <button class="pill" data-layer="instance_props">Prop Masks</button>
+                <button class="pill" data-layer="semantic">Semantic</button>
+                <button class="pill" data-layer="reasoning">Reasoning</button>
+              </div>
+
+              <div class="control-row">
+                <label for="sel-reasoning">Reasoning Mask</label>
+                <select id="sel-reasoning">
+                  <option value="walkable_floor">Walkable Floor</option>
+                  <option value="seatable_surfaces">Seatable Surfaces</option>
+                  <option value="pickup_one_hand">Pickup (One Hand)</option>
+                  <option value="flat_placement">Flat Placement</option>
+                  <option value="hidden_key">Hidden Key / Evidence</option>
+                  <option value="crawl_under">Crawl Under</option>
+                  <option value="owner_identity">Owner Identity</option>
+                </select>
+              </div>
+
+              <div class="control-row">
+                <label for="rng-layer-opacity">Layer Opacity <span id="val-layer-opacity" class="val">82%</span></label>
+                <input id="rng-layer-opacity" type="range" min="0" max="1" step="0.02" value="0.82" />
+              </div>
+            </div>
+          </details>
+
+          <!-- 3. Navigation, Occlusion & Seating -->
+          <details open>
+            <summary>Navigation, Occlusion &amp; Seating (T09–T11)</summary>
+            <div class="section-body">
+              <div class="state-row">
+                <span>Character Style</span>
+                <div class="seg-group" id="seg-char-style">
+                  <button class="seg" data-char-style="3d_block">3D Block</button>
+                  <button class="seg active" data-char-style="25d_sprite">2.5D Sprite</button>
+                </div>
+              </div>
+
+              <div class="control-row">
+                <label for="sel-nav-overlay">NavMesh Comparison</label>
+                <select id="sel-nav-overlay">
+                  <option value="off">Off</option>
+                  <option value="active">Active + Inferred Corridor (10.82 m²)</option>
+                  <option value="inferred">Visible (Green) + Inferred Corridor (Cyan)</option>
+                  <option value="visible_only">Visible Floor Only (7.36 m²)</option>
+                  <option value="raw">Raw Walkable (13.79 m²)</option>
+                  <option value="semantic">Semantic Floor (13.80 m²)</option>
+                  <option value="diff">Active vs Raw Diff (Inflation)</option>
+                </select>
+              </div>
+
+              <div class="check-grid">
+                <label class="check"><input id="chk-collision" type="checkbox" /> Collision Boxes</label>
+                <label class="check"><input id="chk-seating" type="checkbox" /> Seating Anchors</label>
+                <label class="check"><input id="chk-labels" type="checkbox" /> Object ID Labels</label>
+              </div>
+
+              <div class="control-row">
+                <label for="sel-occlusion">T10 Occlusion Mode</label>
+                <select id="sel-occlusion">
+                  <option value="depth_buffer">Depth Buffer (Per-Pixel AI Depth)</option>
+                  <option value="cutout">Foreground Mask Cutout (2D Layer)</option>
+                  <option value="none">None (No Occlusion)</option>
+                </select>
+              </div>
+
+              <div class="sub-label">Quick Walk &amp; T10/T11 Tests</div>
+              <div class="btn-grid">
+                <button class="action-btn" id="btn-walk-front">Front of Desk</button>
+                <button class="action-btn" id="btn-walk-behind-desk">Behind Desk (T10)</button>
+                <button class="action-btn" id="btn-walk-behind-chair">Behind Chair (T10)</button>
+                <button class="action-btn" id="btn-walk-door">Coat Rack / Door</button>
+                <button class="action-btn accent" id="btn-sit-chair">Sit: Swivel Chair</button>
+                <button class="action-btn accent" id="btn-sit-sofa">Sit: Leather Sofa</button>
+                <button class="action-btn full" id="btn-stand-up">Stand Up</button>
+              </div>
+            </div>
+          </details>
+
+          <!-- 4. Phase 4: Novel Views (T13) & Object States (T14–T15) -->
+          <details open id="details-phase4">
+            <summary>Novel Views (T13) &amp; Object States (T14–T15)</summary>
+            <div class="section-body">
+              <div id="phase4-generalization-note" class="mini-telemetry hidden">
+                T18 Generalization Scene — Core T01–T12, T16, T17 Active
+              </div>
+              <div id="phase4-controls-wrap">
+              <div class="sub-label">T13 Linked Novel Views (2.5D Depth Parallax)</div>
+              <div class="pill-grid" id="novel-view-buttons">
+                <button class="pill active full-pill" data-view="master">Main Office (Master)</button>
+                <button class="pill" data-view="view_desk_seated">Seated at Desk</button>
+                <button class="pill" data-view="view_under_desk">Under Desk (Key)</button>
+                <button class="pill" data-view="view_window_exterior">Window Exterior</button>
+                <button class="pill" data-view="view_open_drawer">Open Drawer</button>
+              </div>
+              <label class="check">
+                <input id="chk-novel-depth" type="checkbox" /> Show Novel View Depth Map
+              </label>
+
+              <div class="divider"></div>
+              <div class="sub-label">T14 Layer Removal &amp; Inpainting Compare</div>
+              <div class="pill-grid" id="room-bg-buttons">
+                <button class="pill active" data-bg="master">Master Original</button>
+                <button class="pill" data-bg="no_photo">Remove Photo</button>
+                <button class="pill" data-bg="no_coat">Remove Coat</button>
+                <button class="pill" data-bg="no_phone">Remove Phone</button>
+              </div>
+              <label class="check">
+                <input id="chk-raw-inpaint" type="checkbox" /> Compare Raw AI Inpaint (vs ROI-Composited)
+              </label>
+              <div id="inpaint-drift-readout" class="mini-telemetry">
+                Active BG: Master Original (0.00 MAE)
+              </div>
+
+              <div class="sub-label">Inspect Transparent RGBA Sprites (T14)</div>
+              <div class="btn-grid">
+                <button class="action-btn" data-inspect-sprite="photo">Photo (Front / Back)</button>
+                <button class="action-btn" data-inspect-sprite="coat">Trench Coat</button>
+                <button class="action-btn" data-inspect-sprite="phone">Rotary Phone</button>
+                <button class="action-btn accent" data-inspect-sprite="key">Brass Key</button>
+              </div>
+
+              <div class="divider"></div>
+              <div class="sub-label">T15 Object State Machine</div>
+              <div class="state-row">
+                <span>Drawer</span>
+                <div class="seg-group" id="seg-drawer">
+                  <button class="seg active" data-drawer="closed">Closed</button>
+                  <button class="seg" data-drawer="open">Open</button>
+                  <button class="seg accent-seg" id="btn-peek-drawer" title="Jump to Open Drawer T13 view">Peek</button>
+                </div>
+              </div>
+              <div class="state-row">
+                <span>Door</span>
+                <div class="seg-group" id="seg-door">
+                  <button class="seg active" data-door="locked">Locked</button>
+                  <button class="seg" data-door="unlocked">Unlocked</button>
+                  <button class="seg" data-door="open">Open</button>
+                </div>
+              </div>
+              <div class="state-row">
+                <span>Photo</span>
+                <div class="seg-group" id="seg-photo">
+                  <button class="seg active" data-photo="on_desk">Desk</button>
+                  <button class="seg" data-photo="in_hand_front">Front</button>
+                  <button class="seg" data-photo="in_hand_back">Back</button>
+                </div>
+              </div>
+              <div class="state-row">
+                <span>Key</span>
+                <div class="seg-group" id="seg-key">
+                  <button class="seg active" data-key="hidden">Hidden</button>
+                  <button class="seg" data-key="acquired">Acquired</button>
+                </div>
+              </div>
+              </div>
+            </div>
+          </details>
+
+          <!-- 5. T12 Camera & 3D Mesh -->
+          <details open>
+            <summary>Camera Rig &amp; 3D Mesh (T12)</summary>
+            <div class="section-body">
+              <div class="control-row">
+                <label for="sel-backdrop">Backdrop Mode</label>
+                <select id="sel-backdrop">
+                  <option value="auto">Auto (Pixel-Exact @ Base / 3D on Move)</option>
+                  <option value="pixel_depth">Pixel-Exact Depth Quad</option>
+                  <option value="mesh_3d">3D Depth-Displaced Mesh</option>
+                  <option value="wireframe">3D Mesh + Wireframe</option>
+                </select>
+              </div>
+
+              <div class="check-grid">
+                <label class="check"><input id="chk-discontinuity" type="checkbox" checked /> Discontinuity Culling (&gt;0.35m)</label>
+                <label class="check"><input id="chk-digital-zoom" type="checkbox" /> Digital 2D Zoom Compare</label>
+              </div>
+
+              <div class="control-row" id="row-digital-zoom">
+                <label for="rng-digital-zoom">Digital 2D Zoom <span id="val-digital-zoom" class="val">1.00×</span></label>
+                <input id="rng-digital-zoom" type="range" min="1" max="2.4" step="0.02" value="1" />
+              </div>
+
+              <div class="control-row">
+                <label for="sel-object-mesh">Individual 3D Object Mesh</label>
+                <select id="sel-object-mesh">
+                  <option value="">None (Full Room)</option>
+                </select>
+              </div>
+              <label class="check"><input id="chk-isolate-object" type="checkbox" /> Dim Room &amp; Isolate Selected Object</label>
+
+              <div class="control-row">
+                <label for="rng-dolly">Dolly Z <span id="val-dolly" class="val">0.00 m</span></label>
+                <input id="rng-dolly" type="range" min="-1.2" max="1.2" step="0.02" value="0" />
+              </div>
+              <div class="control-row">
+                <label for="rng-pan">Pan X <span id="val-pan" class="val">0.00 m</span></label>
+                <input id="rng-pan" type="range" min="-1.2" max="1.2" step="0.02" value="0" />
+              </div>
+              <div class="control-row">
+                <label for="rng-height">Height Y <span id="val-height" class="val">0.00 m</span></label>
+                <input id="rng-height" type="range" min="-0.5" max="0.6" step="0.02" value="0" />
+              </div>
+              <div class="control-row">
+                <label for="rng-vfov">Vertical FOV <span id="val-vfov" class="val">54.0°</span></label>
+                <input id="rng-vfov" type="range" min="28" max="95" step="0.5" value="54" />
+              </div>
+              <div class="control-row">
+                <label for="rng-dolly-zoom">Dolly Zoom (Desk Lock) <span id="val-dolly-zoom" class="val">0.00 m</span></label>
+                <input id="rng-dolly-zoom" type="range" min="-0.8" max="1.2" step="0.02" value="0" />
+              </div>
+
+              <div class="btn-grid">
+                <button class="action-btn accent" id="btn-demo-dolly-zoom">▶ Dolly Zoom Demo</button>
+                <button class="action-btn" id="btn-demo-parallax">▶ Parallax Sweep</button>
+                <button class="action-btn full" id="btn-reset-camera">Reset Camera</button>
+              </div>
+            </div>
+          </details>
+
+          <!-- 5. T16 Real-Time Normal Relighting -->
+          <details>
+            <summary>Normal Relighting &amp; Lamp State (T16)</summary>
+            <div class="section-body">
+              <div class="check-grid">
+                <label class="check"><input id="chk-relight" type="checkbox" /> Enable Relighting</label>
+                <label class="check"><input id="chk-lamp" type="checkbox" checked /> Banker's Lamp (ON)</label>
+                <label class="check"><input id="chk-flashlight" type="checkbox" /> 3D Flashlight (Mouse)</label>
+              </div>
+
+              <div class="control-row">
+                <label for="sel-lamp-base">Base RGB Texture (T15 + T16)</label>
+                <select id="sel-lamp-base">
+                  <option value="lamp_on">Baked Lamp-ON (Master)</option>
+                  <option value="lamp_off">T15 AI Lamp-OFF (Pseudo-Albedo)</option>
+                </select>
+              </div>
+
+              <div class="control-row">
+                <label for="sel-normal-source">Normal Source</label>
+                <select id="sel-normal-source">
+                  <option value="ai">AI Direct Normals (T07)</option>
+                  <option value="depth">Depth-Derived Normals</option>
+                </select>
+              </div>
+
+              <div class="control-row">
+                <label for="rng-ambient">Ambient Level <span id="val-ambient" class="val">0.24</span></label>
+                <input id="rng-ambient" type="range" min="0.04" max="0.85" step="0.02" value="0.24" />
+              </div>
+
+              <div class="control-row inline-color">
+                <label for="inp-lamp-color">Lamp Color</label>
+                <input id="inp-lamp-color" type="color" value="#8cffb8" />
+              </div>
+
+              <div class="control-row">
+                <label for="rng-lamp-intensity">Lamp Intensity <span id="val-lamp-intensity" class="val">2.40</span></label>
+                <input id="rng-lamp-intensity" type="range" min="0" max="6" step="0.1" value="2.4" />
+              </div>
+
+              <div class="control-row">
+                <label for="rng-lamp-x">Lamp Pos X <span id="val-lamp-x" class="val">-0.13 m</span></label>
+                <input id="rng-lamp-x" type="range" min="-2.5" max="2.5" step="0.05" value="-0.13" />
+              </div>
+              <div class="control-row">
+                <label for="rng-lamp-y">Lamp Pos Y <span id="val-lamp-y" class="val">0.83 m</span></label>
+                <input id="rng-lamp-y" type="range" min="0.2" max="2.4" step="0.05" value="0.83" />
+              </div>
+              <div class="control-row">
+                <label for="rng-lamp-z">Lamp Pos Z <span id="val-lamp-z" class="val">-3.71 m</span></label>
+                <input id="rng-lamp-z" type="range" min="-5.8" max="-1.2" step="0.05" value="-3.71" />
+              </div>
+
+              <button class="action-btn full" id="btn-snap-lamp-prop">Snap Light to Green Banker's Lamp (prop_04)</button>
+            </div>
+          </details>
+
+          <!-- 6. T17 Semantic Query & T06 Point/Box Inspector -->
+          <details>
+            <summary>Semantic Query (T17) &amp; Inspector (T06)</summary>
+            <div class="section-body">
+              <div class="sub-label">T17 Natural-Language Query</div>
+              <div class="query-bar">
+                <input id="inp-t17-query" type="text" placeholder="e.g. hidden key, carry, identity..." />
+                <button class="action-btn accent" id="btn-t17-run">Run</button>
+                <button class="action-btn" id="btn-t17-clear">Clear</button>
+              </div>
+              <div class="pill-grid" id="t17-presets"></div>
+              <div id="t17-result" class="readout-box">No semantic query active.</div>
+
+              <div class="divider"></div>
+              <div class="sub-label">T06 Point / Box Inspector</div>
+              <label class="check">
+                <input id="chk-t06" type="checkbox" /> Enable T06 Click / Drag Inspector
+              </label>
+              <div id="t06-readout" class="readout-box">
+                Enable T06 mode, then click a point or drag a rectangle on the 16:9 viewport.
+              </div>
+            </div>
+          </details>
+        </div>
+      </aside>
+    </div>
+
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>

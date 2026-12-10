@@ -1,0 +1,37 @@
+{
+  "image_size": {
+    "height": 756,
+    "width": 1344
+  },
+  "num_segments": 1,
+  "segments": [
+    {
+      "id": 1,
+      "label": "seatable_surfaces",
+      "color_rgb": [
+        255,
+        255,
+        255
+      ],
+      "color_hex": "#FFFFFF",
+      "area_px": 67928,
+      "area_frac": 0.066854,
+      "bbox_xyxy": [
+        667,
+        370,
+        1325,
+        717
+      ],
+      "bbox_yxyx_norm_1000": [
+        489,
+        496,
+        948,
+        986
+      ],
+      "interior_xy": [
+        1132,
+        445
+      ]
+    }
+  ]
+}

@@ -1,0 +1,261 @@
+{
+  "image_size": {
+    "height": 1530,
+    "width": 2720
+  },
+  "num_segments": 9,
+  "segments": [
+    {
+      "id": 1,
+      "label": "instance_1",
+      "color_rgb": [
+        255,
+        0,
+        0
+      ],
+      "color_hex": "#FF0000",
+      "area_px": 375924,
+      "area_frac": 0.090332,
+      "bbox_xyxy": [
+        0,
+        808,
+        802,
+        1530
+      ],
+      "bbox_yxyx_norm_1000": [
+        528,
+        0,
+        1000,
+        295
+      ],
+      "interior_xy": [
+        246,
+        1150
+      ]
+    },
+    {
+      "id": 2,
+      "label": "instance_2",
+      "color_rgb": [
+        1,
+        253,
+        253
+      ],
+      "color_hex": "#01FDFD",
+      "area_px": 215630,
+      "area_frac": 0.051814,
+      "bbox_xyxy": [
+        946,
+        579,
+        1673,
+        1163
+      ],
+      "bbox_yxyx_norm_1000": [
+        378,
+        348,
+        760,
+        615
+      ],
+      "interior_xy": [
+        1204,
+        925
+      ]
+    },
+    {
+      "id": 3,
+      "label": "instance_3",
+      "color_rgb": [
+        255,
+        254,
+        0
+      ],
+      "color_hex": "#FFFE00",
+      "area_px": 112372,
+      "area_frac": 0.027002,
+      "bbox_xyxy": [
+        409,
+        1243,
+        956,
+        1530
+      ],
+      "bbox_yxyx_norm_1000": [
+        812,
+        150,
+        1000,
+        351
+      ],
+      "interior_xy": [
+        717,
+        1391
+      ]
+    },
+    {
+      "id": 4,
+      "label": "instance_4",
+      "color_rgb": [
+        255,
+        117,
+        0
+      ],
+      "color_hex": "#FF7500",
+      "area_px": 100403,
+      "area_frac": 0.024126,
+      "bbox_xyxy": [
+        1870,
+        303,
+        2109,
+        823
+      ],
+      "bbox_yxyx_norm_1000": [
+        198,
+        688,
+        538,
+        775
+      ],
+      "interior_xy": [
+        1986,
+        563
+      ]
+    },
+    {
+      "id": 5,
+      "label": "instance_5",
+      "color_rgb": [
+        4,
+        252,
+        2
+      ],
+      "color_hex": "#04FC02",
+      "area_px": 71161,
+      "area_frac": 0.017099,
+      "bbox_xyxy": [
+        1525,
+        712,
+        1849,
+        1211
+      ],
+      "bbox_yxyx_norm_1000": [
+        465,
+        561,
+        792,
+        680
+      ],
+      "interior_xy": [
+        1689,
+        967
+      ]
+    },
+    {
+      "id": 6,
+      "label": "instance_6",
+      "color_rgb": [
+        254,
+        2,
+        253
+      ],
+      "color_hex": "#FE02FD",
+      "area_px": 65453,
+      "area_frac": 0.015728,
+      "bbox_xyxy": [
+        1291,
+        335,
+        1636,
+        723
+      ],
+      "bbox_yxyx_norm_1000": [
+        219,
+        475,
+        473,
+        601
+      ],
+      "interior_xy": [
+        1582,
+        608
+      ]
+    },
+    {
+      "id": 7,
+      "label": "instance_7",
+      "color_rgb": [
+        255,
+        66,
+        116
+      ],
+      "color_hex": "#FF4274",
+      "area_px": 64937,
+      "area_frac": 0.015604,
+      "bbox_xyxy": [
+        2481,
+        494,
+        2667,
+        988
+      ],
+      "bbox_yxyx_norm_1000": [
+        323,
+        912,
+        646,
+        981
+      ],
+      "interior_xy": [
+        2582,
+        742
+      ]
+    },
+    {
+      "id": 8,
+      "label": "instance_8",
+      "color_rgb": [
+        138,
+        7,
+        250
+      ],
+      "color_hex": "#8A07FA",
+      "area_px": 24116,
+      "area_frac": 0.005795,
+      "bbox_xyxy": [
+        2460,
+        329,
+        2720,
+        1169
+      ],
+      "bbox_yxyx_norm_1000": [
+        215,
+        904,
+        764,
+        1000
+      ],
+      "interior_xy": [
+        2583,
+        1024
+      ]
+    },
+    {
+      "id": 9,
+      "label": "instance_9",
+      "color_rgb": [
+        3,
+        68,
+        253
+      ],
+      "color_hex": "#0344FD",
+      "area_px": 10564,
+      "area_frac": 0.002538,
+      "bbox_xyxy": [
+        1689,
+        255,
+        1796,
+        383
+      ],
+      "bbox_yxyx_norm_1000": [
+        167,
+        621,
+        250,
+        660
+      ],
+      "interior_xy": [
+        1744,
+        318
+      ]
+    }
+  ]
+}

@@ -1,0 +1,61 @@
+{
+  "task": "T05_Reasoning_Segmentation",
+  "queries": {
+    "walkable_floor": {
+      "query": "All exposed floor surfaces a person could safely walk on.",
+      "prompt": "[TASK: REFERRING_SEGMENTATION] Generate an image of the segmentation mask where only the exact concrete visible object(s) or part(s) described as \"All exposed floor surfaces a person could safely walk on.\" are filled with solid white and the rest of the image is filled with solid black. Look closely at small or subtle details so the exact matching object or part is cleanly highlighted.",
+      "area_pct": 24.634,
+      "cached": false,
+      "latency_s": 166.66,
+      "est_cost_usd": 0.303013
+    },
+    "seatable_surfaces": {
+      "query": "Surfaces that can support a seated adult.",
+      "prompt": "[TASK: REFERRING_SEGMENTATION] Generate an image of the segmentation mask where only the exact concrete visible object(s) or part(s) described as \"Surfaces that can support a seated adult.\" are filled with solid white and the rest of the image is filled with solid black. Look closely at small or subtle details so the exact matching object or part is cleanly highlighted.",
+      "area_pct": 1.962,
+      "cached": false,
+      "latency_s": 132.96,
+      "est_cost_usd": 0.25615
+    },
+    "pickup_one_hand": {
+      "query": "Objects that can be picked up with one hand.",
+      "prompt": "[TASK: REFERRING_SEGMENTATION] Generate an image of the segmentation mask where only the exact concrete visible object(s) or part(s) described as \"Objects that can be picked up with one hand.\" are filled with solid white and the rest of the image is filled with solid black. Look closely at small or subtle details so the exact matching object or part is cleanly highlighted.",
+      "area_pct": 4.058,
+      "cached": false,
+      "latency_s": 101.92,
+      "est_cost_usd": 0.182441
+    },
+    "flat_placement": {
+      "query": "Flat surfaces where a small object could be placed.",
+      "prompt": "[TASK: REFERRING_SEGMENTATION] Generate an image of the segmentation mask where only the exact concrete visible object(s) or part(s) described as \"Flat surfaces where a small object could be placed.\" are filled with solid white and the rest of the image is filled with solid black. Look closely at small or subtle details so the exact matching object or part is cleanly highlighted.",
+      "area_pct": 3.574,
+      "cached": false,
+      "latency_s": 89.54,
+      "est_cost_usd": 0.155072
+    },
+    "hidden_key": {
+      "query": "Objects that could plausibly contain a hidden key.",
+      "prompt": "[TASK: REFERRING_SEGMENTATION] Generate an image of the segmentation mask where only the exact concrete visible object(s) or part(s) described as \"Objects that could plausibly contain a hidden key.\" are filled with solid white and the rest of the image is filled with solid black. Look closely at small or subtle details so the exact matching object or part is cleanly highlighted.",
+      "area_pct": 7.284,
+      "cached": false,
+      "latency_s": 84.25,
+      "est_cost_usd": 0.149101
+    },
+    "crawl_under": {
+      "query": "Surfaces or structures beneath which a person could crawl.",
+      "prompt": "[TASK: REFERRING_SEGMENTATION] Generate an image of the segmentation mask where only the exact concrete visible object(s) or part(s) described as \"Surfaces or structures beneath which a person could crawl.\" are filled with solid white and the rest of the image is filled with solid black. Look closely at small or subtle details so the exact matching object or part is cleanly highlighted.",
+      "area_pct": 4.256,
+      "cached": false,
+      "latency_s": 72.01,
+      "est_cost_usd": 0.146543
+    },
+    "owner_identity": {
+      "query": "Objects relevant to establishing the identity of the room's owner.",
+      "prompt": "[TASK: REFERRING_SEGMENTATION] Generate an image of the segmentation mask where only the exact concrete visible object(s) or part(s) described as \"Objects relevant to establishing the identity of the room's owner.\" are filled with solid white and the rest of the image is filled with solid black. Look closely at small or subtle details so the exact matching object or part is cleanly highlighted.",
+      "area_pct": 0.232,
+      "cached": false,
+      "latency_s": 74.66,
+      "est_cost_usd": 0.156556
+    }
+  }
+}

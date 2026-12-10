@@ -1,0 +1,37 @@
+{
+  "image_size": {
+    "height": 1530,
+    "width": 2720
+  },
+  "num_segments": 1,
+  "segments": [
+    {
+      "id": 1,
+      "label": "photo_covered_by_papers",
+      "color_rgb": [
+        255,
+        255,
+        255
+      ],
+      "color_hex": "#FFFFFF",
+      "area_px": 1301,
+      "area_frac": 0.000313,
+      "bbox_xyxy": [
+        1209,
+        757,
+        1286,
+        790
+      ],
+      "bbox_yxyx_norm_1000": [
+        495,
+        444,
+        516,
+        473
+      ],
+      "interior_xy": [
+        1251,
+        768
+      ]
+    }
+  ]
+}

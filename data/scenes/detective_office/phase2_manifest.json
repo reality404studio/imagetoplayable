@@ -1,0 +1,34 @@
+{
+  "scene_id": "detective_office",
+  "style": "hand_painted_3d_graphic_novel_noir",
+  "source_image": "data/scenes/detective_office/source_image.png",
+  "image_size": [2720, 1530],
+  "phase2_status": {
+    "T01_Metric_Depth": "PASS",
+    "T02_Instance_Segmentation": "PASS",
+    "T03_Semantic_Segmentation": "PASS",
+    "T04_Referring_Segmentation": "PASS",
+    "T05_Reasoning_Segmentation": "PASS",
+    "T06_Point_Box_Segmentation": "PASS",
+    "T07_Surface_Normals": "PASS",
+    "T08_Steerable_Perception": "PASS_WITH_PARTIAL_FRAME"
+  },
+  "camera_estimates_from_t07_normals": {
+    "floor_normal_opengl": [0.0008, 0.9659, 0.2589],
+    "estimated_pitch_down_deg": 14.8,
+    "left_right_wall_angle_deg": 88.8
+  },
+  "artifacts": {
+    "depth_m_npy": "data/scenes/detective_office/t01_depth/depth_m.npy",
+    "depth_u16_png": "data/scenes/detective_office/t01_depth/depth_u16_15m.png",
+    "normals_opengl_npy": "data/scenes/detective_office/t07_normals/normals_opengl.npy",
+    "normals_opengl_rgb_png": "data/scenes/detective_office/t07_normals/normals_opengl_rgb.png",
+    "instance_furniture_npy": "data/scenes/detective_office/t02_instance/furniture_and_room/instance_id_map.npy",
+    "instance_props_npy": "data/scenes/detective_office/t02_instance/props_and_clues/instance_id_map.npy",
+    "semantic_npy": "data/scenes/detective_office/t03_semantic/semantic_id_map.npy",
+    "reasoning_dir": "data/scenes/detective_office/t05_reasoning",
+    "referring_dir": "data/scenes/detective_office/t04_referring",
+    "point_box_dir": "data/scenes/detective_office/t06_point_box",
+    "steerable_dir": "data/scenes/detective_office/t08_steerable"
+  }
+}

@@ -1,0 +1,107 @@
+{
+  "task": "T14_Object_Layers_And_Inpainting",
+  "layers": [
+    {
+      "layer_id": "photo",
+      "object_id": "prop_10",
+      "title": "Photograph & Folder on Desk",
+      "sprite_web": "layers/sprite_photo.png",
+      "bg_removed_composited_web": "layers/bg_no_photo.webp",
+      "bg_removed_raw_web": "layers/bg_no_photo_raw.webp",
+      "alpha_metrics": {
+        "mode": "RGBA",
+        "size": [
+          1024,
+          1024
+        ],
+        "has_true_transparency": true,
+        "opaque_pct": 43.33,
+        "transparent_pct": 56.37,
+        "semi_edge_pct": 0.3,
+        "content_bbox_xyxy": [
+          158,
+          85,
+          867,
+          940
+        ]
+      },
+      "raw_inpaint_drift": {
+        "bg_mae_255": 1.269,
+        "bg_psnr_db": 42.45,
+        "target_roi_mae_255": 19.521
+      },
+      "sprite_cost_usd": 0.039408,
+      "inpaint_cost_usd": 0.039282,
+      "source_method": "nb3_transparent_rgba+nb3_inpaint_plus_roi_composite",
+      "manually_corrected": false
+    },
+    {
+      "layer_id": "coat",
+      "object_id": "furn_07",
+      "title": "Beige Trench Coat",
+      "sprite_web": "layers/sprite_coat.png",
+      "bg_removed_composited_web": "layers/bg_no_coat.webp",
+      "bg_removed_raw_web": "layers/bg_no_coat_raw.webp",
+      "alpha_metrics": {
+        "mode": "RGBA",
+        "size": [
+          1024,
+          1024
+        ],
+        "has_true_transparency": true,
+        "opaque_pct": 21.9,
+        "transparent_pct": 77.86,
+        "semi_edge_pct": 0.24,
+        "content_bbox_xyxy": [
+          347,
+          57,
+          673,
+          972
+        ]
+      },
+      "raw_inpaint_drift": {
+        "bg_mae_255": 1.349,
+        "bg_psnr_db": 40.76,
+        "target_roi_mae_255": 22.477
+      },
+      "sprite_cost_usd": 0.039157,
+      "inpaint_cost_usd": 0.03978,
+      "source_method": "nb3_transparent_rgba+nb3_inpaint_plus_roi_composite",
+      "manually_corrected": false
+    },
+    {
+      "layer_id": "phone",
+      "object_id": "prop_06",
+      "title": "Black Rotary Telephone",
+      "sprite_web": "layers/sprite_phone.png",
+      "bg_removed_composited_web": "layers/bg_no_phone.webp",
+      "bg_removed_raw_web": "layers/bg_no_phone_raw.webp",
+      "alpha_metrics": {
+        "mode": "RGBA",
+        "size": [
+          1024,
+          1024
+        ],
+        "has_true_transparency": true,
+        "opaque_pct": 33.09,
+        "transparent_pct": 66.48,
+        "semi_edge_pct": 0.43,
+        "content_bbox_xyxy": [
+          45,
+          219,
+          953,
+          804
+        ]
+      },
+      "raw_inpaint_drift": {
+        "bg_mae_255": 1.277,
+        "bg_psnr_db": 41.62,
+        "target_roi_mae_255": 24.613
+      },
+      "sprite_cost_usd": 0.039196,
+      "inpaint_cost_usd": 0.039108,
+      "source_method": "nb3_transparent_rgba+nb3_inpaint_plus_roi_composite",
+      "manually_corrected": false
+    }
+  ]
+}

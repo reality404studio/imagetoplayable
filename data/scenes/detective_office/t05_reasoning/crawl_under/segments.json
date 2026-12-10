@@ -1,0 +1,37 @@
+{
+  "image_size": {
+    "height": 1530,
+    "width": 2720
+  },
+  "num_segments": 1,
+  "segments": [
+    {
+      "id": 1,
+      "label": "crawl_under",
+      "color_rgb": [
+        255,
+        255,
+        255
+      ],
+      "color_hex": "#FFFFFF",
+      "area_px": 177130,
+      "area_frac": 0.042563,
+      "bbox_xyxy": [
+        947,
+        702,
+        1672,
+        1167
+      ],
+      "bbox_yxyx_norm_1000": [
+        459,
+        348,
+        763,
+        615
+      ],
+      "interior_xy": [
+        1205,
+        949
+      ]
+    }
+  ]
+}

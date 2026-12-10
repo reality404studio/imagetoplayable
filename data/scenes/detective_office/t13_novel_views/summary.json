@@ -1,0 +1,133 @@
+{
+  "task": "T13_Novel_Views",
+  "views": [
+    {
+      "view_id": "view_desk_seated",
+      "title": "Seated at Detective Desk (Eye-Level)",
+      "anchor_object_id": "furn_02",
+      "rgb_web": "views/view_desk_seated.webp",
+      "depth_rg8_web": "views/view_desk_seated_depth_rg8_15m.png",
+      "depth_vis_web": "views/view_desk_seated_depth_vis.webp",
+      "image_size": [
+        1344,
+        756
+      ],
+      "rgb_cost_usd": 0.0,
+      "depth_cost_usd": 0.0,
+      "rgb_latency_s": 0.0,
+      "depth_latency_s": 0.0,
+      "depth_stats_m": {
+        "min": 1.095,
+        "median": 2.892,
+        "p95": 28.408,
+        "mean_hilbert_err": 0.01519
+      },
+      "feature_alignment": {
+        "kp_master": 2000,
+        "kp_novel": 2000,
+        "good_matches": 109,
+        "ransac_inliers": 44,
+        "homography_reliable": true
+      },
+      "transition_mode": "homography_warp",
+      "source_method": "nb3_novel_view_1k+nb3_hilbert_depth_1k",
+      "manually_corrected": false
+    },
+    {
+      "view_id": "view_under_desk",
+      "title": "Beneath the Detective Desk (Hidden Key)",
+      "anchor_object_id": "furn_02",
+      "rgb_web": "views/view_under_desk.webp",
+      "depth_rg8_web": "views/view_under_desk_depth_rg8_15m.png",
+      "depth_vis_web": "views/view_under_desk_depth_vis.webp",
+      "image_size": [
+        1344,
+        756
+      ],
+      "rgb_cost_usd": 0.053279,
+      "depth_cost_usd": 0.043463,
+      "rgb_latency_s": 21.91,
+      "depth_latency_s": 13.22,
+      "depth_stats_m": {
+        "min": 0.799,
+        "median": 1.232,
+        "p95": 2.48,
+        "mean_hilbert_err": 0.00239
+      },
+      "feature_alignment": {
+        "kp_master": 2000,
+        "kp_novel": 849,
+        "good_matches": 16,
+        "ransac_inliers": 6,
+        "homography_reliable": false
+      },
+      "transition_mode": "camera_duck_dissolve",
+      "source_method": "nb3_novel_view_1k+nb3_hilbert_depth_1k",
+      "manually_corrected": false
+    },
+    {
+      "view_id": "view_window_exterior",
+      "title": "Close-Up Window Exterior (Rainy Alley Clue)",
+      "anchor_object_id": "furn_02",
+      "rgb_web": "views/view_window_exterior.webp",
+      "depth_rg8_web": "views/view_window_exterior_depth_rg8_15m.png",
+      "depth_vis_web": "views/view_window_exterior_depth_vis.webp",
+      "image_size": [
+        1344,
+        756
+      ],
+      "rgb_cost_usd": 0.061267,
+      "depth_cost_usd": 0.044162,
+      "rgb_latency_s": 27.08,
+      "depth_latency_s": 14.55,
+      "depth_stats_m": {
+        "min": 0.503,
+        "median": 1.061,
+        "p95": 57.653,
+        "mean_hilbert_err": 0.00825
+      },
+      "feature_alignment": {
+        "kp_master": 2000,
+        "kp_novel": 2000,
+        "good_matches": 19,
+        "ransac_inliers": 5,
+        "homography_reliable": false
+      },
+      "transition_mode": "camera_zoom_dissolve",
+      "source_method": "nb3_novel_view_1k+nb3_hilbert_depth_1k",
+      "manually_corrected": false
+    },
+    {
+      "view_id": "view_open_drawer",
+      "title": "Open Desk Drawer Interior",
+      "anchor_object_id": "furn_02",
+      "rgb_web": "views/view_open_drawer.webp",
+      "depth_rg8_web": "views/view_open_drawer_depth_rg8_15m.png",
+      "depth_vis_web": "views/view_open_drawer_depth_vis.webp",
+      "image_size": [
+        1344,
+        756
+      ],
+      "rgb_cost_usd": 0.045837,
+      "depth_cost_usd": 0.042402,
+      "rgb_latency_s": 14.77,
+      "depth_latency_s": 12.73,
+      "depth_stats_m": {
+        "min": 0.894,
+        "median": 1.361,
+        "p95": 2.126,
+        "mean_hilbert_err": 0.00137
+      },
+      "feature_alignment": {
+        "kp_master": 2000,
+        "kp_novel": 932,
+        "good_matches": 12,
+        "ransac_inliers": 4,
+        "homography_reliable": false
+      },
+      "transition_mode": "camera_inspect_dissolve",
+      "source_method": "nb3_novel_view_1k+nb3_hilbert_depth_1k",
+      "manually_corrected": false
+    }
+  ]
+}

@@ -1,0 +1,173 @@
+{
+  "image_size": {
+    "height": 1530,
+    "width": 2720
+  },
+  "num_segments": 5,
+  "segments": [
+    {
+      "id": 1,
+      "label": "box_1",
+      "color_rgb": [
+        230,
+        57,
+        70
+      ],
+      "color_hex": "#E63946",
+      "area_px": 6950,
+      "area_frac": 0.00167,
+      "bbox_xyxy": [
+        506,
+        678,
+        1243,
+        1433
+      ],
+      "bbox_yxyx_norm_1000": [
+        443,
+        186,
+        937,
+        457
+      ],
+      "interior_xy": [
+        1193,
+        727
+      ],
+      "box_2d": [
+        438,
+        410,
+        502,
+        462
+      ]
+    },
+    {
+      "id": 2,
+      "label": "point_2",
+      "color_rgb": [
+        0,
+        180,
+        216
+      ],
+      "color_hex": "#00B4D8",
+      "area_px": 9023,
+      "area_frac": 0.002168,
+      "bbox_xyxy": [
+        1014,
+        579,
+        1150,
+        775
+      ],
+      "bbox_yxyx_norm_1000": [
+        378,
+        373,
+        507,
+        423
+      ],
+      "interior_xy": [
+        1072,
+        610
+      ],
+      "point": [
+        395,
+        395
+      ]
+    },
+    {
+      "id": 3,
+      "label": "point_3",
+      "color_rgb": [
+        255,
+        183,
+        3
+      ],
+      "color_hex": "#FFB703",
+      "area_px": 10168,
+      "area_frac": 0.002443,
+      "bbox_xyxy": [
+        506,
+        1334,
+        692,
+        1431
+      ],
+      "bbox_yxyx_norm_1000": [
+        872,
+        186,
+        935,
+        254
+      ],
+      "interior_xy": [
+        573,
+        1379
+      ],
+      "point": [
+        900,
+        205
+      ]
+    },
+    {
+      "id": 4,
+      "label": "box_4",
+      "color_rgb": [
+        131,
+        56,
+        236
+      ],
+      "color_hex": "#8338EC",
+      "area_px": 9665,
+      "area_frac": 0.002322,
+      "bbox_xyxy": [
+        1688,
+        433,
+        1791,
+        530
+      ],
+      "bbox_yxyx_norm_1000": [
+        283,
+        621,
+        346,
+        658
+      ],
+      "interior_xy": [
+        1739,
+        479
+      ],
+      "box_2d": [
+        278,
+        616,
+        352,
+        664
+      ]
+    },
+    {
+      "id": 5,
+      "label": "point_5",
+      "color_rgb": [
+        42,
+        157,
+        143
+      ],
+      "color_hex": "#2A9D8F",
+      "area_px": 65541,
+      "area_frac": 0.015749,
+      "bbox_xyxy": [
+        1012,
+        437,
+        2665,
+        988
+      ],
+      "bbox_yxyx_norm_1000": [
+        286,
+        372,
+        646,
+        980
+      ],
+      "interior_xy": [
+        2574,
+        749
+      ],
+      "point": [
+        480,
+        945
+      ]
+    }
+  ]
+}

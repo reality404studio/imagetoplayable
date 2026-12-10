@@ -1,0 +1,37 @@
+{
+  "image_size": {
+    "height": 756,
+    "width": 1344
+  },
+  "num_segments": 1,
+  "segments": [
+    {
+      "id": 1,
+      "label": "walkable_floor",
+      "color_rgb": [
+        255,
+        255,
+        255
+      ],
+      "color_hex": "#FFFFFF",
+      "area_px": 227897,
+      "area_frac": 0.224294,
+      "bbox_xyxy": [
+        175,
+        459,
+        1344,
+        756
+      ],
+      "bbox_yxyx_norm_1000": [
+        607,
+        130,
+        1000,
+        1000
+      ],
+      "interior_xy": [
+        562,
+        648
+      ]
+    }
+  ]
+}

@@ -1,0 +1,1677 @@
+{
+  "scene_id": "motel_room_408",
+  "source_image": "source_image.webp",
+  "image_size": [
+    1344,
+    756
+  ],
+  "web_rgb_size": [
+    1920,
+    1080
+  ],
+  "web_data_size": [
+    1360,
+    765
+  ],
+  "camera_intrinsics": {
+    "width": 1344,
+    "height": 756,
+    "fx": 520.2723659381036,
+    "fy": 520.2723659381036,
+    "cx": 671.5,
+    "cy": 377.5,
+    "vfov_deg": 72.0,
+    "hfov_deg": 104.50486444392202,
+    "aspect": 1.7777777777777777,
+    "depth_convention": "optical_axis_z"
+  },
+  "camera_pose": {
+    "position": [
+      0.0,
+      1.7238587114727486,
+      0.0
+    ],
+    "R_cam_to_world": [
+      [
+        0.9999999750558045,
+        0.00022335709155018793,
+        -6.776263578034404e-21
+      ],
+      [
+        -0.00022097096903188844,
+        0.9893169811010618,
+        0.14578018410233995
+      ],
+      [
+        3.2561037926749607e-05,
+        -0.14578018046597058,
+        0.9893170057787787
+      ]
+    ],
+    "quaternion_xyzw": [
+      -0.07308554606754349,
+      -8.162087603800252e-06,
+      -0.00011137988179173504,
+      0.9973256692193936
+    ],
+    "pitch_down_deg": 8.382460524843871,
+    "roll_deg": -0.012660704023476391,
+    "coordinate_system": "right_handed_opengl_y_up_meters_floor_y0"
+  },
+  "depth_map": {
+    "file": "depth_rg8_15m.png",
+    "vis_file": "depth_vis.webp",
+    "encoding": "rg8_uint16_normalized",
+    "max_depth_m": 15.0
+  },
+  "depth_convention": "optical_axis_z",
+  "normal_map": {
+    "file": "normals_opengl_rgb.png",
+    "depth_derived_file": "normals_depth_rgb.png",
+    "space": "camera_opengl_plus_x_right_plus_y_up_plus_z_toward_viewer"
+  },
+  "semantic_masks": {
+    "file": "mask_semantic.png",
+    "classes": [
+      {
+        "id": 1,
+        "label": "floor",
+        "color_rgb": [
+          255,
+          0,
+          0
+        ],
+        "color_hex": "#FF0000",
+        "area_px": 227843,
+        "area_frac": 0.224241,
+        "bbox_xyxy": [
+          175,
+          459,
+          1344,
+          756
+        ],
+        "bbox_yxyx_norm_1000": [
+          607,
+          130,
+          1000,
+          1000
+        ],
+        "interior_xy": [
+          562,
+          648
+        ]
+      },
+      {
+        "id": 2,
+        "label": "wall",
+        "color_rgb": [
+          128,
+          255,
+          255
+        ],
+        "color_hex": "#80FFFF",
+        "area_px": 455890,
+        "area_frac": 0.448682,
+        "bbox_xyxy": [
+          0,
+          0,
+          1344,
+          756
+        ],
+        "bbox_yxyx_norm_1000": [
+          0,
+          0,
+          1000,
+          1000
+        ],
+        "interior_xy": [
+          1228,
+          262
+        ]
+      },
+      {
+        "id": 3,
+        "label": "ceiling",
+        "color_rgb": [
+          255,
+          255,
+          0
+        ],
+        "color_hex": "#FFFF00",
+        "area_px": 63394,
+        "area_frac": 0.062392,
+        "bbox_xyxy": [
+          315,
+          0,
+          1344,
+          85
+        ],
+        "bbox_yxyx_norm_1000": [
+          0,
+          234,
+          112,
+          1000
+        ],
+        "interior_xy": [
+          835,
+          40
+        ]
+      },
+      {
+        "id": 4,
+        "label": "furniture",
+        "color_rgb": [
+          255,
+          0,
+          255
+        ],
+        "color_hex": "#FF00FF",
+        "area_px": 124368,
+        "area_frac": 0.122402,
+        "bbox_xyxy": [
+          301,
+          190,
+          1306,
+          717
+        ],
+        "bbox_yxyx_norm_1000": [
+          251,
+          224,
+          948,
+          972
+        ],
+        "interior_xy": [
+          383,
+          467
+        ]
+      },
+      {
+        "id": 5,
+        "label": "paper and documents",
+        "color_rgb": [
+          0,
+          255,
+          0
+        ],
+        "color_hex": "#00FF00",
+        "area_px": 1850,
+        "area_frac": 0.001821,
+        "bbox_xyxy": [
+          792,
+          385,
+          1339,
+          549
+        ],
+        "bbox_yxyx_norm_1000": [
+          509,
+          589,
+          726,
+          996
+        ],
+        "interior_xy": [
+          1027,
+          481
+        ]
+      },
+      {
+        "id": 6,
+        "label": "glass",
+        "color_rgb": [
+          0,
+          0,
+          255
+        ],
+        "color_hex": "#0000FF",
+        "area_px": 41654,
+        "area_frac": 0.040995,
+        "bbox_xyxy": [
+          596,
+          159,
+          960,
+          496
+        ],
+        "bbox_yxyx_norm_1000": [
+          210,
+          443,
+          656,
+          714
+        ],
+        "interior_xy": [
+          748,
+          256
+        ]
+      },
+      {
+        "id": 7,
+        "label": "metal",
+        "color_rgb": [
+          255,
+          128,
+          128
+        ],
+        "color_hex": "#FF8080",
+        "area_px": 11695,
+        "area_frac": 0.01151,
+        "bbox_xyxy": [
+          0,
+          56,
+          1344,
+          756
+        ],
+        "bbox_yxyx_norm_1000": [
+          74,
+          0,
+          1000,
+          1000
+        ],
+        "interior_xy": [
+          682,
+          390
+        ]
+      },
+      {
+        "id": 8,
+        "label": "fabric",
+        "color_rgb": [
+          0,
+          128,
+          128
+        ],
+        "color_hex": "#008080",
+        "area_px": 88802,
+        "area_frac": 0.087398,
+        "bbox_xyxy": [
+          476,
+          118,
+          1325,
+          530
+        ],
+        "bbox_yxyx_norm_1000": [
+          156,
+          354,
+          701,
+          986
+        ],
+        "interior_xy": [
+          547,
+          332
+        ]
+      }
+    ]
+  },
+  "instance_map": {
+    "furniture_file": "mask_instance_furn.png",
+    "props_file": "mask_instance_props.png",
+    "furniture_count": 6,
+    "props_count": 6
+  },
+  "affordance_masks": {
+    "crawl_under": "mask_reasoning_crawl_under.png",
+    "flat_placement": "mask_reasoning_flat_placement.png",
+    "hidden_key": "mask_reasoning_hidden_key.png",
+    "owner_identity": "mask_reasoning_owner_identity.png",
+    "pickup_one_hand": "mask_reasoning_pickup_one_hand.png",
+    "seatable_surfaces": "mask_reasoning_seatable_surfaces.png",
+    "walkable_floor": "mask_reasoning_walkable_floor.png"
+  },
+  "navigation_mesh": {
+    "file": "navmesh.json",
+    "area_m2": 8.485,
+    "character_radius_m": 0.2,
+    "seating_anchors": [
+      {
+        "seat_id": "seat_01",
+        "parent_object_id": "furn_02",
+        "seat_center": [
+          2.879576469426034,
+          0.6587118199123647,
+          -3.470377897348631
+        ],
+        "seat_height_m": 0.6587118199123647,
+        "seat_span_xz_m": 3.547,
+        "surface_normal": [
+          -0.1775109679667132,
+          0.32081753036420674,
+          0.9303579611268666
+        ],
+        "surface_normal_tilt_deg": 71.28762714601109,
+        "facing_direction": [
+          -0.7141273906326445,
+          0.0,
+          -0.700015749785825
+        ],
+        "facing_yaw_rad": -2.346215887557844,
+        "approach_point": [
+          2.5750000000000006,
+          0.0,
+          -3.3249999999999997
+        ],
+        "backrest_detected": true,
+        "backrest_center": [
+          3.382220071111833,
+          1.1995679143515763,
+          -5.393754279544609
+        ],
+        "image_xy": [
+          1140.0,
+          472.0
+        ],
+        "area_px_full": 53264,
+        "source_method": "ai_reasoning_seatable+depth_normal+parent_backrest_geometry",
+        "manually_corrected": false
+      },
+      {
+        "seat_id": "seat_02",
+        "parent_object_id": "furn_06",
+        "seat_center": [
+          0.32672182196703176,
+          0.5697934669241635,
+          -2.7560616393091486
+        ],
+        "seat_height_m": 0.5697934669241635,
+        "seat_span_xz_m": 0.785,
+        "surface_normal": [
+          -0.005383494538028719,
+          0.11690706821535739,
+          0.9931282528723638
+        ],
+        "surface_normal_tilt_deg": 83.28636592320692,
+        "facing_direction": [
+          -0.6735971809357733,
+          0.0,
+          0.7390986356266439
+        ],
+        "facing_yaw_rad": -0.7390650637089747,
+        "approach_point": [
+          0.02499999999999991,
+          0.0,
+          -2.425
+        ],
+        "backrest_detected": false,
+        "backrest_center": null,
+        "image_xy": [
+          728.0,
+          514.0
+        ],
+        "area_px_full": 14660,
+        "source_method": "ai_reasoning_seatable+depth_normal+parent_backrest_geometry",
+        "manually_corrected": false
+      }
+    ]
+  },
+  "collision_geometry": {
+    "boxes": [
+      {
+        "object_id": "furn_01",
+        "display_name": "wall_furn_01",
+        "bbox_min": [
+          -2.057344479876199,
+          0.266510610121963,
+          -2.5363875351101903
+        ],
+        "bbox_max": [
+          -1.701626019787029,
+          2.6431464305740184,
+          -1.4554715445502253
+        ],
+        "source_method": "ai_instance_seg+depth_aabb",
+        "manually_corrected": false
+      },
+      {
+        "object_id": "furn_02",
+        "display_name": "fabric_furn_02",
+        "bbox_min": [
+          2.8171814486429576,
+          0.30715723912376136,
+          -5.543654907250722
+        ],
+        "bbox_max": [
+          4.6402393542306495,
+          1.3933533213071774,
+          -3.478941245989787
+        ],
+        "source_method": "ai_instance_seg+depth_aabb",
+        "manually_corrected": false
+      },
+      {
+        "object_id": "furn_03",
+        "display_name": "furniture_furn_03",
+        "bbox_min": [
+          -2.1294231303295157,
+          0.15315077863104545,
+          -3.8530974128763047
+        ],
+        "bbox_max": [
+          -1.5507360124786165,
+          1.496133419452638,
+          -3.0092753881484717
+        ],
+        "source_method": "ai_instance_seg+depth_aabb",
+        "manually_corrected": false
+      },
+      {
+        "object_id": "furn_04",
+        "display_name": "furniture_furn_04",
+        "bbox_min": [
+          1.639483801363652,
+          0.11675965371317198,
+          -2.2908115933391464
+        ],
+        "bbox_max": [
+          2.243608701502648,
+          1.1486422922755883,
+          -1.9318675829314107
+        ],
+        "source_method": "ai_instance_seg+depth_aabb",
+        "manually_corrected": false
+      },
+      {
+        "object_id": "furn_05",
+        "display_name": "furniture_furn_05",
+        "bbox_min": [
+          0.5692866693420696,
+          0.1013182967276074,
+          -2.7371701609773784
+        ],
+        "bbox_max": [
+          1.663265771393573,
+          0.9403337438004317,
+          -1.9464729968107264
+        ],
+        "source_method": "ai_instance_seg+depth_aabb",
+        "manually_corrected": false
+      },
+      {
+        "object_id": "furn_06",
+        "display_name": "furniture_furn_06",
+        "bbox_min": [
+          0.046924489149076154,
+          0.10821491330509103,
+          -3.035374252797177
+        ],
+        "bbox_max": [
+          0.7884766437785369,
+          1.195962591696111,
+          -2.4655356759808384
+        ],
+        "source_method": "ai_instance_seg+depth_aabb",
+        "manually_corrected": false
+      }
+    ]
+  },
+  "objects": [
+    {
+      "object_id": "furn_01",
+      "group": "furniture",
+      "raw_instance_id": 1,
+      "display_name": "wall_furn_01",
+      "display_name_source": "auto_semantic",
+      "category": "wall",
+      "mask": {
+        "map_file": "mask_instance_furn.png",
+        "id_value": 1,
+        "color_hex": "#FF0046",
+        "area_px": 145325,
+        "bbox_xyxy": [
+          24,
+          0,
+          284,
+          756
+        ],
+        "bbox_yxyx_norm_1000": [
+          0,
+          18,
+          1000,
+          211
+        ],
+        "interior_xy": [
+          161,
+          379
+        ]
+      },
+      "sprite": null,
+      "mesh": {
+        "type": "depth_submesh_runtime",
+        "bbox_min": [
+          -2.057344479876199,
+          0.266510610121963,
+          -2.5363875351101903
+        ],
+        "bbox_max": [
+          -1.701626019787029,
+          2.6431464305740184,
+          -1.4554715445502253
+        ]
+      },
+      "position": [
+        -1.896664627624868,
+        1.5403649707403049,
+        -1.8991682141258635
+      ],
+      "orientation": [
+        0.9947085067585454,
+        -0.004121505577937138,
+        -0.1026546625593445
+      ],
+      "dimensions": [
+        0.35571846008916985,
+        2.3766358204520555,
+        1.080915990559965
+      ],
+      "affordances": [],
+      "affordance_scores": {},
+      "referring_matches": [],
+      "interaction_anchors": {
+        "stand_point": [
+          -1.575,
+          0.0,
+          -1.9749999999999996
+        ],
+        "stand_yaw_rad": -1.339275650917177,
+        "seat_anchors": []
+      },
+      "available_states": [
+        "default"
+      ],
+      "linked_view": null,
+      "clue_id": null,
+      "source_method": "ai_instance_seg+depth_backproj+t03_semantic+t05_reasoning",
+      "manually_corrected": false
+    },
+    {
+      "object_id": "furn_02",
+      "group": "furniture",
+      "raw_instance_id": 2,
+      "display_name": "fabric_furn_02",
+      "display_name_source": "auto_semantic",
+      "category": "fabric",
+      "mask": {
+        "map_file": "mask_instance_furn.png",
+        "id_value": 2,
+        "color_hex": "#FE01FE",
+        "area_px": 43854,
+        "bbox_xyxy": [
+          927,
+          312,
+          1323,
+          541
+        ],
+        "bbox_yxyx_norm_1000": [
+          413,
+          690,
+          716,
+          984
+        ],
+        "interior_xy": [
+          1110,
+          429
+        ]
+      },
+      "sprite": null,
+      "mesh": {
+        "type": "depth_submesh_runtime",
+        "bbox_min": [
+          2.8171814486429576,
+          0.30715723912376136,
+          -5.543654907250722
+        ],
+        "bbox_max": [
+          4.6402393542306495,
+          1.3933533213071774,
+          -3.478941245989787
+        ]
+      },
+      "position": [
+        3.324349139470658,
+        0.8553810332529599,
+        -3.9404168323482813
+      ],
+      "orientation": [
+        -0.09162094884961278,
+        0.3246431006056532,
+        0.9413885655114941
+      ],
+      "dimensions": [
+        1.8230579055876919,
+        1.086196082183416,
+        2.0647136612609347
+      ],
+      "affordances": [
+        "crawl_under",
+        "hidden_key",
+        "seatable_surfaces"
+      ],
+      "affordance_scores": {
+        "crawl_under": 0.9941,
+        "hidden_key": 0.9892,
+        "pickup_one_hand": 0.1117,
+        "seatable_surfaces": 0.627
+      },
+      "referring_matches": [],
+      "interaction_anchors": {
+        "stand_point": [
+          2.5750000000000006,
+          0.0,
+          -4.175
+        ],
+        "stand_yaw_rad": 1.2674111747740102,
+        "seat_anchors": [
+          {
+            "seat_id": "seat_01",
+            "parent_object_id": "furn_02",
+            "seat_center": [
+              2.879576469426034,
+              0.6587118199123647,
+              -3.470377897348631
+            ],
+            "seat_height_m": 0.6587118199123647,
+            "seat_span_xz_m": 3.547,
+            "surface_normal": [
+              -0.1775109679667132,
+              0.32081753036420674,
+              0.9303579611268666
+            ],
+            "surface_normal_tilt_deg": 71.28762714601109,
+            "facing_direction": [
+              -0.7141273906326445,
+              0.0,
+              -0.700015749785825
+            ],
+            "facing_yaw_rad": -2.346215887557844,
+            "approach_point": [
+              2.5750000000000006,
+              0.0,
+              -3.3249999999999997
+            ],
+            "backrest_detected": true,
+            "backrest_center": [
+              3.382220071111833,
+              1.1995679143515763,
+              -5.393754279544609
+            ],
+            "image_xy": [
+              1140.0,
+              472.0
+            ],
+            "area_px_full": 53264,
+            "source_method": "ai_reasoning_seatable+depth_normal+parent_backrest_geometry",
+            "manually_corrected": false
+          }
+        ]
+      },
+      "available_states": [
+        "default"
+      ],
+      "linked_view": null,
+      "clue_id": null,
+      "source_method": "ai_instance_seg+depth_backproj+t03_semantic+t05_reasoning",
+      "manually_corrected": false
+    },
+    {
+      "object_id": "furn_03",
+      "group": "furniture",
+      "raw_instance_id": 3,
+      "display_name": "furniture_furn_03",
+      "display_name_source": "auto_semantic",
+      "category": "furniture",
+      "mask": {
+        "map_file": "mask_instance_furn.png",
+        "id_value": 3,
+        "color_hex": "#0000FE",
+        "area_px": 33455,
+        "bbox_xyxy": [
+          302,
+          320,
+          457,
+          585
+        ],
+        "bbox_yxyx_norm_1000": [
+          423,
+          225,
+          774,
+          340
+        ],
+        "interior_xy": [
+          384,
+          450
+        ]
+      },
+      "sprite": null,
+      "mesh": {
+        "type": "depth_submesh_runtime",
+        "bbox_min": [
+          -2.1294231303295157,
+          0.15315077863104545,
+          -3.8530974128763047
+        ],
+        "bbox_max": [
+          -1.5507360124786165,
+          1.496133419452638,
+          -3.0092753881484717
+        ]
+      },
+      "position": [
+        -1.7960014549059016,
+        0.8375873273336194,
+        -3.061933755581046
+      ],
+      "orientation": [
+        0.138227989645883,
+        0.024082079585831664,
+        0.9901075983476408
+      ],
+      "dimensions": [
+        0.5786871178508992,
+        1.3429826408215924,
+        0.843822024727833
+      ],
+      "affordances": [
+        "hidden_key"
+      ],
+      "affordance_scores": {
+        "flat_placement": 0.0803,
+        "hidden_key": 0.9908
+      },
+      "referring_matches": [],
+      "interaction_anchors": {
+        "stand_point": [
+          -1.7750000000000001,
+          0.0,
+          -2.775
+        ],
+        "stand_yaw_rad": -3.0685302418252305,
+        "seat_anchors": []
+      },
+      "available_states": [
+        "default"
+      ],
+      "linked_view": null,
+      "clue_id": null,
+      "source_method": "ai_instance_seg+depth_backproj+t03_semantic+t05_reasoning",
+      "manually_corrected": false
+    },
+    {
+      "object_id": "furn_04",
+      "group": "furniture",
+      "raw_instance_id": 4,
+      "display_name": "furniture_furn_04",
+      "display_name_source": "auto_semantic",
+      "category": "furniture",
+      "mask": {
+        "map_file": "mask_instance_furn.png",
+        "id_value": 4,
+        "color_hex": "#03FDFD",
+        "area_px": 25636,
+        "bbox_xyxy": [
+          1029,
+          412,
+          1242,
+          717
+        ],
+        "bbox_yxyx_norm_1000": [
+          545,
+          766,
+          948,
+          924
+        ],
+        "interior_xy": [
+          1131,
+          582
+        ]
+      },
+      "sprite": null,
+      "mesh": {
+        "type": "depth_submesh_runtime",
+        "bbox_min": [
+          1.639483801363652,
+          0.11675965371317198,
+          -2.2908115933391464
+        ],
+        "bbox_max": [
+          2.243608701502648,
+          1.1486422922755883,
+          -1.9318675829314107
+        ]
+      },
+      "position": [
+        2.072233118482677,
+        0.5657047479671469,
+        -2.033971807020384
+      ],
+      "orientation": [
+        -0.27577940666468703,
+        0.1728715420788917,
+        0.9455480407404634
+      ],
+      "dimensions": [
+        0.6041249001389961,
+        1.0318826385624162,
+        0.3589440104077357
+      ],
+      "affordances": [
+        "crawl_under",
+        "flat_placement",
+        "seatable_surfaces"
+      ],
+      "affordance_scores": {
+        "crawl_under": 0.9794,
+        "flat_placement": 0.9716,
+        "seatable_surfaces": 0.9777
+      },
+      "referring_matches": [],
+      "interaction_anchors": {
+        "stand_point": [
+          2.475,
+          0.0,
+          -2.025
+        ],
+        "stand_yaw_rad": -1.5930680774076496,
+        "seat_anchors": []
+      },
+      "available_states": [
+        "default"
+      ],
+      "linked_view": null,
+      "clue_id": null,
+      "source_method": "ai_instance_seg+depth_backproj+t03_semantic+t05_reasoning",
+      "manually_corrected": false
+    },
+    {
+      "object_id": "furn_05",
+      "group": "furniture",
+      "raw_instance_id": 5,
+      "display_name": "furniture_furn_05",
+      "display_name_source": "auto_semantic",
+      "category": "furniture",
+      "mask": {
+        "map_file": "mask_instance_furn.png",
+        "id_value": 5,
+        "color_hex": "#04FB01",
+        "area_px": 21256,
+        "bbox_xyxy": [
+          772,
+          441,
+          1053,
+          709
+        ],
+        "bbox_yxyx_norm_1000": [
+          583,
+          574,
+          938,
+          783
+        ],
+        "interior_xy": [
+          942,
+          523
+        ]
+      },
+      "sprite": null,
+      "mesh": {
+        "type": "depth_submesh_runtime",
+        "bbox_min": [
+          0.5692866693420696,
+          0.1013182967276074,
+          -2.7371701609773784
+        ],
+        "bbox_max": [
+          1.663265771393573,
+          0.9403337438004317,
+          -1.9464729968107264
+        ]
+      },
+      "position": [
+        1.079679486576758,
+        0.8251514742233983,
+        -2.134126223391901
+      ],
+      "orientation": [
+        -0.0706671340490561,
+        0.04012938908544054,
+        0.9966924101097355
+      ],
+      "dimensions": [
+        1.0939791020515033,
+        0.8390154470728243,
+        0.790697164166652
+      ],
+      "affordances": [
+        "crawl_under",
+        "flat_placement",
+        "hidden_key"
+      ],
+      "affordance_scores": {
+        "crawl_under": 0.9689,
+        "flat_placement": 0.9672,
+        "hidden_key": 0.5347
+      },
+      "referring_matches": [],
+      "interaction_anchors": {
+        "stand_point": [
+          0.375,
+          0.0,
+          -1.9749999999999996
+        ],
+        "stand_yaw_rad": 1.7928850460473231,
+        "seat_anchors": []
+      },
+      "available_states": [
+        "default"
+      ],
+      "linked_view": null,
+      "clue_id": null,
+      "source_method": "ai_instance_seg+depth_backproj+t03_semantic+t05_reasoning",
+      "manually_corrected": false
+    },
+    {
+      "object_id": "furn_06",
+      "group": "furniture",
+      "raw_instance_id": 6,
+      "display_name": "furniture_furn_06",
+      "display_name_source": "auto_semantic",
+      "category": "furniture",
+      "mask": {
+        "map_file": "mask_instance_furn.png",
+        "id_value": 6,
+        "color_hex": "#FDFD01",
+        "area_px": 14563,
+        "bbox_xyxy": [
+          667,
+          378,
+          822,
+          638
+        ],
+        "bbox_yxyx_norm_1000": [
+          500,
+          496,
+          844,
+          612
+        ],
+        "interior_xy": [
+          745,
+          520
+        ]
+      },
+      "sprite": null,
+      "mesh": {
+        "type": "depth_submesh_runtime",
+        "bbox_min": [
+          0.046924489149076154,
+          0.10821491330509103,
+          -3.035374252797177
+        ],
+        "bbox_max": [
+          0.7884766437785369,
+          1.195962591696111,
+          -2.4655356759808384
+        ]
+      },
+      "position": [
+        0.3265554152087907,
+        0.570217319597581,
+        -2.7575620891089008
+      ],
+      "orientation": [
+        -0.005389946581293648,
+        0.11690706415209295,
+        0.9931282183548383
+      ],
+      "dimensions": [
+        0.7415521546294608,
+        1.08774767839102,
+        0.5698385768163385
+      ],
+      "affordances": [
+        "crawl_under",
+        "flat_placement",
+        "seatable_surfaces"
+      ],
+      "affordance_scores": {
+        "crawl_under": 0.9698,
+        "flat_placement": 0.972,
+        "seatable_surfaces": 0.9646
+      },
+      "referring_matches": [],
+      "interaction_anchors": {
+        "stand_point": [
+          0.02499999999999991,
+          0.0,
+          -2.425
+        ],
+        "stand_yaw_rad": 2.4050529387532418,
+        "seat_anchors": [
+          {
+            "seat_id": "seat_02",
+            "parent_object_id": "furn_06",
+            "seat_center": [
+              0.32672182196703176,
+              0.5697934669241635,
+              -2.7560616393091486
+            ],
+            "seat_height_m": 0.5697934669241635,
+            "seat_span_xz_m": 0.785,
+            "surface_normal": [
+              -0.005383494538028719,
+              0.11690706821535739,
+              0.9931282528723638
+            ],
+            "surface_normal_tilt_deg": 83.28636592320692,
+            "facing_direction": [
+              -0.6735971809357733,
+              0.0,
+              0.7390986356266439
+            ],
+            "facing_yaw_rad": -0.7390650637089747,
+            "approach_point": [
+              0.02499999999999991,
+              0.0,
+              -2.425
+            ],
+            "backrest_detected": false,
+            "backrest_center": null,
+            "image_xy": [
+              728.0,
+              514.0
+            ],
+            "area_px_full": 14660,
+            "source_method": "ai_reasoning_seatable+depth_normal+parent_backrest_geometry",
+            "manually_corrected": false
+          }
+        ]
+      },
+      "available_states": [
+        "default"
+      ],
+      "linked_view": null,
+      "clue_id": null,
+      "source_method": "ai_instance_seg+depth_backproj+t03_semantic+t05_reasoning",
+      "manually_corrected": false
+    },
+    {
+      "object_id": "prop_01",
+      "group": "prop",
+      "raw_instance_id": 1,
+      "display_name": "furniture_prop_01",
+      "display_name_source": "auto_semantic",
+      "category": "furniture",
+      "mask": {
+        "map_file": "mask_instance_props.png",
+        "id_value": 1,
+        "color_hex": "#FD0101",
+        "area_px": 10900,
+        "bbox_xyxy": [
+          777,
+          362,
+          924,
+          480
+        ],
+        "bbox_yxyx_norm_1000": [
+          479,
+          578,
+          635,
+          688
+        ],
+        "interior_xy": [
+          834,
+          407
+        ]
+      },
+      "sprite": null,
+      "mesh": {
+        "type": "depth_submesh_runtime",
+        "bbox_min": [
+          0.5812170625862089,
+          0.9656755253369633,
+          -2.672414144462319
+        ],
+        "bbox_max": [
+          1.1052579528247197,
+          1.34123538702235,
+          -2.236488889551089
+        ]
+      },
+      "position": [
+        0.8226007200150875,
+        1.0874095775307904,
+        -2.539409992220301
+      ],
+      "orientation": [
+        0.40484762964952326,
+        0.15251321685655733,
+        0.9015753402276526
+      ],
+      "dimensions": [
+        0.5240408902385109,
+        0.3755598616853866,
+        0.43592525491123
+      ],
+      "affordances": [
+        "hidden_key",
+        "owner_identity",
+        "pickup_one_hand"
+      ],
+      "affordance_scores": {
+        "hidden_key": 0.9894,
+        "owner_identity": 0.9905,
+        "pickup_one_hand": 0.989
+      },
+      "referring_matches": [],
+      "interaction_anchors": {
+        "stand_point": [
+          1.0750000000000002,
+          0.0,
+          -2.9749999999999996
+        ],
+        "stand_yaw_rad": -0.5251663842773188,
+        "seat_anchors": []
+      },
+      "available_states": [
+        "default"
+      ],
+      "linked_view": null,
+      "clue_id": null,
+      "source_method": "ai_instance_seg+depth_backproj+t03_semantic+t05_reasoning",
+      "manually_corrected": false
+    },
+    {
+      "object_id": "prop_02",
+      "group": "prop",
+      "raw_instance_id": 2,
+      "display_name": "furniture_prop_02",
+      "display_name_source": "auto_semantic",
+      "category": "furniture",
+      "mask": {
+        "map_file": "mask_instance_props.png",
+        "id_value": 2,
+        "color_hex": "#FEFD01",
+        "area_px": 5855,
+        "bbox_xyxy": [
+          331,
+          189,
+          423,
+          331
+        ],
+        "bbox_yxyx_norm_1000": [
+          250,
+          246,
+          438,
+          315
+        ],
+        "interior_xy": [
+          376,
+          234
+        ]
+      },
+      "sprite": null,
+      "mesh": {
+        "type": "depth_submesh_runtime",
+        "bbox_min": [
+          -2.1360424917650036,
+          1.5699922108883695,
+          -3.621278305962216
+        ],
+        "bbox_max": [
+          -1.7814675154185726,
+          2.368762322716743,
+          -3.4718361301143466
+        ]
+      },
+      "position": [
+        -1.959767541602984,
+        2.103256266669096,
+        -3.543351746093325
+      ],
+      "orientation": [
+        0.27825661268310714,
+        0.34691208255870093,
+        0.8956702752296609
+      ],
+      "dimensions": [
+        0.354574976346431,
+        0.7987701118283734,
+        0.14944217584786923
+      ],
+      "affordances": [
+        "pickup_one_hand"
+      ],
+      "affordance_scores": {
+        "pickup_one_hand": 0.982
+      },
+      "referring_matches": [],
+      "interaction_anchors": {
+        "stand_point": [
+          -1.425,
+          0.0,
+          -3.675
+        ],
+        "stand_yaw_rad": -1.3294176215447915,
+        "seat_anchors": []
+      },
+      "available_states": [
+        "default"
+      ],
+      "linked_view": null,
+      "clue_id": null,
+      "source_method": "ai_instance_seg+depth_backproj+t03_semantic+t05_reasoning",
+      "manually_corrected": false
+    },
+    {
+      "object_id": "prop_03",
+      "group": "prop",
+      "raw_instance_id": 3,
+      "display_name": "furniture_prop_03",
+      "display_name_source": "auto_semantic",
+      "category": "furniture",
+      "mask": {
+        "map_file": "mask_instance_props.png",
+        "id_value": 3,
+        "color_hex": "#05FB02",
+        "area_px": 3093,
+        "bbox_xyxy": [
+          948,
+          423,
+          1029,
+          478
+        ],
+        "bbox_yxyx_norm_1000": [
+          560,
+          705,
+          632,
+          766
+        ],
+        "interior_xy": [
+          989,
+          450
+        ]
+      },
+      "sprite": null,
+      "mesh": {
+        "type": "depth_submesh_runtime",
+        "bbox_min": [
+          1.345642741021523,
+          0.9478073476113508,
+          -2.44899380296745
+        ],
+        "bbox_max": [
+          1.605654486990725,
+          1.1279836399510539,
+          -2.2643667568177097
+        ]
+      },
+      "position": [
+        1.4613999316533492,
+        1.0353681031653283,
+        -2.325137960421311
+      ],
+      "orientation": [
+        -0.48928471698958537,
+        0.48284624379293356,
+        0.7262643778969288
+      ],
+      "dimensions": [
+        0.26001174596920196,
+        0.18017629233970311,
+        0.18462704614974035
+      ],
+      "affordances": [
+        "owner_identity",
+        "pickup_one_hand"
+      ],
+      "affordance_scores": {
+        "owner_identity": 0.9636,
+        "pickup_one_hand": 0.9584
+      },
+      "referring_matches": [],
+      "interaction_anchors": {
+        "stand_point": [
+          1.6750000000000003,
+          0.0,
+          -2.675
+        ],
+        "stand_yaw_rad": -0.5481236877636744,
+        "seat_anchors": []
+      },
+      "available_states": [
+        "default"
+      ],
+      "linked_view": null,
+      "clue_id": null,
+      "source_method": "ai_instance_seg+depth_backproj+t03_semantic+t05_reasoning",
+      "manually_corrected": false
+    },
+    {
+      "object_id": "prop_04",
+      "group": "prop",
+      "raw_instance_id": 4,
+      "display_name": "glass_prop_04",
+      "display_name_source": "auto_semantic",
+      "category": "glass",
+      "mask": {
+        "map_file": "mask_instance_props.png",
+        "id_value": 4,
+        "color_hex": "#04FDFE",
+        "area_px": 937,
+        "bbox_xyxy": [
+          913,
+          473,
+          961,
+          496
+        ],
+        "bbox_yxyx_norm_1000": [
+          626,
+          679,
+          656,
+          715
+        ],
+        "interior_xy": [
+          939,
+          485
+        ]
+      },
+      "sprite": null,
+      "mesh": {
+        "type": "depth_submesh_runtime",
+        "bbox_min": [
+          1.0188896235229499,
+          0.942800611117808,
+          -2.1844371697422673
+        ],
+        "bbox_max": [
+          1.184280976197107,
+          0.9884963738359922,
+          -2.030058865814969
+        ]
+      },
+      "position": [
+        1.1106957791829357,
+        0.9665310109484713,
+        -2.0660455732622895
+      ],
+      "orientation": [
+        -0.25950854552456426,
+        0.06460643287203618,
+        0.963577345267199
+      ],
+      "dimensions": [
+        0.16539135267415705,
+        0.04569576271818421,
+        0.15437830392729834
+      ],
+      "affordances": [
+        "hidden_key",
+        "pickup_one_hand"
+      ],
+      "affordance_scores": {
+        "hidden_key": 0.9689,
+        "pickup_one_hand": 0.9733
+      },
+      "referring_matches": [],
+      "interaction_anchors": {
+        "stand_point": [
+          0.375,
+          0.0,
+          -1.9749999999999996
+        ],
+        "stand_yaw_rad": 1.6939246749331731,
+        "seat_anchors": []
+      },
+      "available_states": [
+        "default"
+      ],
+      "linked_view": null,
+      "clue_id": null,
+      "source_method": "ai_instance_seg+depth_backproj+t03_semantic+t05_reasoning",
+      "manually_corrected": false
+    },
+    {
+      "object_id": "prop_05",
+      "group": "prop",
+      "raw_instance_id": 5,
+      "display_name": "paper and documents_prop_05",
+      "display_name_source": "auto_semantic",
+      "category": "paper and documents",
+      "mask": {
+        "map_file": "mask_instance_props.png",
+        "id_value": 5,
+        "color_hex": "#FD06FB",
+        "area_px": 530,
+        "bbox_xyxy": [
+          976,
+          475,
+          1026,
+          496
+        ],
+        "bbox_yxyx_norm_1000": [
+          628,
+          726,
+          656,
+          763
+        ],
+        "interior_xy": [
+          1006,
+          486
+        ]
+      },
+      "sprite": null,
+      "mesh": {
+        "type": "depth_submesh_runtime",
+        "bbox_min": [
+          1.326561134886618,
+          0.9290645463775536,
+          -2.1857620937099163
+        ],
+        "bbox_max": [
+          1.5023977629515368,
+          0.9629284882443833,
+          -2.076401969875641
+        ]
+      },
+      "position": [
+        1.439596368016811,
+        0.9371791574239201,
+        -2.139704723470768
+      ],
+      "orientation": [
+        -0.21992962973435282,
+        0.9538926283036775,
+        0.20425423256949946
+      ],
+      "dimensions": [
+        0.17583662806491884,
+        0.03386394186682962,
+        0.1093601238342754
+      ],
+      "affordances": [
+        "hidden_key",
+        "owner_identity",
+        "pickup_one_hand"
+      ],
+      "affordance_scores": {
+        "crawl_under": 0.0522,
+        "hidden_key": 0.9627,
+        "owner_identity": 0.9627,
+        "pickup_one_hand": 0.9627
+      },
+      "referring_matches": [],
+      "interaction_anchors": {
+        "stand_point": [
+          1.6750000000000003,
+          0.0,
+          -2.675
+        ],
+        "stand_yaw_rad": -0.4143091988138331,
+        "seat_anchors": []
+      },
+      "available_states": [
+        "default"
+      ],
+      "linked_view": null,
+      "clue_id": null,
+      "source_method": "ai_instance_seg+depth_backproj+t03_semantic+t05_reasoning",
+      "manually_corrected": false
+    },
+    {
+      "object_id": "prop_06",
+      "group": "prop",
+      "raw_instance_id": 6,
+      "display_name": "paper and documents_prop_06",
+      "display_name_source": "auto_semantic",
+      "category": "paper and documents",
+      "mask": {
+        "map_file": "mask_instance_props.png",
+        "id_value": 6,
+        "color_hex": "#FE04FA",
+        "area_px": 285,
+        "bbox_xyxy": [
+          814,
+          441,
+          853,
+          454
+        ],
+        "bbox_yxyx_norm_1000": [
+          583,
+          606,
+          601,
+          635
+        ],
+        "interior_xy": [
+          833,
+          446
+        ]
+      },
+      "sprite": null,
+      "mesh": {
+        "type": "depth_submesh_runtime",
+        "bbox_min": [
+          0.7083528898277718,
+          1.0362595017807186,
+          -2.4562437031644655
+        ],
+        "bbox_max": [
+          0.8309894596081056,
+          1.050784841431322,
+          -2.3250625792955053
+        ]
+      },
+      "position": [
+        0.7671454318767348,
+        1.043147882117427,
+        -2.39040474806255
+      ],
+      "orientation": [
+        -0.02938198420154865,
+        0.9947293063543684,
+        0.0982358695815592
+      ],
+      "dimensions": [
+        0.12263656978033377,
+        0.03,
+        0.1311811238689602
+      ],
+      "affordances": [
+        "hidden_key",
+        "owner_identity",
+        "pickup_one_hand"
+      ],
+      "affordance_scores": {
+        "hidden_key": 1.0,
+        "owner_identity": 1.0,
+        "pickup_one_hand": 1.0
+      },
+      "referring_matches": [],
+      "interaction_anchors": {
+        "stand_point": [
+          0.2250000000000001,
+          0.0,
+          -2.275
+        ],
+        "stand_yaw_rad": 1.7805326191294095,
+        "seat_anchors": []
+      },
+      "available_states": [
+        "default"
+      ],
+      "linked_view": null,
+      "clue_id": null,
+      "source_method": "ai_instance_seg+depth_backproj+t03_semantic+t05_reasoning",
+      "manually_corrected": false
+    }
+  ],
+  "linked_views": [],
+  "light_sources": [
+    {
+      "light_id": "desk_lamp",
+      "object_id": "prop_02",
+      "type": "point",
+      "position": [
+        -1.959767541602984,
+        2.103256266669096,
+        -3.543351746093325
+      ],
+      "color_hex": "#8cffb8",
+      "intensity": 2.4,
+      "range_m": 4.5,
+      "enabled_default": true,
+      "source_method": "auto_brightest_prop_depth_3d"
+    }
+  ],
+  "extraction_metadata": {
+    "compiled_at_unix": 1796860560,
+    "compiler_script": "pipeline/phase3_compile.py",
+    "api_calls_used_in_phase3": 0,
+    "calibration_summary": {
+      "selected_convention": "optical_axis_z",
+      "selected_vfov_deg": 72.0,
+      "selected_plane_rms_m": 0.0064190112342359315,
+      "selected_t07_angle_err_deg": 2.4597482489363944,
+      "selected_cam_height_m": 1.7238587114727486,
+      "selected_walls_angle_deg": 95.36533772446631,
+      "selected_lf_angle_deg": 88.7291560741133,
+      "selected_rf_angle_deg": 88.81284464531481,
+      "has_manhattan_walls": true,
+      "t07_floor_normal_cam": [
+        -0.004010314587503672,
+        0.9821724891662598,
+        0.18793919682502747
+      ],
+      "t07_pitch_deg": 10.832630484292281,
+      "best_by_convention": {
+        "optical_axis_z": {
+          "convention": "optical_axis_z",
+          "vfov_deg": 72.0,
+          "plane_rms_m": 0.0064190112342359315,
+          "t07_normal_angle_err_deg": 2.4597482489363944,
+          "fit_pitch_deg": 8.38246073096671,
+          "cam_height_m": 1.7238587114727486,
+          "walls_angle_deg": 95.36533772446631,
+          "lf_angle_deg": 88.7291560741133,
+          "rf_angle_deg": 88.81284464531481,
+          "manhattan_err_deg": 40.06191157779509,
+          "n_fit": [
+            -0.00022097096903188844,
+            0.9893169811010618,
+            0.14578018410233995
+          ],
+          "score": 1.7510815732792155
+        },
+        "euclidean_ray": {
+          "convention": "euclidean_ray",
+          "vfov_deg": 34.0,
+          "plane_rms_m": 0.016887506086991334,
+          "t07_normal_angle_err_deg": 8.2926511186199,
+          "fit_pitch_deg": 2.6200876508162008,
+          "cam_height_m": 0.6542449820131346,
+          "walls_angle_deg": 88.4836765797107,
+          "lf_angle_deg": 89.15233891039418,
+          "rf_angle_deg": 87.73986851913043,
+          "manhattan_err_deg": 99.54400213307031,
+          "n_fit": [
+            -0.024196599019697288,
+            0.998662129838783,
+            0.04569983612384034
+          ],
+          "score": 5.1033935336122
+        }
+      }
+    }
+  }
+}

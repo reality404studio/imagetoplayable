@@ -1,0 +1,34 @@
+# Secrets & local environment
+.env
+.env.*
+!.env.example
+
+# Python
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ipynb_checkpoints/
+
+# Node / Web
+node_modules/
+web/dist/
+.vite/
+
+# OS / Editor
+.DS_Store
+Thumbs.db
+
+# Heavy reproducible binary intermediates & API cache
+# (All playable/sandbox runtime assets are committed under web/public/,
+#  and all JSON ledgers/manifests + visual diagnostic reports are committed under data/scenes/.)
+data/cache/
+data/candidates/
+data/characters/
+data/charactors/
+*.npy
+data/scenes/**/*.png
+!data/scenes/**/compiled/*.png
+!data/scenes/**/*report*.png
+!data/scenes/**/ai_vs_depth_normals.png
+!data/scenes/**/steerable_comparison.png

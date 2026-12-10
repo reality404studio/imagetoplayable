@@ -1,0 +1,65 @@
+{
+  "task": "T04_Referring_Segmentation",
+  "queries": {
+    "chair_front_of_desk": {
+      "query": "The chair directly in front of the desk.",
+      "prompt": "[TASK: REFERRING_SEGMENTATION] Generate an image of the segmentation mask where only the exact object(s) or region described as \"The chair directly in front of the desk.\" are filled with solid white and the rest of the image is filled with solid black.",
+      "area_pct": 1.731,
+      "num_regions": 1,
+      "bbox_xyxy": [
+        1523,
+        711,
+        1849,
+        1214
+      ],
+      "cached": false,
+      "latency_s": 32.79,
+      "est_cost_usd": 0.076716
+    },
+    "coat_closest_to_door": {
+      "query": "The coat hanging closest to the door.",
+      "prompt": "[TASK: REFERRING_SEGMENTATION] Generate an image of the segmentation mask where only the exact object(s) or region described as \"The coat hanging closest to the door.\" are filled with solid white and the rest of the image is filled with solid black.",
+      "area_pct": 1.558,
+      "num_regions": 1,
+      "bbox_xyxy": [
+        2479,
+        498,
+        2666,
+        988
+      ],
+      "cached": false,
+      "latency_s": 39.81,
+      "est_cost_usd": 0.076574
+    },
+    "photo_covered_by_papers": {
+      "query": "The photograph partially covered by other papers.",
+      "prompt": "[TASK: REFERRING_SEGMENTATION] Generate an image of the segmentation mask where only the exact object(s) or region described as \"The photograph partially covered by other papers.\" are filled with solid white and the rest of the image is filled with solid black.",
+      "area_pct": 0.031,
+      "num_regions": 1,
+      "bbox_xyxy": [
+        1209,
+        757,
+        1286,
+        790
+      ],
+      "cached": false,
+      "latency_s": 121.08,
+      "est_cost_usd": 0.231794
+    },
+    "bookshelf_case_binders": {
+      "query": "The tall wooden bookshelf filled with case binders.",
+      "prompt": "[TASK: REFERRING_SEGMENTATION] Generate an image of the segmentation mask where only the exact object(s) or region described as \"The tall wooden bookshelf filled with case binders.\" are filled with solid white and the rest of the image is filled with solid black.",
+      "area_pct": 3.004,
+      "num_regions": 1,
+      "bbox_xyxy": [
+        1289,
+        267,
+        1635,
+        723
+      ],
+      "cached": false,
+      "latency_s": 58.26,
+      "est_cost_usd": 0.122515
+    }
+  }
+}

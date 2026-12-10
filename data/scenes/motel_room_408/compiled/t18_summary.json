@@ -1,0 +1,43 @@
+{
+  "task": "T18_Second_Room_Generalization",
+  "scene_id": "motel_room_408",
+  "batch_cost_usd": 0.0,
+  "elapsed_s": 5.8,
+  "hardcoded_coordinates": 0,
+  "optional_labels_used": false,
+  "detective_office": {
+    "vfov_deg": 47.0,
+    "depth_convention": "optical_axis_z",
+    "floor_rms_m": 0.005199099400039592,
+    "walls_angle_deg": 84.59723660841249,
+    "cam_height_m": 1.2049616219784043,
+    "visible_navmesh_m2": 5.708,
+    "unified_navmesh_m2": 8.615,
+    "seating_anchors": 2,
+    "objects_compiled": 20,
+    "collision_boxes": 8,
+    "astar_all_pass": true
+  },
+  "motel_room_408": {
+    "vfov_deg": 72.0,
+    "depth_convention": "optical_axis_z",
+    "floor_rms_m": 0.0064190112342359315,
+    "walls_angle_deg": 95.36533772446631,
+    "cam_height_m": 1.7238587114727486,
+    "visible_navmesh_m2": 5.133,
+    "unified_navmesh_m2": 8.485,
+    "seating_anchors": 2,
+    "objects_compiled": 12,
+    "collision_boxes": 6,
+    "astar_all_pass": true,
+    "reasoning_areas_pct": {
+      "walkable_floor": 22.429,
+      "seatable_surfaces": 6.685,
+      "pickup_one_hand": 2.643,
+      "flat_placement": 6.58,
+      "hidden_key": 10.474,
+      "crawl_under": 10.414,
+      "owner_identity": 1.508
+    }
+  }
+}

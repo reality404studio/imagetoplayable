@@ -1,0 +1,2692 @@
+{
+  "scene_id": "detective_office",
+  "source_image": "source_image.webp",
+  "image_size": [
+    2720,
+    1530
+  ],
+  "web_rgb_size": [
+    1920,
+    1080
+  ],
+  "web_data_size": [
+    1360,
+    765
+  ],
+  "camera_intrinsics": {
+    "width": 2720,
+    "height": 1530,
+    "fx": 1501.3970367114403,
+    "fy": 1501.3970367114403,
+    "cx": 1359.5,
+    "cy": 764.5,
+    "vfov_deg": 54.0,
+    "hfov_deg": 84.34201635064859,
+    "aspect": 1.7777777777777777,
+    "depth_convention": "optical_axis_z"
+  },
+  "camera_pose": {
+    "position": [
+      0.0,
+      1.4078135978074824,
+      0.0
+    ],
+    "R_cam_to_world": [
+      [
+        0.9999986296201463,
+        -0.0016555234307202569,
+        -2.710505431213761e-20
+      ],
+      [
+        0.0016373247500596397,
+        0.9890059397047918,
+        0.14786673187808283
+      ],
+      [
+        -0.000244796839248196,
+        -0.1478665292444924,
+        0.989007295020464
+      ]
+    ],
+    "quaternion_xyzw": [
+      -0.07413736388436419,
+      6.136811355001253e-05,
+      0.0008254840286404643,
+      0.9972476954530156
+    ],
+    "pitch_down_deg": 8.5033207265053,
+    "roll_deg": 0.0938118397863972,
+    "coordinate_system": "right_handed_opengl_y_up_meters_floor_y0"
+  },
+  "depth_map": {
+    "file": "depth_rg8_15m.png",
+    "vis_file": "depth_vis.webp",
+    "encoding": "rg8_uint16_normalized",
+    "max_depth_m": 15.0
+  },
+  "depth_convention": "optical_axis_z",
+  "normal_map": {
+    "file": "normals_opengl_rgb.png",
+    "depth_derived_file": "normals_depth_rgb.png",
+    "space": "camera_opengl_plus_x_right_plus_y_up_plus_z_toward_viewer"
+  },
+  "semantic_masks": {
+    "file": "mask_semantic.png",
+    "classes": [
+      {
+        "id": 1,
+        "label": "floor",
+        "color_rgb": [
+          255,
+          0,
+          0
+        ],
+        "color_hex": "#FF0000",
+        "area_px": 1026829,
+        "area_frac": 0.246739,
+        "bbox_xyxy": [
+          0,
+          858,
+          2720,
+          1530
+        ],
+        "bbox_yxyx_norm_1000": [
+          561,
+          0,
+          1000,
+          1000
+        ],
+        "interior_xy": [
+          2037,
+          1215
+        ]
+      },
+      {
+        "id": 2,
+        "label": "wall",
+        "color_rgb": [
+          128,
+          255,
+          255
+        ],
+        "color_hex": "#80FFFF",
+        "area_px": 1066176,
+        "area_frac": 0.256194,
+        "bbox_xyxy": [
+          0,
+          0,
+          2720,
+          1117
+        ],
+        "bbox_yxyx_norm_1000": [
+          0,
+          0,
+          730,
+          1000
+        ],
+        "interior_xy": [
+          1995,
+          189
+        ]
+      },
+      {
+        "id": 3,
+        "label": "ceiling",
+        "color_rgb": [
+          255,
+          255,
+          0
+        ],
+        "color_hex": "#FFFF00",
+        "area_px": 121892,
+        "area_frac": 0.02929,
+        "bbox_xyxy": [
+          380,
+          0,
+          2095,
+          698
+        ],
+        "bbox_yxyx_norm_1000": [
+          0,
+          140,
+          456,
+          770
+        ],
+        "interior_xy": [
+          1329,
+          91
+        ]
+      },
+      {
+        "id": 4,
+        "label": "furniture",
+        "color_rgb": [
+          255,
+          0,
+          255
+        ],
+        "color_hex": "#FF00FF",
+        "area_px": 1244212,
+        "area_frac": 0.298974,
+        "bbox_xyxy": [
+          0,
+          140,
+          2720,
+          1530
+        ],
+        "bbox_yxyx_norm_1000": [
+          92,
+          0,
+          1000,
+          1000
+        ],
+        "interior_xy": [
+          231,
+          1085
+        ]
+      },
+      {
+        "id": 5,
+        "label": "paper and documents",
+        "color_rgb": [
+          0,
+          255,
+          0
+        ],
+        "color_hex": "#00FF00",
+        "area_px": 74733,
+        "area_frac": 0.017958,
+        "bbox_xyxy": [
+          0,
+          297,
+          1791,
+          1431
+        ],
+        "bbox_yxyx_norm_1000": [
+          194,
+          0,
+          935,
+          658
+        ],
+        "interior_xy": [
+          580,
+          1390
+        ]
+      },
+      {
+        "id": 6,
+        "label": "glass",
+        "color_rgb": [
+          0,
+          0,
+          255
+        ],
+        "color_hex": "#0000FF",
+        "area_px": 393188,
+        "area_frac": 0.09448,
+        "bbox_xyxy": [
+          192,
+          184,
+          2473,
+          801
+        ],
+        "bbox_yxyx_norm_1000": [
+          120,
+          71,
+          524,
+          909
+        ],
+        "interior_xy": [
+          1994,
+          586
+        ]
+      },
+      {
+        "id": 7,
+        "label": "metal",
+        "color_rgb": [
+          255,
+          128,
+          128
+        ],
+        "color_hex": "#FF8080",
+        "area_px": 164803,
+        "area_frac": 0.039601,
+        "bbox_xyxy": [
+          0,
+          0,
+          2720,
+          1524
+        ],
+        "bbox_yxyx_norm_1000": [
+          0,
+          0,
+          996,
+          1000
+        ],
+        "interior_xy": [
+          1360,
+          769
+        ]
+      },
+      {
+        "id": 8,
+        "label": "fabric",
+        "color_rgb": [
+          0,
+          128,
+          128
+        ],
+        "color_hex": "#008080",
+        "area_px": 66795,
+        "area_frac": 0.01605,
+        "bbox_xyxy": [
+          2,
+          302,
+          2665,
+          1433
+        ],
+        "bbox_yxyx_norm_1000": [
+          197,
+          1,
+          937,
+          980
+        ],
+        "interior_xy": [
+          2564,
+          896
+        ]
+      }
+    ]
+  },
+  "instance_map": {
+    "furniture_file": "mask_instance_furn.png",
+    "props_file": "mask_instance_props.png",
+    "furniture_count": 9,
+    "props_count": 11
+  },
+  "affordance_masks": {
+    "crawl_under": "mask_reasoning_crawl_under.png",
+    "flat_placement": "mask_reasoning_flat_placement.png",
+    "hidden_key": "mask_reasoning_hidden_key.png",
+    "owner_identity": "mask_reasoning_owner_identity.png",
+    "pickup_one_hand": "mask_reasoning_pickup_one_hand.png",
+    "seatable_surfaces": "mask_reasoning_seatable_surfaces.png",
+    "walkable_floor": "mask_reasoning_walkable_floor.png"
+  },
+  "navigation_mesh": {
+    "file": "navmesh.json",
+    "area_m2": 10.818,
+    "character_radius_m": 0.2,
+    "seating_anchors": [
+      {
+        "seat_id": "seat_01",
+        "parent_object_id": "furn_01",
+        "seat_center": [
+          -1.8133171935727062,
+          0.4411386473078165,
+          -2.6702975568410907
+        ],
+        "seat_height_m": 0.4411386473078165,
+        "seat_span_xz_m": 1.119,
+        "surface_normal": [
+          -0.013482859459093931,
+          0.9781872084223487,
+          0.20728718610489713
+        ],
+        "surface_normal_tilt_deg": 11.989080117362315,
+        "facing_direction": [
+          0.7475523336046053,
+          0.0,
+          -0.6642028971047246
+        ],
+        "facing_yaw_rad": 2.2972233641857405,
+        "approach_point": [
+          -1.4250000000000003,
+          0.0,
+          -3.075
+        ],
+        "backrest_detected": true,
+        "backrest_center": [
+          -1.367733004300831,
+          0.6750935618207342,
+          -1.6458995850951483
+        ],
+        "image_xy": [
+          382.0,
+          1064.0
+        ],
+        "area_px_full": 66696,
+        "source_method": "ai_reasoning_seatable+depth_normal+parent_backrest_geometry",
+        "manually_corrected": false
+      },
+      {
+        "seat_id": "seat_02",
+        "parent_object_id": "furn_05",
+        "seat_center": [
+          0.5950193571177192,
+          0.5064426763585483,
+          -3.1438239217777504
+        ],
+        "seat_height_m": 0.5064426763585483,
+        "seat_span_xz_m": 0.64,
+        "surface_normal": [
+          0.025549030477819076,
+          0.9952697119330556,
+          0.09373061150681522
+        ],
+        "surface_normal_tilt_deg": 5.575101370187005,
+        "facing_direction": [
+          -0.8792983210454417,
+          0.0,
+          0.4762714169532614
+        ],
+        "facing_yaw_rad": -1.0743869154260466,
+        "approach_point": [
+          0.17499999999999982,
+          0.0,
+          -3.1250000000000004
+        ],
+        "backrest_detected": true,
+        "backrest_center": [
+          0.9444541751062986,
+          0.9127354680228695,
+          -3.333095084832348
+        ],
+        "image_xy": [
+          1636.0,
+          960.0
+        ],
+        "area_px_full": 14888,
+        "source_method": "ai_reasoning_seatable+depth_normal+parent_backrest_geometry",
+        "manually_corrected": false
+      }
+    ]
+  },
+  "collision_geometry": {
+    "boxes": [
+      {
+        "object_id": "furn_01",
+        "display_name": "Leather Sofa",
+        "bbox_min": [
+          -2.55121907498033,
+          0.3392746651175545,
+          -3.3846074517163234
+        ],
+        "bbox_max": [
+          -0.848036776898843,
+          0.7085261839676054,
+          -1.4503428435868764
+        ],
+        "source_method": "ai_instance_seg+depth_aabb",
+        "manually_corrected": false
+      },
+      {
+        "object_id": "furn_02",
+        "display_name": "Detective Desk",
+        "bbox_min": [
+          -0.9239377390891534,
+          0.17285094503480597,
+          -4.545308981420108
+        ],
+        "bbox_max": [
+          0.6727289056050476,
+          0.8442197677138618,
+          -3.1395017815443422
+        ],
+        "source_method": "ai_instance_seg+depth_aabb",
+        "manually_corrected": false
+      },
+      {
+        "object_id": "furn_03",
+        "display_name": "Side Table",
+        "bbox_min": [
+          -0.9653263671799074,
+          0.37340655509300713,
+          -1.7162773836641574
+        ],
+        "bbox_max": [
+          -0.4855616938917788,
+          0.5171840823442827,
+          -1.3078166511281526
+        ],
+        "source_method": "ai_instance_seg+depth_aabb",
+        "manually_corrected": false
+      },
+      {
+        "object_id": "furn_04",
+        "display_name": "Wall Mirror",
+        "bbox_min": [
+          1.94231173719641,
+          0.5577654460233955,
+          -5.520329405581856
+        ],
+        "bbox_max": [
+          2.345110305739497,
+          2.093436408400795,
+          -4.967508137639983
+        ],
+        "source_method": "ai_instance_seg+depth_aabb",
+        "manually_corrected": false
+      },
+      {
+        "object_id": "furn_05",
+        "display_name": "Swivel Chair",
+        "bbox_min": [
+          0.4488395133250848,
+          0.08959914264054362,
+          -3.6053214904969377
+        ],
+        "bbox_max": [
+          0.9621095095196169,
+          0.9313072486389115,
+          -2.877553235627148
+        ],
+        "source_method": "ai_instance_seg+depth_aabb",
+        "manually_corrected": false
+      },
+      {
+        "object_id": "furn_07",
+        "display_name": "Trench Coat",
+        "bbox_min": [
+          2.713594462818383,
+          0.465820591801106,
+          -3.5475698257684227
+        ],
+        "bbox_max": [
+          2.9205533988448438,
+          1.3850213056424845,
+          -3.285458763982997
+        ],
+        "source_method": "ai_instance_seg+depth_aabb",
+        "manually_corrected": false
+      },
+      {
+        "object_id": "furn_08",
+        "display_name": "Coat Rack",
+        "bbox_min": [
+          2.770260619735788,
+          0.0205668090895633,
+          -3.698921955831348
+        ],
+        "bbox_max": [
+          3.1493654151195813,
+          1.789832200954364,
+          -3.3352329089215287
+        ],
+        "source_method": "ai_instance_seg+depth_aabb",
+        "manually_corrected": false
+      }
+    ]
+  },
+  "objects": [
+    {
+      "object_id": "furn_01",
+      "group": "furniture",
+      "raw_instance_id": 1,
+      "display_name": "Leather Sofa",
+      "display_name_source": "scene_annotation",
+      "category": "furniture",
+      "mask": {
+        "map_file": "mask_instance_furn.png",
+        "id_value": 1,
+        "color_hex": "#FF0000",
+        "area_px": 375924,
+        "bbox_xyxy": [
+          0,
+          808,
+          802,
+          1530
+        ],
+        "bbox_yxyx_norm_1000": [
+          528,
+          0,
+          1000,
+          295
+        ],
+        "interior_xy": [
+          246,
+          1150
+        ]
+      },
+      "sprite": null,
+      "mesh": {
+        "type": "depth_submesh_runtime",
+        "bbox_min": [
+          -2.55121907498033,
+          0.3392746651175545,
+          -3.3846074517163234
+        ],
+        "bbox_max": [
+          -0.848036776898843,
+          0.7085261839676054,
+          -1.4503428435868764
+        ]
+      },
+      "position": [
+        -1.3408537795646407,
+        0.5859440314507061,
+        -1.7590985416888354
+      ],
+      "orientation": [
+        0.40856755951083756,
+        0.6035144247119253,
+        0.6847210129906002
+      ],
+      "dimensions": [
+        1.703182298081487,
+        0.36925151885005086,
+        1.934264608129447
+      ],
+      "affordances": [
+        "seatable_surfaces"
+      ],
+      "affordance_scores": {
+        "seatable_surfaces": 0.1769
+      },
+      "referring_matches": [],
+      "interaction_anchors": {
+        "stand_point": [
+          -0.875,
+          0.0,
+          -2.375
+        ],
+        "stand_yaw_rad": -0.6475699967548277,
+        "seat_anchors": [
+          {
+            "seat_id": "seat_01",
+            "parent_object_id": "furn_01",
+            "seat_center": [
+              -1.8133171935727062,
+              0.4411386473078165,
+              -2.6702975568410907
+            ],
+            "seat_height_m": 0.4411386473078165,
+            "seat_span_xz_m": 1.119,
+            "surface_normal": [
+              -0.013482859459093931,
+              0.9781872084223487,
+              0.20728718610489713
+            ],
+            "surface_normal_tilt_deg": 11.989080117362315,
+            "facing_direction": [
+              0.7475523336046053,
+              0.0,
+              -0.6642028971047246
+            ],
+            "facing_yaw_rad": 2.2972233641857405,
+            "approach_point": [
+              -1.4250000000000003,
+              0.0,
+              -3.075
+            ],
+            "backrest_detected": true,
+            "backrest_center": [
+              -1.367733004300831,
+              0.6750935618207342,
+              -1.6458995850951483
+            ],
+            "image_xy": [
+              382.0,
+              1064.0
+            ],
+            "area_px_full": 66696,
+            "source_method": "ai_reasoning_seatable+depth_normal+parent_backrest_geometry",
+            "manually_corrected": false
+          }
+        ]
+      },
+      "available_states": [
+        "default"
+      ],
+      "linked_view": null,
+      "clue_id": "clue_wake_sofa",
+      "source_method": "ai_instance_seg+depth_backproj+t03_semantic+t05_reasoning",
+      "manually_corrected": false
+    },
+    {
+      "object_id": "furn_02",
+      "group": "furniture",
+      "raw_instance_id": 2,
+      "display_name": "Detective Desk",
+      "display_name_source": "scene_annotation",
+      "category": "furniture",
+      "mask": {
+        "map_file": "mask_instance_furn.png",
+        "id_value": 2,
+        "color_hex": "#01FDFD",
+        "area_px": 215630,
+        "bbox_xyxy": [
+          946,
+          579,
+          1673,
+          1163
+        ],
+        "bbox_yxyx_norm_1000": [
+          378,
+          348,
+          760,
+          615
+        ],
+        "interior_xy": [
+          1204,
+          925
+        ]
+      },
+      "sprite": null,
+      "mesh": {
+        "type": "depth_submesh_runtime",
+        "bbox_min": [
+          -0.9239377390891534,
+          0.17285094503480597,
+          -4.545308981420108
+        ],
+        "bbox_max": [
+          0.6727289056050476,
+          0.8442197677138618,
+          -3.1395017815443422
+        ]
+      },
+      "position": [
+        -0.22296826495728597,
+        0.5547416967090149,
+        -3.5792552664516255
+      ],
+      "orientation": [
+        -0.008320995573701223,
+        0.007757825334606425,
+        0.999935271426593
+      ],
+      "dimensions": [
+        1.596666644694201,
+        0.6713688226790557,
+        1.405807199875766
+      ],
+      "affordances": [
+        "crawl_under",
+        "flat_placement",
+        "hidden_key"
+      ],
+      "affordance_scores": {
+        "crawl_under": 0.9497,
+        "flat_placement": 0.1912,
+        "hidden_key": 0.9492
+      },
+      "referring_matches": [],
+      "interaction_anchors": {
+        "stand_point": [
+          0.125,
+          0.0,
+          -3.1750000000000003
+        ],
+        "stand_yaw_rad": -2.4308827942345563,
+        "seat_anchors": []
+      },
+      "available_states": [
+        "default",
+        "drawer_open"
+      ],
+      "linked_view": "view_desk_seated",
+      "clue_id": "clue_desk",
+      "source_method": "ai_instance_seg+depth_backproj+t03_semantic+t05_reasoning",
+      "manually_corrected": false
+    },
+    {
+      "object_id": "furn_03",
+      "group": "furniture",
+      "raw_instance_id": 3,
+      "display_name": "Side Table",
+      "display_name_source": "scene_annotation",
+      "category": "furniture",
+      "mask": {
+        "map_file": "mask_instance_furn.png",
+        "id_value": 3,
+        "color_hex": "#FFFE00",
+        "area_px": 112372,
+        "bbox_xyxy": [
+          409,
+          1243,
+          956,
+          1530
+        ],
+        "bbox_yxyx_norm_1000": [
+          812,
+          150,
+          1000,
+          351
+        ],
+        "interior_xy": [
+          717,
+          1391
+        ]
+      },
+      "sprite": null,
+      "mesh": {
+        "type": "depth_submesh_runtime",
+        "bbox_min": [
+          -0.9653263671799074,
+          0.37340655509300713,
+          -1.7162773836641574
+        ],
+        "bbox_max": [
+          -0.4855616938917788,
+          0.5171840823442827,
+          -1.3078166511281526
+        ]
+      },
+      "position": [
+        -0.6901817426789549,
+        0.5079942398654955,
+        -1.4576372369008013
+      ],
+      "orientation": [
+        0.010060439406896342,
+        0.9962458142265617,
+        0.08598281914898558
+      ],
+      "dimensions": [
+        0.4797646732881286,
+        0.14377752725127557,
+        0.4084607325360048
+      ],
+      "affordances": [
+        "flat_placement"
+      ],
+      "affordance_scores": {
+        "flat_placement": 0.9626
+      },
+      "referring_matches": [],
+      "interaction_anchors": {
+        "stand_point": [
+          -0.5249999999999999,
+          0.0,
+          -2.125
+        ],
+        "stand_yaw_rad": -0.24263769668025884,
+        "seat_anchors": []
+      },
+      "available_states": [
+        "default"
+      ],
+      "linked_view": null,
+      "clue_id": null,
+      "source_method": "ai_instance_seg+depth_backproj+t03_semantic+t05_reasoning",
+      "manually_corrected": false
+    },
+    {
+      "object_id": "furn_04",
+      "group": "furniture",
+      "raw_instance_id": 4,
+      "display_name": "Wall Mirror",
+      "display_name_source": "scene_annotation",
+      "category": "glass",
+      "mask": {
+        "map_file": "mask_instance_furn.png",
+        "id_value": 4,
+        "color_hex": "#FF7500",
+        "area_px": 100403,
+        "bbox_xyxy": [
+          1870,
+          303,
+          2109,
+          823
+        ],
+        "bbox_yxyx_norm_1000": [
+          198,
+          688,
+          538,
+          775
+        ],
+        "interior_xy": [
+          1986,
+          563
+        ]
+      },
+      "sprite": null,
+      "mesh": {
+        "type": "depth_submesh_runtime",
+        "bbox_min": [
+          1.94231173719641,
+          0.5577654460233955,
+          -5.520329405581856
+        ],
+        "bbox_max": [
+          2.345110305739497,
+          2.093436408400795,
+          -4.967508137639983
+        ]
+      },
+      "position": [
+        2.171192439077319,
+        1.3600152788309097,
+        -5.24167368682394
+      ],
+      "orientation": [
+        -0.7518256107895539,
+        -0.010264857631878775,
+        0.6592820820096238
+      ],
+      "dimensions": [
+        0.4027985685430868,
+        1.5356709623773996,
+        0.5528212679418738
+      ],
+      "affordances": [],
+      "affordance_scores": {},
+      "referring_matches": [],
+      "interaction_anchors": {
+        "stand_point": [
+          1.9249999999999998,
+          0.0,
+          -5.075
+        ],
+        "stand_yaw_rad": 2.1659226146935278,
+        "seat_anchors": []
+      },
+      "available_states": [
+        "default"
+      ],
+      "linked_view": null,
+      "clue_id": "clue_mirror",
+      "source_method": "ai_instance_seg+depth_backproj+t03_semantic+t05_reasoning",
+      "manually_corrected": false
+    },
+    {
+      "object_id": "furn_05",
+      "group": "furniture",
+      "raw_instance_id": 5,
+      "display_name": "Swivel Chair",
+      "display_name_source": "scene_annotation",
+      "category": "furniture",
+      "mask": {
+        "map_file": "mask_instance_furn.png",
+        "id_value": 5,
+        "color_hex": "#04FC02",
+        "area_px": 71161,
+        "bbox_xyxy": [
+          1525,
+          712,
+          1849,
+          1211
+        ],
+        "bbox_yxyx_norm_1000": [
+          465,
+          561,
+          792,
+          680
+        ],
+        "interior_xy": [
+          1689,
+          967
+        ]
+      },
+      "sprite": null,
+      "mesh": {
+        "type": "depth_submesh_runtime",
+        "bbox_min": [
+          0.4488395133250848,
+          0.08959914264054362,
+          -3.6053214904969377
+        ],
+        "bbox_max": [
+          0.9621095095196169,
+          0.9313072486389115,
+          -2.877553235627148
+        ]
+      },
+      "position": [
+        0.7299275725488709,
+        0.507225748553093,
+        -3.1801037322492895
+      ],
+      "orientation": [
+        0.010463926164796517,
+        0.3289958102948129,
+        0.9442733832600493
+      ],
+      "dimensions": [
+        0.5132699961945322,
+        0.8417081059983679,
+        0.7277682548697899
+      ],
+      "affordances": [
+        "seatable_surfaces"
+      ],
+      "affordance_scores": {
+        "seatable_surfaces": 0.2085
+      },
+      "referring_matches": [
+        {
+          "name": "chair_front_of_desk",
+          "iou": 0.929
+        }
+      ],
+      "interaction_anchors": {
+        "stand_point": [
+          1.2250000000000005,
+          0.0,
+          -3.1750000000000003
+        ],
+        "stand_yaw_rad": -1.5811050234120605,
+        "seat_anchors": [
+          {
+            "seat_id": "seat_02",
+            "parent_object_id": "furn_05",
+            "seat_center": [
+              0.5950193571177192,
+              0.5064426763585483,
+              -3.1438239217777504
+            ],
+            "seat_height_m": 0.5064426763585483,
+            "seat_span_xz_m": 0.64,
+            "surface_normal": [
+              0.025549030477819076,
+              0.9952697119330556,
+              0.09373061150681522
+            ],
+            "surface_normal_tilt_deg": 5.575101370187005,
+            "facing_direction": [
+              -0.8792983210454417,
+              0.0,
+              0.4762714169532614
+            ],
+            "facing_yaw_rad": -1.0743869154260466,
+            "approach_point": [
+              0.17499999999999982,
+              0.0,
+              -3.1250000000000004
+            ],
+            "backrest_detected": true,
+            "backrest_center": [
+              0.9444541751062986,
+              0.9127354680228695,
+              -3.333095084832348
+            ],
+            "image_xy": [
+              1636.0,
+              960.0
+            ],
+            "area_px_full": 14888,
+            "source_method": "ai_reasoning_seatable+depth_normal+parent_backrest_geometry",
+            "manually_corrected": false
+          }
+        ]
+      },
+      "available_states": [
+        "default"
+      ],
+      "linked_view": null,
+      "clue_id": null,
+      "source_method": "ai_instance_seg+depth_backproj+t03_semantic+t05_reasoning",
+      "manually_corrected": false
+    },
+    {
+      "object_id": "furn_06",
+      "group": "furniture",
+      "raw_instance_id": 6,
+      "display_name": "Bookshelf",
+      "display_name_source": "scene_annotation",
+      "category": "furniture",
+      "mask": {
+        "map_file": "mask_instance_furn.png",
+        "id_value": 6,
+        "color_hex": "#FE02FD",
+        "area_px": 65453,
+        "bbox_xyxy": [
+          1291,
+          335,
+          1636,
+          723
+        ],
+        "bbox_yxyx_norm_1000": [
+          219,
+          475,
+          473,
+          601
+        ],
+        "interior_xy": [
+          1582,
+          608
+        ]
+      },
+      "sprite": null,
+      "mesh": {
+        "type": "depth_submesh_runtime",
+        "bbox_min": [
+          -0.24005674225686116,
+          0.800920802339217,
+          -7.169118950688175
+        ],
+        "bbox_max": [
+          1.0395104097647951,
+          2.18899041696623,
+          -6.010832628935584
+        ]
+      },
+      "position": [
+        0.6828385241555357,
+        1.6614759968150246,
+        -6.284850360434845
+      ],
+      "orientation": [
+        0.21570634712939882,
+        -0.012266470544365813,
+        0.9763812157927586
+      ],
+      "dimensions": [
+        1.2795671520216563,
+        1.388069614627013,
+        1.1582863217525912
+      ],
+      "affordances": [],
+      "affordance_scores": {
+        "flat_placement": 0.0657
+      },
+      "referring_matches": [
+        {
+          "name": "bookshelf_case_binders",
+          "iou": 0.516
+        }
+      ],
+      "interaction_anchors": {
+        "stand_point": [
+          0.4249999999999998,
+          0.0,
+          -5.925000000000001
+        ],
+        "stand_yaw_rad": 2.5198679447289027,
+        "seat_anchors": []
+      },
+      "available_states": [
+        "default"
+      ],
+      "linked_view": null,
+      "clue_id": "clue_binders",
+      "source_method": "ai_instance_seg+depth_backproj+t03_semantic+t05_reasoning",
+      "manually_corrected": false
+    },
+    {
+      "object_id": "furn_07",
+      "group": "furniture",
+      "raw_instance_id": 7,
+      "display_name": "Trench Coat",
+      "display_name_source": "scene_annotation",
+      "category": "fabric",
+      "mask": {
+        "map_file": "mask_instance_furn.png",
+        "id_value": 7,
+        "color_hex": "#FF4274",
+        "area_px": 64937,
+        "bbox_xyxy": [
+          2481,
+          494,
+          2667,
+          988
+        ],
+        "bbox_yxyx_norm_1000": [
+          323,
+          912,
+          646,
+          981
+        ],
+        "interior_xy": [
+          2582,
+          742
+        ]
+      },
+      "sprite": "layers/sprite_coat.png",
+      "mesh": {
+        "type": "depth_submesh_runtime",
+        "bbox_min": [
+          2.713594462818383,
+          0.465820591801106,
+          -3.5475698257684227
+        ],
+        "bbox_max": [
+          2.9205533988448438,
+          1.3850213056424845,
+          -3.285458763982997
+        ]
+      },
+      "position": [
+        2.7584854931436356,
+        0.9075823557501519,
+        -3.3778565084560883
+      ],
+      "orientation": [
+        -0.6459684494438229,
+        0.06872281495815268,
+        0.760264372791347
+      ],
+      "dimensions": [
+        0.20695893602646098,
+        0.9192007138413785,
+        0.26211106178542565
+      ],
+      "affordances": [
+        "hidden_key",
+        "pickup_one_hand"
+      ],
+      "affordance_scores": {
+        "hidden_key": 0.9862,
+        "pickup_one_hand": 0.9152
+      },
+      "referring_matches": [
+        {
+          "name": "coat_closest_to_door",
+          "iou": 0.977
+        }
+      ],
+      "interaction_anchors": {
+        "stand_point": [
+          2.625,
+          0.0,
+          -3.075
+        ],
+        "stand_yaw_rad": 2.7264534901884607,
+        "seat_anchors": []
+      },
+      "available_states": [
+        "default",
+        "picked_up"
+      ],
+      "linked_view": null,
+      "clue_id": "clue_coat",
+      "source_method": "ai_instance_seg+depth_backproj+t03_semantic+t05_reasoning",
+      "manually_corrected": false
+    },
+    {
+      "object_id": "furn_08",
+      "group": "furniture",
+      "raw_instance_id": 8,
+      "display_name": "Coat Rack",
+      "display_name_source": "scene_annotation",
+      "category": "furniture",
+      "mask": {
+        "map_file": "mask_instance_furn.png",
+        "id_value": 8,
+        "color_hex": "#8A07FA",
+        "area_px": 24116,
+        "bbox_xyxy": [
+          2460,
+          329,
+          2720,
+          1169
+        ],
+        "bbox_yxyx_norm_1000": [
+          215,
+          904,
+          764,
+          1000
+        ],
+        "interior_xy": [
+          2583,
+          1024
+        ]
+      },
+      "sprite": null,
+      "mesh": {
+        "type": "depth_submesh_runtime",
+        "bbox_min": [
+          2.770260619735788,
+          0.0205668090895633,
+          -3.698921955831348
+        ],
+        "bbox_max": [
+          3.1493654151195813,
+          1.789832200954364,
+          -3.3352329089215287
+        ]
+      },
+      "position": [
+        2.9277398306070253,
+        0.35367197108878234,
+        -3.4621468975042946
+      ],
+      "orientation": [
+        -0.5913939240895888,
+        0.053845948957596736,
+        0.8045830082781141
+      ],
+      "dimensions": [
+        0.3791047953837934,
+        1.7692653918648007,
+        0.3636890469098195
+      ],
+      "affordances": [],
+      "affordance_scores": {},
+      "referring_matches": [],
+      "interaction_anchors": {
+        "stand_point": [
+          2.5250000000000004,
+          0.0,
+          -3.6750000000000003
+        ],
+        "stand_yaw_rad": 1.0845996232704054,
+        "seat_anchors": []
+      },
+      "available_states": [
+        "default"
+      ],
+      "linked_view": null,
+      "clue_id": null,
+      "source_method": "ai_instance_seg+depth_backproj+t03_semantic+t05_reasoning",
+      "manually_corrected": false
+    },
+    {
+      "object_id": "furn_09",
+      "group": "furniture",
+      "raw_instance_id": 9,
+      "display_name": "Wall Clock",
+      "display_name_source": "scene_annotation",
+      "category": "glass",
+      "mask": {
+        "map_file": "mask_instance_furn.png",
+        "id_value": 9,
+        "color_hex": "#0344FD",
+        "area_px": 10564,
+        "bbox_xyxy": [
+          1689,
+          255,
+          1796,
+          383
+        ],
+        "bbox_yxyx_norm_1000": [
+          167,
+          621,
+          250,
+          660
+        ],
+        "interior_xy": [
+          1744,
+          318
+        ]
+      },
+      "sprite": null,
+      "mesh": {
+        "type": "depth_submesh_runtime",
+        "bbox_min": [
+          1.2807049300713726,
+          2.037965188448393,
+          -5.841148201783036
+        ],
+        "bbox_max": [
+          1.5417580338982957,
+          2.4029466116089724,
+          -5.606654734995269
+        ]
+      },
+      "position": [
+        1.4137158759062964,
+        2.2226944373557975,
+        -5.723739720556098
+      ],
+      "orientation": [
+        -0.7467142539727947,
+        -0.00021243469683791724,
+        0.6651449148414224
+      ],
+      "dimensions": [
+        0.26105310382692304,
+        0.36498142316057924,
+        0.23449346678776717
+      ],
+      "affordances": [
+        "hidden_key"
+      ],
+      "affordance_scores": {
+        "hidden_key": 0.9707
+      },
+      "referring_matches": [],
+      "interaction_anchors": {
+        "stand_point": [
+          1.1749999999999998,
+          0.0,
+          -5.425000000000001
+        ],
+        "stand_yaw_rad": 2.467415104282981,
+        "seat_anchors": []
+      },
+      "available_states": [
+        "default"
+      ],
+      "linked_view": null,
+      "clue_id": null,
+      "source_method": "ai_instance_seg+depth_backproj+t03_semantic+t05_reasoning",
+      "manually_corrected": false
+    },
+    {
+      "object_id": "prop_01",
+      "group": "prop",
+      "raw_instance_id": 1,
+      "display_name": "Typewriter",
+      "display_name_source": "scene_annotation",
+      "category": "metal",
+      "mask": {
+        "map_file": "mask_instance_props.png",
+        "id_value": 1,
+        "color_hex": "#FC0202",
+        "area_px": 11501,
+        "bbox_xyxy": [
+          1355,
+          627,
+          1503,
+          728
+        ],
+        "bbox_yxyx_norm_1000": [
+          410,
+          498,
+          476,
+          553
+        ],
+        "interior_xy": [
+          1428,
+          682
+        ]
+      },
+      "sprite": null,
+      "mesh": {
+        "type": "depth_submesh_runtime",
+        "bbox_min": [
+          0.031683399248294705,
+          0.8758911044562934,
+          -4.8091597620702045
+        ],
+        "bbox_max": [
+          0.3704773094551707,
+          1.1030192802229941,
+          -4.409456778055318
+        ]
+      },
+      "position": [
+        0.19033118776892172,
+        0.9780433954210044,
+        -4.559825430993573
+      ],
+      "orientation": [
+        0.1906980690548875,
+        0.24673045416140765,
+        0.9501359412606415
+      ],
+      "dimensions": [
+        0.338793910206876,
+        0.22712817576670075,
+        0.399702984014886
+      ],
+      "affordances": [],
+      "affordance_scores": {},
+      "referring_matches": [],
+      "interaction_anchors": {
+        "stand_point": [
+          0.5750000000000002,
+          0.0,
+          -4.925000000000001
+        ],
+        "stand_yaw_rad": -0.8113900619043318,
+        "seat_anchors": []
+      },
+      "available_states": [
+        "default"
+      ],
+      "linked_view": null,
+      "clue_id": "clue_typewriter",
+      "source_method": "ai_instance_seg+depth_backproj+t03_semantic+t05_reasoning",
+      "manually_corrected": false
+    },
+    {
+      "object_id": "prop_02",
+      "group": "prop",
+      "raw_instance_id": 2,
+      "display_name": "Rolled Bandage",
+      "display_name_source": "scene_annotation",
+      "category": "paper and documents",
+      "mask": {
+        "map_file": "mask_instance_props.png",
+        "id_value": 2,
+        "color_hex": "#04E1FD",
+        "area_px": 10190,
+        "bbox_xyxy": [
+          505,
+          1333,
+          691,
+          1429
+        ],
+        "bbox_yxyx_norm_1000": [
+          871,
+          186,
+          934,
+          254
+        ],
+        "interior_xy": [
+          572,
+          1380
+        ]
+      },
+      "sprite": null,
+      "mesh": {
+        "type": "depth_submesh_runtime",
+        "bbox_min": [
+          -0.8525943393550327,
+          0.5152326172506594,
+          -1.4809104631669467
+        ],
+        "bbox_max": [
+          -0.7192690099845327,
+          0.578784619189132,
+          -1.401059457025853
+        ]
+      },
+      "position": [
+        -0.8029566853732079,
+        0.5359762250912079,
+        -1.4295508896760962
+      ],
+      "orientation": [
+        0.21553986204926814,
+        0.9624217589061276,
+        0.16518747887789753
+      ],
+      "dimensions": [
+        0.1333253293705,
+        0.06355200193847266,
+        0.07985100614109375
+      ],
+      "affordances": [
+        "pickup_one_hand"
+      ],
+      "affordance_scores": {
+        "pickup_one_hand": 0.9611
+      },
+      "referring_matches": [],
+      "interaction_anchors": {
+        "stand_point": [
+          -0.5249999999999999,
+          0.0,
+          -2.125
+        ],
+        "stand_yaw_rad": -0.3802299700143963,
+        "seat_anchors": []
+      },
+      "available_states": [
+        "default"
+      ],
+      "linked_view": null,
+      "clue_id": "clue_bandage",
+      "source_method": "ai_instance_seg+depth_backproj+t03_semantic+t05_reasoning",
+      "manually_corrected": false
+    },
+    {
+      "object_id": "prop_03",
+      "group": "prop",
+      "raw_instance_id": 3,
+      "display_name": "Detective License Certificate",
+      "display_name_source": "scene_annotation",
+      "category": "paper and documents",
+      "mask": {
+        "map_file": "mask_instance_props.png",
+        "id_value": 3,
+        "color_hex": "#FD0278",
+        "area_px": 9170,
+        "bbox_xyxy": [
+          1689,
+          436,
+          1790,
+          531
+        ],
+        "bbox_yxyx_norm_1000": [
+          285,
+          621,
+          347,
+          658
+        ],
+        "interior_xy": [
+          1739,
+          481
+        ]
+      },
+      "sprite": null,
+      "mesh": {
+        "type": "depth_submesh_runtime",
+        "bbox_min": [
+          1.2929172653300602,
+          1.4788431587493898,
+          -5.910829861789652
+        ],
+        "bbox_max": [
+          1.5683486864098655,
+          1.7838995133072133,
+          -5.649271241611731
+        ]
+      },
+      "position": [
+        1.437614290177737,
+        1.6326150014854497,
+        -5.7818054512515396
+      ],
+      "orientation": [
+        -0.7492677254609399,
+        -0.007162073841991798,
+        0.6622284804163128
+      ],
+      "dimensions": [
+        0.2754314210798052,
+        0.30505635455782354,
+        0.26155862017792053
+      ],
+      "affordances": [
+        "owner_identity"
+      ],
+      "affordance_scores": {
+        "owner_identity": 0.996
+      },
+      "referring_matches": [],
+      "interaction_anchors": {
+        "stand_point": [
+          1.0250000000000004,
+          0.0,
+          -5.775
+        ],
+        "stand_yaw_rad": 1.5872883252701981,
+        "seat_anchors": []
+      },
+      "available_states": [
+        "default"
+      ],
+      "linked_view": null,
+      "clue_id": "clue_certificate",
+      "source_method": "ai_instance_seg+depth_backproj+t03_semantic+t05_reasoning",
+      "manually_corrected": false
+    },
+    {
+      "object_id": "prop_04",
+      "group": "prop",
+      "raw_instance_id": 4,
+      "display_name": "Green Banker's Lamp",
+      "display_name_source": "scene_annotation",
+      "category": "glass",
+      "mask": {
+        "map_file": "mask_instance_props.png",
+        "id_value": 4,
+        "color_hex": "#04FB01",
+        "area_px": 8819,
+        "bbox_xyxy": [
+          1015,
+          579,
+          1148,
+          776
+        ],
+        "bbox_yxyx_norm_1000": [
+          378,
+          373,
+          507,
+          422
+        ],
+        "interior_xy": [
+          1079,
+          610
+        ]
+      },
+      "sprite": null,
+      "mesh": {
+        "type": "depth_submesh_runtime",
+        "bbox_min": [
+          -0.8084037396191532,
+          0.8414113053068648,
+          -3.8737954381074537
+        ],
+        "bbox_max": [
+          -0.59511675670937,
+          1.2880073310672655,
+          -3.600666247798847
+        ]
+      },
+      "position": [
+        -0.7078476670599021,
+        1.2110745001679142,
+        -3.7296946226416967
+      ],
+      "orientation": [
+        0.2934976478512882,
+        0.5974957815754972,
+        0.7462291181467341
+      ],
+      "dimensions": [
+        0.2132869829097832,
+        0.4465960257604007,
+        0.2731291903086066
+      ],
+      "affordances": [
+        "pickup_one_hand"
+      ],
+      "affordance_scores": {
+        "pickup_one_hand": 0.887
+      },
+      "referring_matches": [],
+      "interaction_anchors": {
+        "stand_point": [
+          -1.0750000000000002,
+          0.0,
+          -3.4750000000000005
+        ],
+        "stand_yaw_rad": 2.177283506650348,
+        "seat_anchors": []
+      },
+      "available_states": [
+        "lamp_on",
+        "lamp_off"
+      ],
+      "linked_view": null,
+      "clue_id": null,
+      "source_method": "ai_instance_seg+depth_backproj+t03_semantic+t05_reasoning",
+      "manually_corrected": false
+    },
+    {
+      "object_id": "prop_05",
+      "group": "prop",
+      "raw_instance_id": 5,
+      "display_name": "Case Folder & Photos",
+      "display_name_source": "scene_annotation",
+      "category": "paper and documents",
+      "mask": {
+        "map_file": "mask_instance_props.png",
+        "id_value": 5,
+        "color_hex": "#FC8501",
+        "area_px": 6477,
+        "bbox_xyxy": [
+          1084,
+          760,
+          1254,
+          818
+        ],
+        "bbox_yxyx_norm_1000": [
+          497,
+          399,
+          535,
+          461
+        ],
+        "interior_xy": [
+          1171,
+          789
+        ]
+      },
+      "sprite": null,
+      "mesh": {
+        "type": "depth_submesh_runtime",
+        "bbox_min": [
+          -0.6104350564960792,
+          0.8213924354587131,
+          -3.779424014848362
+        ],
+        "bbox_max": [
+          -0.2910029291177247,
+          0.8686789760559215,
+          -3.2079898609110815
+        ]
+      },
+      "position": [
+        -0.4313328110730394,
+        0.8510866413855721,
+        -3.3773391929621397
+      ],
+      "orientation": [
+        -0.05341578228126715,
+        0.986738051687234,
+        0.15327997755310044
+      ],
+      "dimensions": [
+        0.3194321273783545,
+        0.04728654059720838,
+        0.5714341539372807
+      ],
+      "affordances": [
+        "pickup_one_hand"
+      ],
+      "affordance_scores": {
+        "hidden_key": 0.0588,
+        "pickup_one_hand": 0.791
+      },
+      "referring_matches": [],
+      "interaction_anchors": {
+        "stand_point": [
+          -0.875,
+          0.0,
+          -3.1750000000000003
+        ],
+        "stand_yaw_rad": 1.998678933649291,
+        "seat_anchors": []
+      },
+      "available_states": [
+        "default"
+      ],
+      "linked_view": null,
+      "clue_id": "clue_folder",
+      "source_method": "ai_instance_seg+depth_backproj+t03_semantic+t05_reasoning",
+      "manually_corrected": false
+    },
+    {
+      "object_id": "prop_06",
+      "group": "prop",
+      "raw_instance_id": 6,
+      "display_name": "Rotary Telephone",
+      "display_name_source": "scene_annotation",
+      "category": "metal",
+      "mask": {
+        "map_file": "mask_instance_props.png",
+        "id_value": 6,
+        "color_hex": "#0264FB",
+        "area_px": 6069,
+        "bbox_xyxy": [
+          1137,
+          680,
+          1243,
+          760
+        ],
+        "bbox_yxyx_norm_1000": [
+          444,
+          418,
+          497,
+          457
+        ],
+        "interior_xy": [
+          1190,
+          717
+        ]
+      },
+      "sprite": "layers/sprite_phone.png",
+      "mesh": {
+        "type": "depth_submesh_runtime",
+        "bbox_min": [
+          -0.5841296584826968,
+          0.8413212593527876,
+          -4.274334934311869
+        ],
+        "bbox_max": [
+          -0.35708929182949284,
+          1.0005515752922622,
+          -4.002455938571287
+        ]
+      },
+      "position": [
+        -0.46958639913177613,
+        0.9138499678601804,
+        -4.110308220163161
+      ],
+      "orientation": [
+        0.41413355363538185,
+        0.3330268697189911,
+        0.8471047626682965
+      ],
+      "dimensions": [
+        0.22704036665320398,
+        0.15923031593947468,
+        0.2718789957405825
+      ],
+      "affordances": [
+        "pickup_one_hand"
+      ],
+      "affordance_scores": {
+        "pickup_one_hand": 0.7962
+      },
+      "referring_matches": [],
+      "interaction_anchors": {
+        "stand_point": [
+          -0.9249999999999998,
+          0.0,
+          -4.375
+        ],
+        "stand_yaw_rad": 1.044306211003054,
+        "seat_anchors": []
+      },
+      "available_states": [
+        "default",
+        "picked_up"
+      ],
+      "linked_view": null,
+      "clue_id": "clue_phone",
+      "source_method": "ai_instance_seg+depth_backproj+t03_semantic+t05_reasoning",
+      "manually_corrected": false
+    },
+    {
+      "object_id": "prop_07",
+      "group": "prop",
+      "raw_instance_id": 7,
+      "display_name": "Teacup (Front)",
+      "display_name_source": "scene_annotation",
+      "category": "furniture",
+      "mask": {
+        "map_file": "mask_instance_props.png",
+        "id_value": 7,
+        "color_hex": "#FE4D4A",
+        "area_px": 5604,
+        "bbox_xyxy": [
+          754,
+          1307,
+          855,
+          1387
+        ],
+        "bbox_yxyx_norm_1000": [
+          854,
+          277,
+          907,
+          314
+        ],
+        "interior_xy": [
+          794,
+          1347
+        ]
+      },
+      "sprite": null,
+      "mesh": {
+        "type": "depth_submesh_runtime",
+        "bbox_min": [
+          -0.6397718726667192,
+          0.5251994689776522,
+          -1.539366056669723
+        ],
+        "bbox_max": [
+          -0.5597310489663284,
+          0.5792340133322867,
+          -1.450483876897672
+        ]
+      },
+      "position": [
+        -0.5999067544999158,
+        0.5598762568301054,
+        -1.4872204599039225
+      ],
+      "orientation": [
+        0.3418333016734385,
+        0.045317574078688895,
+        0.938667293443251
+      ],
+      "dimensions": [
+        0.08004082370039078,
+        0.054034544354634506,
+        0.08888217977205093
+      ],
+      "affordances": [
+        "pickup_one_hand"
+      ],
+      "affordance_scores": {
+        "pickup_one_hand": 0.9638
+      },
+      "referring_matches": [],
+      "interaction_anchors": {
+        "stand_point": [
+          -0.5249999999999999,
+          0.0,
+          -2.125
+        ],
+        "stand_yaw_rad": -0.11691367170915629,
+        "seat_anchors": []
+      },
+      "available_states": [
+        "default"
+      ],
+      "linked_view": null,
+      "clue_id": "clue_teacups",
+      "source_method": "ai_instance_seg+depth_backproj+t03_semantic+t05_reasoning",
+      "manually_corrected": false
+    },
+    {
+      "object_id": "prop_08",
+      "group": "prop",
+      "raw_instance_id": 8,
+      "display_name": "Teacup (Back)",
+      "display_name_source": "scene_annotation",
+      "category": "furniture",
+      "mask": {
+        "map_file": "mask_instance_props.png",
+        "id_value": 8,
+        "color_hex": "#8A2CDF",
+        "area_px": 5107,
+        "bbox_xyxy": [
+          685,
+          1254,
+          781,
+          1333
+        ],
+        "bbox_yxyx_norm_1000": [
+          820,
+          252,
+          871,
+          287
+        ],
+        "interior_xy": [
+          738,
+          1291
+        ]
+      },
+      "sprite": null,
+      "mesh": {
+        "type": "depth_submesh_runtime",
+        "bbox_min": [
+          -0.7763194050036231,
+          0.5081274079830215,
+          -1.6781018538008836
+        ],
+        "bbox_max": [
+          -0.6634145189857121,
+          0.5801161527145897,
+          -1.5668862912734647
+        ]
+      },
+      "position": [
+        -0.7086689530354244,
+        0.5585840549665873,
+        -1.603277109658952
+      ],
+      "orientation": [
+        0.3586760790028859,
+        0.02797121467921154,
+        0.9330429026872983
+      ],
+      "dimensions": [
+        0.11290488601791093,
+        0.07198874473156824,
+        0.11121556252741893
+      ],
+      "affordances": [
+        "pickup_one_hand"
+      ],
+      "affordance_scores": {
+        "pickup_one_hand": 0.9228
+      },
+      "referring_matches": [],
+      "interaction_anchors": {
+        "stand_point": [
+          -0.5249999999999999,
+          0.0,
+          -2.125
+        ],
+        "stand_yaw_rad": -0.33849380823318004,
+        "seat_anchors": []
+      },
+      "available_states": [
+        "default"
+      ],
+      "linked_view": null,
+      "clue_id": "clue_teacups",
+      "source_method": "ai_instance_seg+depth_backproj+t03_semantic+t05_reasoning",
+      "manually_corrected": false
+    },
+    {
+      "object_id": "prop_09",
+      "group": "prop",
+      "raw_instance_id": 9,
+      "display_name": "Medicine Bottle",
+      "display_name_source": "scene_annotation",
+      "category": "furniture",
+      "mask": {
+        "map_file": "mask_instance_props.png",
+        "id_value": 9,
+        "color_hex": "#FCB302",
+        "area_px": 3982,
+        "bbox_xyxy": [
+          616,
+          1259,
+          664,
+          1360
+        ],
+        "bbox_yxyx_norm_1000": [
+          823,
+          226,
+          889,
+          244
+        ],
+        "interior_xy": [
+          642,
+          1311
+        ]
+      },
+      "sprite": null,
+      "mesh": {
+        "type": "depth_submesh_runtime",
+        "bbox_min": [
+          -0.8630459974945534,
+          0.5191432453295072,
+          -1.6497052813120956
+        ],
+        "bbox_max": [
+          -0.7685272503816835,
+          0.6148637472308391,
+          -1.5192782424187083
+        ]
+      },
+      "position": [
+        -0.7839079830353654,
+        0.5674514796960934,
+        -1.530439971961711
+      ],
+      "orientation": [
+        0.3987782797023644,
+        -0.020044976916383118,
+        0.9168282597993046
+      ],
+      "dimensions": [
+        0.0945187471128699,
+        0.09572050190133197,
+        0.13042703889338725
+      ],
+      "affordances": [
+        "pickup_one_hand"
+      ],
+      "affordance_scores": {
+        "pickup_one_hand": 0.9014
+      },
+      "referring_matches": [],
+      "interaction_anchors": {
+        "stand_point": [
+          -0.5249999999999999,
+          0.0,
+          -2.125
+        ],
+        "stand_yaw_rad": -0.4106981319201637,
+        "seat_anchors": []
+      },
+      "available_states": [
+        "default"
+      ],
+      "linked_view": null,
+      "clue_id": "clue_medicine",
+      "source_method": "ai_instance_seg+depth_backproj+t03_semantic+t05_reasoning",
+      "manually_corrected": false
+    },
+    {
+      "object_id": "prop_10",
+      "group": "prop",
+      "raw_instance_id": 10,
+      "display_name": "Partially Covered Photograph",
+      "display_name_source": "scene_annotation",
+      "category": "paper and documents",
+      "mask": {
+        "map_file": "mask_instance_props.png",
+        "id_value": 10,
+        "color_hex": "#FD05FB",
+        "area_px": 1441,
+        "bbox_xyxy": [
+          1264,
+          765,
+          1349,
+          792
+        ],
+        "bbox_yxyx_norm_1000": [
+          500,
+          465,
+          518,
+          496
+        ],
+        "interior_xy": [
+          1306,
+          775
+        ]
+      },
+      "sprite": "layers/sprite_photo.png",
+      "mesh": {
+        "type": "depth_submesh_runtime",
+        "bbox_min": [
+          -0.22206577399672361,
+          0.8210242115163134,
+          -3.848077155792286
+        ],
+        "bbox_max": [
+          -0.04897063519997365,
+          0.8305190037516775,
+          -3.580754342945277
+        ]
+      },
+      "position": [
+        -0.13024584427915353,
+        0.8266125593136818,
+        -3.7054740363769927
+      ],
+      "orientation": [
+        -0.029623673247745248,
+        0.9904249551418184,
+        0.13483629409811324
+      ],
+      "dimensions": [
+        0.17309513879674998,
+        0.03,
+        0.2673228128470093
+      ],
+      "affordances": [
+        "pickup_one_hand"
+      ],
+      "affordance_scores": {
+        "flat_placement": 0.0531,
+        "hidden_key": 0.067,
+        "pickup_one_hand": 0.8855
+      },
+      "referring_matches": [],
+      "interaction_anchors": {
+        "stand_point": [
+          0.125,
+          0.0,
+          -3.1750000000000003
+        ],
+        "stand_yaw_rad": -2.6931257960910493,
+        "seat_anchors": []
+      },
+      "available_states": [
+        "on_desk",
+        "in_hand",
+        "backside"
+      ],
+      "linked_view": null,
+      "clue_id": "clue_photo",
+      "source_method": "ai_instance_seg+depth_backproj+t03_semantic+t05_reasoning",
+      "manually_corrected": false
+    },
+    {
+      "object_id": "prop_11",
+      "group": "prop",
+      "raw_instance_id": 11,
+      "display_name": "Desk Papers",
+      "display_name_source": "scene_annotation",
+      "category": "paper and documents",
+      "mask": {
+        "map_file": "mask_instance_props.png",
+        "id_value": 11,
+        "color_hex": "#01F5F6",
+        "area_px": 960,
+        "bbox_xyxy": [
+          1525,
+          717,
+          1594,
+          738
+        ],
+        "bbox_yxyx_norm_1000": [
+          469,
+          561,
+          482,
+          586
+        ],
+        "interior_xy": [
+          1559,
+          730
+        ]
+      },
+      "sprite": null,
+      "mesh": {
+        "type": "depth_submesh_runtime",
+        "bbox_min": [
+          0.5085307875254816,
+          0.844211716113018,
+          -4.571403453610158
+        ],
+        "bbox_max": [
+          0.6788274505071199,
+          0.8590374334778204,
+          -4.329588516007208
+        ]
+      },
+      "position": [
+        0.5988736113593206,
+        0.8492472571004156,
+        -4.4582790681818505
+      ],
+      "orientation": [
+        -0.021090908511942362,
+        0.9923529301989357,
+        0.12161749668529578
+      ],
+      "dimensions": [
+        0.17029666298163826,
+        0.03,
+        0.24181493760295059
+      ],
+      "affordances": [
+        "pickup_one_hand"
+      ],
+      "affordance_scores": {
+        "crawl_under": 0.0529,
+        "flat_placement": 0.0529,
+        "hidden_key": 0.0573,
+        "pickup_one_hand": 0.9031
+      },
+      "referring_matches": [],
+      "interaction_anchors": {
+        "stand_point": [
+          0.875,
+          0.0,
+          -4.775
+        ],
+        "stand_yaw_rad": -0.7170310225313227,
+        "seat_anchors": []
+      },
+      "available_states": [
+        "default"
+      ],
+      "linked_view": null,
+      "clue_id": null,
+      "source_method": "ai_instance_seg+depth_backproj+t03_semantic+t05_reasoning",
+      "manually_corrected": false
+    }
+  ],
+  "linked_views": [
+    {
+      "view_id": "view_desk_seated",
+      "title": "Seated at Detective Desk (Eye-Level)",
+      "anchor_object_id": "furn_02",
+      "rgb_web": "views/view_desk_seated.webp",
+      "depth_rg8_web": "views/view_desk_seated_depth_rg8_15m.png",
+      "depth_vis_web": "views/view_desk_seated_depth_vis.webp",
+      "image_size": [
+        1344,
+        756
+      ],
+      "rgb_cost_usd": 0.0,
+      "depth_cost_usd": 0.0,
+      "rgb_latency_s": 0.0,
+      "depth_latency_s": 0.0,
+      "depth_stats_m": {
+        "min": 1.095,
+        "median": 2.892,
+        "p95": 28.408,
+        "mean_hilbert_err": 0.01519
+      },
+      "feature_alignment": {
+        "kp_master": 2000,
+        "kp_novel": 2000,
+        "good_matches": 109,
+        "ransac_inliers": 44,
+        "homography_reliable": true
+      },
+      "transition_mode": "homography_warp",
+      "source_method": "nb3_novel_view_1k+nb3_hilbert_depth_1k",
+      "manually_corrected": false
+    },
+    {
+      "view_id": "view_under_desk",
+      "title": "Beneath the Detective Desk (Hidden Key)",
+      "anchor_object_id": "furn_02",
+      "rgb_web": "views/view_under_desk.webp",
+      "depth_rg8_web": "views/view_under_desk_depth_rg8_15m.png",
+      "depth_vis_web": "views/view_under_desk_depth_vis.webp",
+      "image_size": [
+        1344,
+        756
+      ],
+      "rgb_cost_usd": 0.053279,
+      "depth_cost_usd": 0.043463,
+      "rgb_latency_s": 21.91,
+      "depth_latency_s": 13.22,
+      "depth_stats_m": {
+        "min": 0.799,
+        "median": 1.232,
+        "p95": 2.48,
+        "mean_hilbert_err": 0.00239
+      },
+      "feature_alignment": {
+        "kp_master": 2000,
+        "kp_novel": 849,
+        "good_matches": 16,
+        "ransac_inliers": 6,
+        "homography_reliable": false
+      },
+      "transition_mode": "camera_duck_dissolve",
+      "source_method": "nb3_novel_view_1k+nb3_hilbert_depth_1k",
+      "manually_corrected": false
+    },
+    {
+      "view_id": "view_window_exterior",
+      "title": "Close-Up Window Exterior (Rainy Alley Clue)",
+      "anchor_object_id": "furn_02",
+      "rgb_web": "views/view_window_exterior.webp",
+      "depth_rg8_web": "views/view_window_exterior_depth_rg8_15m.png",
+      "depth_vis_web": "views/view_window_exterior_depth_vis.webp",
+      "image_size": [
+        1344,
+        756
+      ],
+      "rgb_cost_usd": 0.061267,
+      "depth_cost_usd": 0.044162,
+      "rgb_latency_s": 27.08,
+      "depth_latency_s": 14.55,
+      "depth_stats_m": {
+        "min": 0.503,
+        "median": 1.061,
+        "p95": 57.653,
+        "mean_hilbert_err": 0.00825
+      },
+      "feature_alignment": {
+        "kp_master": 2000,
+        "kp_novel": 2000,
+        "good_matches": 19,
+        "ransac_inliers": 5,
+        "homography_reliable": false
+      },
+      "transition_mode": "camera_zoom_dissolve",
+      "source_method": "nb3_novel_view_1k+nb3_hilbert_depth_1k",
+      "manually_corrected": false
+    },
+    {
+      "view_id": "view_open_drawer",
+      "title": "Open Desk Drawer Interior",
+      "anchor_object_id": "furn_02",
+      "rgb_web": "views/view_open_drawer.webp",
+      "depth_rg8_web": "views/view_open_drawer_depth_rg8_15m.png",
+      "depth_vis_web": "views/view_open_drawer_depth_vis.webp",
+      "image_size": [
+        1344,
+        756
+      ],
+      "rgb_cost_usd": 0.045837,
+      "depth_cost_usd": 0.042402,
+      "rgb_latency_s": 14.77,
+      "depth_latency_s": 12.73,
+      "depth_stats_m": {
+        "min": 0.894,
+        "median": 1.361,
+        "p95": 2.126,
+        "mean_hilbert_err": 0.00137
+      },
+      "feature_alignment": {
+        "kp_master": 2000,
+        "kp_novel": 932,
+        "good_matches": 12,
+        "ransac_inliers": 4,
+        "homography_reliable": false
+      },
+      "transition_mode": "camera_inspect_dissolve",
+      "source_method": "nb3_novel_view_1k+nb3_hilbert_depth_1k",
+      "manually_corrected": false
+    }
+  ],
+  "light_sources": [
+    {
+      "light_id": "desk_lamp",
+      "object_id": "prop_10",
+      "type": "point",
+      "position": [
+        -0.13024584427915353,
+        0.8266125593136818,
+        -3.7054740363769927
+      ],
+      "color_hex": "#8cffb8",
+      "intensity": 2.4,
+      "range_m": 4.5,
+      "enabled_default": true,
+      "source_method": "auto_brightest_prop_depth_3d"
+    }
+  ],
+  "extraction_metadata": {
+    "compiled_at_unix": 1796860625,
+    "compiler_script": "pipeline/phase3_compile.py",
+    "api_calls_used_in_phase3": 0,
+    "calibration_summary": {
+      "selected_convention": "optical_axis_z",
+      "selected_vfov_deg": 54.0,
+      "selected_plane_rms_m": 0.006074324452200657,
+      "selected_t07_angle_err_deg": 5.096635679550916,
+      "selected_cam_height_m": 1.4078135978074824,
+      "selected_walls_angle_deg": 89.17483238771476,
+      "selected_lf_angle_deg": 89.41038145882118,
+      "selected_rf_angle_deg": 88.43935874664675,
+      "has_manhattan_walls": true,
+      "t07_floor_normal_cam": [
+        -0.011702792719006538,
+        0.9721302390098572,
+        0.23414911329746246
+      ],
+      "t07_pitch_deg": 13.542416528204573,
+      "best_by_convention": {
+        "optical_axis_z": {
+          "convention": "optical_axis_z",
+          "vfov_deg": 54.0,
+          "plane_rms_m": 0.006074324452200657,
+          "t07_normal_angle_err_deg": 5.096635679550916,
+          "fit_pitch_deg": 8.503332208944359,
+          "cam_height_m": 1.4078135978074824,
+          "walls_angle_deg": 89.17483238771476,
+          "lf_angle_deg": 89.41038145882118,
+          "rf_angle_deg": 88.43935874664675,
+          "manhattan_err_deg": 2.9754274068173174,
+          "n_fit": [
+            0.0016373247500596397,
+            0.9890059397047918,
+            0.14786673187808283
+          ],
+          "score": 0.32490829465902604
+        },
+        "euclidean_ray": {
+          "convention": "euclidean_ray",
+          "vfov_deg": 34.0,
+          "plane_rms_m": 0.020997760479606838,
+          "t07_normal_angle_err_deg": 9.077260186308752,
+          "fit_pitch_deg": 4.479697496941018,
+          "cam_height_m": 0.7821756386944845,
+          "walls_angle_deg": 127.78290749677153,
+          "lf_angle_deg": 77.2172740216707,
+          "rf_angle_deg": 81.70359594793321,
+          "manhattan_err_deg": 58.862037527167615,
+          "n_fit": [
+            -0.021040534736783106,
+            0.9967243725096212,
+            0.07808854681252629
+          ],
+          "score": 3.454912382545209
+        }
+      }
+    }
+  },
+  "decomposed_layers": [
+    {
+      "layer_id": "photo",
+      "object_id": "prop_10",
+      "title": "Photograph & Folder on Desk",
+      "sprite_web": "layers/sprite_photo.png",
+      "bg_removed_composited_web": "layers/bg_no_photo.webp",
+      "bg_removed_raw_web": "layers/bg_no_photo_raw.webp",
+      "alpha_metrics": {
+        "mode": "RGBA",
+        "size": [
+          1024,
+          1024
+        ],
+        "has_true_transparency": true,
+        "opaque_pct": 43.33,
+        "transparent_pct": 56.37,
+        "semi_edge_pct": 0.3,
+        "content_bbox_xyxy": [
+          158,
+          85,
+          867,
+          940
+        ]
+      },
+      "raw_inpaint_drift": {
+        "bg_mae_255": 1.269,
+        "bg_psnr_db": 42.45,
+        "target_roi_mae_255": 19.521
+      },
+      "sprite_cost_usd": 0.039408,
+      "inpaint_cost_usd": 0.039282,
+      "source_method": "nb3_transparent_rgba+nb3_inpaint_plus_roi_composite",
+      "manually_corrected": false
+    },
+    {
+      "layer_id": "coat",
+      "object_id": "furn_07",
+      "title": "Beige Trench Coat",
+      "sprite_web": "layers/sprite_coat.png",
+      "bg_removed_composited_web": "layers/bg_no_coat.webp",
+      "bg_removed_raw_web": "layers/bg_no_coat_raw.webp",
+      "alpha_metrics": {
+        "mode": "RGBA",
+        "size": [
+          1024,
+          1024
+        ],
+        "has_true_transparency": true,
+        "opaque_pct": 21.9,
+        "transparent_pct": 77.86,
+        "semi_edge_pct": 0.24,
+        "content_bbox_xyxy": [
+          347,
+          57,
+          673,
+          972
+        ]
+      },
+      "raw_inpaint_drift": {
+        "bg_mae_255": 1.349,
+        "bg_psnr_db": 40.76,
+        "target_roi_mae_255": 22.477
+      },
+      "sprite_cost_usd": 0.039157,
+      "inpaint_cost_usd": 0.03978,
+      "source_method": "nb3_transparent_rgba+nb3_inpaint_plus_roi_composite",
+      "manually_corrected": false
+    },
+    {
+      "layer_id": "phone",
+      "object_id": "prop_06",
+      "title": "Black Rotary Telephone",
+      "sprite_web": "layers/sprite_phone.png",
+      "bg_removed_composited_web": "layers/bg_no_phone.webp",
+      "bg_removed_raw_web": "layers/bg_no_phone_raw.webp",
+      "alpha_metrics": {
+        "mode": "RGBA",
+        "size": [
+          1024,
+          1024
+        ],
+        "has_true_transparency": true,
+        "opaque_pct": 33.09,
+        "transparent_pct": 66.48,
+        "semi_edge_pct": 0.43,
+        "content_bbox_xyxy": [
+          45,
+          219,
+          953,
+          804
+        ]
+      },
+      "raw_inpaint_drift": {
+        "bg_mae_255": 1.277,
+        "bg_psnr_db": 41.62,
+        "target_roi_mae_255": 24.613
+      },
+      "sprite_cost_usd": 0.039196,
+      "inpaint_cost_usd": 0.039108,
+      "source_method": "nb3_transparent_rgba+nb3_inpaint_plus_roi_composite",
+      "manually_corrected": false
+    }
+  ],
+  "room_states": {
+    "drawer_open": {
+      "web": "states/state_drawer_open.webp",
+      "raw_web": "states/state_drawer_open_raw.webp",
+      "drift": {
+        "bg_mae_255": 1.333,
+        "bg_psnr_db": 39.22,
+        "target_roi_mae_255": 5.513
+      },
+      "cost_usd": 0.038943,
+      "method": "nb3_image_edit+roi_composite"
+    },
+    "door_open": {
+      "web": "states/state_door_open.webp",
+      "raw_web": "states/state_door_open_raw.webp",
+      "drift": {
+        "bg_mae_255": 1.671,
+        "bg_psnr_db": 36.92,
+        "target_roi_mae_255": 16.879
+      },
+      "cost_usd": 0.040116,
+      "method": "nb3_image_edit+roi_composite"
+    },
+    "photo_backside": {
+      "web": "states/state_photo_backside.png",
+      "alpha": {
+        "mode": "RGBA",
+        "size": [
+          1152,
+          864
+        ],
+        "has_true_transparency": true,
+        "opaque_pct": 32.89,
+        "transparent_pct": 66.84,
+        "semi_edge_pct": 0.26,
+        "content_bbox_xyxy": [
+          273,
+          71,
+          877,
+          793
+        ]
+      },
+      "cost_usd": 0.040331,
+      "method": "nb3_transparent_clue_generation"
+    },
+    "key": {
+      "sprite_web": "states/sprite_key.png",
+      "alpha": {
+        "mode": "RGBA",
+        "size": [
+          1024,
+          1024
+        ],
+        "has_true_transparency": true,
+        "opaque_pct": 12.63,
+        "transparent_pct": 87.1,
+        "semi_edge_pct": 0.27,
+        "content_bbox_xyxy": [
+          196,
+          131,
+          915,
+          830
+        ]
+      },
+      "under_desk_taken_web": "states/state_under_desk_key_taken.webp",
+      "under_desk_drift": {
+        "bg_mae_255": 1.079,
+        "bg_psnr_db": 38.78,
+        "target_roi_mae_255": 0.0
+      },
+      "cost_usd": 0.07853,
+      "method": "nb3_transparent_sprite+nb3_inpaint_removal"
+    },
+    "lamp_off": {
+      "web": "states/state_lamp_off.webp",
+      "global_diff": {
+        "bg_mae_255": 2.568,
+        "bg_psnr_db": 33.85,
+        "target_roi_mae_255": 0.0
+      },
+      "cost_usd": 0.040427,
+      "method": "nb3_global_relight_lamp_off"
+    },
+    "desk_seated_no_photo": {
+      "web": "states/state_desk_seated_no_photo.webp",
+      "global_diff": {
+        "bg_mae_255": 1.484,
+        "bg_psnr_db": 29.64,
+        "target_roi_mae_255": 0.0
+      },
+      "cost_usd": 0.039765,
+      "method": "nb3_novel_view_object_removal"
+    }
+  },
+  "clue_assets": {
+    "coat_tag": {
+      "web": "clues/clue_coat_tag.png",
+      "transparent": true,
+      "cost_usd": 0.040486,
+      "cached": false
+    },
+    "typewriter_page": {
+      "web": "clues/clue_typewriter_page.webp",
+      "transparent": false,
+      "cost_usd": 0.041005,
+      "cached": false
+    },
+    "license_closeup": {
+      "web": "clues/clue_license_closeup.webp",
+      "transparent": false,
+      "cost_usd": 0.04145,
+      "cached": false
+    }
+  }
+}

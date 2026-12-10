@@ -1,0 +1,37 @@
+{
+  "image_size": {
+    "height": 1530,
+    "width": 2720
+  },
+  "num_segments": 1,
+  "segments": [
+    {
+      "id": 1,
+      "label": "bookshelf_case_binders",
+      "color_rgb": [
+        255,
+        255,
+        255
+      ],
+      "color_hex": "#FFFFFF",
+      "area_px": 125033,
+      "area_frac": 0.030044,
+      "bbox_xyxy": [
+        1289,
+        267,
+        1635,
+        723
+      ],
+      "bbox_yxyx_norm_1000": [
+        175,
+        474,
+        473,
+        601
+      ],
+      "interior_xy": [
+        1467,
+        487
+      ]
+    }
+  ]
+}

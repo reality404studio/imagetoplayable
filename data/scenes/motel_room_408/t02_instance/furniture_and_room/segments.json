@@ -1,0 +1,177 @@
+{
+  "image_size": {
+    "height": 756,
+    "width": 1344
+  },
+  "num_segments": 6,
+  "segments": [
+    {
+      "id": 1,
+      "label": "instance_1",
+      "color_rgb": [
+        255,
+        0,
+        70
+      ],
+      "color_hex": "#FF0046",
+      "area_px": 145325,
+      "area_frac": 0.143027,
+      "bbox_xyxy": [
+        24,
+        0,
+        284,
+        756
+      ],
+      "bbox_yxyx_norm_1000": [
+        0,
+        18,
+        1000,
+        211
+      ],
+      "interior_xy": [
+        161,
+        379
+      ]
+    },
+    {
+      "id": 2,
+      "label": "instance_2",
+      "color_rgb": [
+        254,
+        1,
+        254
+      ],
+      "color_hex": "#FE01FE",
+      "area_px": 43854,
+      "area_frac": 0.043161,
+      "bbox_xyxy": [
+        927,
+        312,
+        1323,
+        541
+      ],
+      "bbox_yxyx_norm_1000": [
+        413,
+        690,
+        716,
+        984
+      ],
+      "interior_xy": [
+        1110,
+        429
+      ]
+    },
+    {
+      "id": 3,
+      "label": "instance_3",
+      "color_rgb": [
+        0,
+        0,
+        254
+      ],
+      "color_hex": "#0000FE",
+      "area_px": 33455,
+      "area_frac": 0.032926,
+      "bbox_xyxy": [
+        302,
+        320,
+        457,
+        585
+      ],
+      "bbox_yxyx_norm_1000": [
+        423,
+        225,
+        774,
+        340
+      ],
+      "interior_xy": [
+        384,
+        450
+      ]
+    },
+    {
+      "id": 4,
+      "label": "instance_4",
+      "color_rgb": [
+        3,
+        253,
+        253
+      ],
+      "color_hex": "#03FDFD",
+      "area_px": 25636,
+      "area_frac": 0.025231,
+      "bbox_xyxy": [
+        1029,
+        412,
+        1242,
+        717
+      ],
+      "bbox_yxyx_norm_1000": [
+        545,
+        766,
+        948,
+        924
+      ],
+      "interior_xy": [
+        1131,
+        582
+      ]
+    },
+    {
+      "id": 5,
+      "label": "instance_5",
+      "color_rgb": [
+        4,
+        251,
+        1
+      ],
+      "color_hex": "#04FB01",
+      "area_px": 21256,
+      "area_frac": 0.02092,
+      "bbox_xyxy": [
+        772,
+        441,
+        1053,
+        709
+      ],
+      "bbox_yxyx_norm_1000": [
+        583,
+        574,
+        938,
+        783
+      ],
+      "interior_xy": [
+        942,
+        523
+      ]
+    },
+    {
+      "id": 6,
+      "label": "instance_6",
+      "color_rgb": [
+        253,
+        253,
+        1
+      ],
+      "color_hex": "#FDFD01",
+      "area_px": 14563,
+      "area_frac": 0.014333,
+      "bbox_xyxy": [
+        667,
+        378,
+        822,
+        638
+      ],
+      "bbox_yxyx_norm_1000": [
+        500,
+        496,
+        844,
+        612
+      ],
+      "interior_xy": [
+        745,
+        520
+      ]
+    }
+  ]
+}

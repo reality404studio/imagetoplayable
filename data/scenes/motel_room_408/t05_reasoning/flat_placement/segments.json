@@ -1,0 +1,37 @@
+{
+  "image_size": {
+    "height": 756,
+    "width": 1344
+  },
+  "num_segments": 1,
+  "segments": [
+    {
+      "id": 1,
+      "label": "flat_placement",
+      "color_rgb": [
+        255,
+        255,
+        255
+      ],
+      "color_hex": "#FFFFFF",
+      "area_px": 66853,
+      "area_frac": 0.065796,
+      "bbox_xyxy": [
+        301,
+        321,
+        1242,
+        717
+      ],
+      "bbox_yxyx_norm_1000": [
+        425,
+        224,
+        948,
+        924
+      ],
+      "interior_xy": [
+        784,
+        524
+      ]
+    }
+  ]
+}
