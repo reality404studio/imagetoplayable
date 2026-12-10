@@ -7,6 +7,13 @@ Includes:
 2. **Interactive WebGL2 Technical Sandbox** — real-time A/B verification of all **T01–T18** experiments at **52–60 FPS** (`detective_office` + zero-hardcode second room `motel_room_408`).
 3. **Full Automated Python Pipeline & Reproducible Colab Notebook**.
 
+## Live Demo (Cloudflare Workers)
+
+- **Playable Escape Room (`detective_office`)**: https://imagetoplayable.reality404studio.workers.dev/
+- **T18 Second-Room Generalization (`motel_room_408`)**: https://imagetoplayable.reality404studio.workers.dev/?scene=motel_room_408
+
+Deployed automatically via Cloudflare Workers Static Assets + Workers Builds (`web/wrangler.jsonc`, root directory `/web`).
+
 ---
 
 ## Quick Start (Local macOS / Linux)
