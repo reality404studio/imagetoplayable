@@ -1,5 +1,7 @@
 # PROJECT: THE WRONG MAN — Image-to-Playable-Room Prototype & Technical Validation
 
+![THE WRONG MAN — 1 Static 2D Illustration to Playable Escape Room](social/the_wrong_man_showcase.gif)
+
 An experimental prototype and scientific benchmark testing whether **Nano Banana 3 (`gemini-nano-banana-3`)** visual perception (Metric Depth, Surface Normals, Instance/Semantic/Referring/Reasoning/Point-Box/Steerable Segmentation) + image generation/editing can automate 3D game map authoring from a single static 2D image.
 
 Includes:
