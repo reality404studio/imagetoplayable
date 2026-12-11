@@ -962,14 +962,15 @@ export class DetectiveCharacter {
         const nativeDir = isCompactChair ? -1 : 1; // sit_chair_sw faces left (-1), sit_sofa_se faces right (+1)
         const sitFlipX = desiredDir !== nativeDir;
 
-        // Height-adaptive vertical alignment from actual compiled seat_height_m (sprite hip sits at ~0.445m)
+        // Height-adaptive vertical alignment from actual compiled seat_height_m (sprite hip sits at ~0.445m;
+        // supports low chairs ~0.42m up through tall motel beds ~0.65-0.70m without sinking into the mattress!)
         const seatH = seat?.seat_height_m ?? 0.45;
-        const offsetY = THREE.MathUtils.clamp(seatH - 0.445, -0.025, 0.065);
+        const offsetY = THREE.MathUtils.clamp(seatH - 0.445, -0.03, 0.28);
         // Facing-signed horizontal alignment so pelvis rests squarely over seat_center (never offset backwards)
-        const forwardAlignX = isCompactChair ? 0.055 : 0.10;
+        const forwardAlignX = isCompactChair ? 0.055 : 0.09;
         const offsetX = desiredDir * forwardAlignX;
-        // Subtle camera-ray clearance (6-8cm) keeps character on the seat without floating off in front of it
-        const offsetZ = isCompactChair ? 0.075 : 0.04;
+        // Subtle camera-ray clearance keeps hips cleanly on top of cushion/blanket folds without floating off
+        const offsetZ = isCompactChair ? 0.075 : 0.09;
 
         this.applySpriteFrame(sitFrames[0], sitFlipX, offsetY, breathe, offsetX, offsetZ);
         return;

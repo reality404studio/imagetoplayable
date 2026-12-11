@@ -930,14 +930,20 @@ def compile_scene(scene_id: str, char_radius_m: float = 0.20, cell_size_m: float
             pts_c_all = pts_world[valid_c]
             n_c_all = n_world[valid_c]
 
-            # Isolate ergonomic seat-pan band (0.28m..0.58m) when AI seatable mask also painted chair backrest/legs
-            pan_sel = (pts_c_all[:, 1] >= 0.28) & (pts_c_all[:, 1] <= 0.58)
-            if int(pan_sel.sum()) >= 35:
-                pts_c = pts_c_all[pan_sel]
-                n_c = n_c_all[pan_sel]
+            # Isolate true upward-facing horizontal top seat surface (n_world.y > 0.45) in [0.28, 0.80]m
+            # so vertical chair legs, backrests, and draped vertical bedsheets never drag seat_height down!
+            upward_pan_sel = (n_c_all[:, 1] > 0.45) & (pts_c_all[:, 1] >= 0.28) & (pts_c_all[:, 1] <= 0.80)
+            if int(upward_pan_sel.sum()) >= 35:
+                pts_c = pts_c_all[upward_pan_sel]
+                n_c = n_c_all[upward_pan_sel]
             else:
-                pts_c = pts_c_all
-                n_c = n_c_all
+                pan_sel = (pts_c_all[:, 1] >= 0.28) & (pts_c_all[:, 1] <= 0.65)
+                if int(pan_sel.sum()) >= 35:
+                    pts_c = pts_c_all[pan_sel]
+                    n_c = n_c_all[pan_sel]
+                else:
+                    pts_c = pts_c_all
+                    n_c = n_c_all
 
             seat_center = np.median(pts_c, axis=0)
             seat_height = float(seat_center[1])
