@@ -943,18 +943,35 @@ export class DetectiveCharacter {
       (this.state === 'standing_up' && this.transitionProgress <= 0.48);
 
     if (isSeatedPose) {
-      const seatId = this.targetSeat?.seat_id ?? '';
-      const isChair = seatId === 'seat_02' || seatId.includes('chair');
-      const sitAnim = isChair
+      const seat = this.targetSeat;
+      const seatSpan = seat?.seat_span_xz_m ?? 0.7;
+      const isCompactChair = seatSpan <= 1.05;
+      const sitAnim = isCompactChair
         ? (anims.sit_chair ?? anims.sit_sofa)
         : (anims.sit_sofa ?? anims.sit_chair);
       const sitFrames = sitAnim?.frames.default ?? [];
       if (sitFrames.length > 0) {
         const breathe = 1 + Math.sin(this.idleTime * 1.6) * 0.004;
-        const offsetX = sitAnim?.seat_offset_x_m ?? 0;
-        const offsetY = sitAnim?.seat_offset_y_m ?? 0;
-        const offsetZ = sitAnim?.seat_offset_z_m ?? 0;
-        this.applySpriteFrame(sitFrames[0], false, offsetY, breathe, offsetX, offsetZ);
+
+        // Project seat's 3D facing vector onto camera-right (vz, -vx) so seated sprite
+        // ALWAYS mirrors to match the physical orientation of ANY chair/sofa/bed in ANY room!
+        const seatFx = seat ? Math.sin(seat.facing_yaw_rad) : 1;
+        const seatFz = seat ? Math.cos(seat.facing_yaw_rad) : 0;
+        const screenDotRight = seatFx * vz - seatFz * vx;
+        const desiredDir = screenDotRight >= 0 ? 1 : -1; // +1 = screen-right, -1 = screen-left
+        const nativeDir = isCompactChair ? -1 : 1; // sit_chair_sw faces left (-1), sit_sofa_se faces right (+1)
+        const sitFlipX = desiredDir !== nativeDir;
+
+        // Height-adaptive vertical alignment from actual compiled seat_height_m (sprite hip sits at ~0.445m)
+        const seatH = seat?.seat_height_m ?? 0.45;
+        const offsetY = THREE.MathUtils.clamp(seatH - 0.445, -0.025, 0.065);
+        // Facing-signed horizontal alignment so pelvis rests squarely over seat_center (never offset backwards)
+        const forwardAlignX = isCompactChair ? 0.055 : 0.10;
+        const offsetX = desiredDir * forwardAlignX;
+        // Subtle camera-ray clearance (6-8cm) keeps character on the seat without floating off in front of it
+        const offsetZ = isCompactChair ? 0.075 : 0.04;
+
+        this.applySpriteFrame(sitFrames[0], sitFlipX, offsetY, breathe, offsetX, offsetZ);
         return;
       }
     }

@@ -323,77 +323,122 @@
         "seat_id": "seat_01",
         "parent_object_id": "furn_02",
         "seat_center": [
-          2.1519490223164377,
-          0.4945953028753707,
-          -3.5333766936354882
+          2.1874102777496085,
+          0.4619247500519187,
+          -3.8346926343104637
         ],
-        "seat_height_m": 0.4945953028753707,
-        "seat_span_xz_m": 3.048,
+        "seat_height_m": 0.4619247500519187,
+        "seat_span_xz_m": 1.414,
         "surface_normal": [
-          -0.17318162586903824,
-          0.2986125223726936,
-          0.9385300496569112
+          -0.44059867942585434,
+          0.12758565837112054,
+          0.8885914034813704
         ],
-        "surface_normal_tilt_deg": 72.62571294833606,
+        "surface_normal_tilt_deg": 82.66990107276442,
         "facing_direction": [
-          -0.8185320664763666,
+          -0.9935247766501025,
           0.0,
-          -0.574460822119254
+          0.11361557191848505
         ],
-        "facing_yaw_rad": -2.182741616288044,
+        "facing_yaw_rad": -1.4569348884492268,
         "approach_point": [
-          1.9250000000000003,
+          1.8249999999999997,
           0.0,
-          -3.4250000000000003
+          -3.8250000000000006
         ],
         "backrest_detected": true,
         "backrest_center": [
-          2.547282673729179,
-          0.9084410290665177,
-          -5.4095021168671655
+          2.5842840046144224,
+          0.7273684429005339,
+          -4.558081985635431
         ],
         "image_xy": [
-          1140.0,
-          472.0
+          1126.0,
+          430.0
         ],
-        "area_px_full": 53264,
+        "area_px_full": 27540,
         "source_method": "ai_reasoning_seatable+depth_normal+parent_backrest_geometry",
         "manually_corrected": false
       },
       {
         "seat_id": "seat_02",
+        "parent_object_id": "furn_04",
+        "seat_center": [
+          1.449566565303244,
+          0.42492563380359205,
+          -2.078404886629574
+        ],
+        "seat_height_m": 0.42492563380359205,
+        "seat_span_xz_m": 0.494,
+        "surface_normal": [
+          -0.24780238435868665,
+          0.7520908692284448,
+          0.6106989377855088
+        ],
+        "surface_normal_tilt_deg": 41.22817851743809,
+        "facing_direction": [
+          -0.9718981217015767,
+          0.0,
+          0.23540187134546567
+        ],
+        "facing_yaw_rad": -1.3331642881668322,
+        "approach_point": [
+          1.9250000000000003,
+          0.0,
+          -2.1750000000000003
+        ],
+        "backrest_detected": true,
+        "backrest_center": [
+          1.650871317434819,
+          0.8528680216076348,
+          -2.127162584894844
+        ],
+        "image_xy": [
+          1154.0,
+          578.0
+        ],
+        "area_px_full": 25032,
+        "source_method": "ai_reasoning_seatable+depth_normal+parent_backrest_geometry",
+        "manually_corrected": false
+      },
+      {
+        "seat_id": "seat_03",
         "parent_object_id": "furn_06",
         "seat_center": [
-          0.24416398109175946,
-          0.4278277735693005,
-          -2.820581516996928
+          0.2814962424077243,
+          0.42705608085876723,
+          -2.769881882000596
         ],
-        "seat_height_m": 0.4278277735693005,
-        "seat_span_xz_m": 0.658,
+        "seat_height_m": 0.42705608085876723,
+        "seat_span_xz_m": 0.597,
         "surface_normal": [
-          -0.005384075630532971,
-          0.07579625099576015,
-          0.9971087760760414
+          -0.017421236948434338,
+          0.12481537326820256,
+          0.9920270123109727
         ],
-        "surface_normal_tilt_deg": 85.65302563984199,
+        "surface_normal_tilt_deg": 82.82990605062375,
         "facing_direction": [
-          -0.39319074142130456,
+          0.7431481733032783,
           0.0,
-          0.9194569018579514
+          0.6691268882028284
         ],
-        "facing_yaw_rad": -0.4040992841565553,
+        "facing_yaw_rad": 0.8377630442184559,
         "approach_point": [
           0.07499999999999973,
           0.0,
           -2.4250000000000003
         ],
-        "backrest_detected": false,
-        "backrest_center": null,
+        "backrest_detected": true,
+        "backrest_center": [
+          0.12096188130295982,
+          0.8859269015256586,
+          -2.9144262156268095
+        ],
         "image_xy": [
           728.0,
           514.0
         ],
-        "area_px_full": 14660,
+        "area_px_full": 14040,
         "source_method": "ai_reasoning_seatable+depth_normal+parent_backrest_geometry",
         "manually_corrected": false
       }
@@ -660,40 +705,40 @@
             "seat_id": "seat_01",
             "parent_object_id": "furn_02",
             "seat_center": [
-              2.1519490223164377,
-              0.4945953028753707,
-              -3.5333766936354882
+              2.1874102777496085,
+              0.4619247500519187,
+              -3.8346926343104637
             ],
-            "seat_height_m": 0.4945953028753707,
-            "seat_span_xz_m": 3.048,
+            "seat_height_m": 0.4619247500519187,
+            "seat_span_xz_m": 1.414,
             "surface_normal": [
-              -0.17318162586903824,
-              0.2986125223726936,
-              0.9385300496569112
+              -0.44059867942585434,
+              0.12758565837112054,
+              0.8885914034813704
             ],
-            "surface_normal_tilt_deg": 72.62571294833606,
+            "surface_normal_tilt_deg": 82.66990107276442,
             "facing_direction": [
-              -0.8185320664763666,
+              -0.9935247766501025,
               0.0,
-              -0.574460822119254
+              0.11361557191848505
             ],
-            "facing_yaw_rad": -2.182741616288044,
+            "facing_yaw_rad": -1.4569348884492268,
             "approach_point": [
-              1.9250000000000003,
+              1.8249999999999997,
               0.0,
-              -3.4250000000000003
+              -3.8250000000000006
             ],
             "backrest_detected": true,
             "backrest_center": [
-              2.547282673729179,
-              0.9084410290665177,
-              -5.4095021168671655
+              2.5842840046144224,
+              0.7273684429005339,
+              -4.558081985635431
             ],
             "image_xy": [
-              1140.0,
-              472.0
+              1126.0,
+              430.0
             ],
-            "area_px_full": 53264,
+            "area_px_full": 27540,
             "source_method": "ai_reasoning_seatable+depth_normal+parent_backrest_geometry",
             "manually_corrected": false
           }
@@ -866,7 +911,49 @@
           -2.1750000000000003
         ],
         "stand_yaw_rad": -1.3482796223827556,
-        "seat_anchors": []
+        "seat_anchors": [
+          {
+            "seat_id": "seat_02",
+            "parent_object_id": "furn_04",
+            "seat_center": [
+              1.449566565303244,
+              0.42492563380359205,
+              -2.078404886629574
+            ],
+            "seat_height_m": 0.42492563380359205,
+            "seat_span_xz_m": 0.494,
+            "surface_normal": [
+              -0.24780238435868665,
+              0.7520908692284448,
+              0.6106989377855088
+            ],
+            "surface_normal_tilt_deg": 41.22817851743809,
+            "facing_direction": [
+              -0.9718981217015767,
+              0.0,
+              0.23540187134546567
+            ],
+            "facing_yaw_rad": -1.3331642881668322,
+            "approach_point": [
+              1.9250000000000003,
+              0.0,
+              -2.1750000000000003
+            ],
+            "backrest_detected": true,
+            "backrest_center": [
+              1.650871317434819,
+              0.8528680216076348,
+              -2.127162584894844
+            ],
+            "image_xy": [
+              1154.0,
+              578.0
+            ],
+            "area_px_full": 25032,
+            "source_method": "ai_reasoning_seatable+depth_normal+parent_backrest_geometry",
+            "manually_corrected": false
+          }
+        ]
       },
       "available_states": [
         "default"
@@ -1040,39 +1127,43 @@
         "stand_yaw_rad": 2.7383177574573927,
         "seat_anchors": [
           {
-            "seat_id": "seat_02",
+            "seat_id": "seat_03",
             "parent_object_id": "furn_06",
             "seat_center": [
-              0.24416398109175946,
-              0.4278277735693005,
-              -2.820581516996928
+              0.2814962424077243,
+              0.42705608085876723,
+              -2.769881882000596
             ],
-            "seat_height_m": 0.4278277735693005,
-            "seat_span_xz_m": 0.658,
+            "seat_height_m": 0.42705608085876723,
+            "seat_span_xz_m": 0.597,
             "surface_normal": [
-              -0.005384075630532971,
-              0.07579625099576015,
-              0.9971087760760414
+              -0.017421236948434338,
+              0.12481537326820256,
+              0.9920270123109727
             ],
-            "surface_normal_tilt_deg": 85.65302563984199,
+            "surface_normal_tilt_deg": 82.82990605062375,
             "facing_direction": [
-              -0.39319074142130456,
+              0.7431481733032783,
               0.0,
-              0.9194569018579514
+              0.6691268882028284
             ],
-            "facing_yaw_rad": -0.4040992841565553,
+            "facing_yaw_rad": 0.8377630442184559,
             "approach_point": [
               0.07499999999999973,
               0.0,
               -2.4250000000000003
             ],
-            "backrest_detected": false,
-            "backrest_center": null,
+            "backrest_detected": true,
+            "backrest_center": [
+              0.12096188130295982,
+              0.8859269015256586,
+              -2.9144262156268095
+            ],
             "image_xy": [
               728.0,
               514.0
             ],
-            "area_px_full": 14660,
+            "area_px_full": 14040,
             "source_method": "ai_reasoning_seatable+depth_normal+parent_backrest_geometry",
             "manually_corrected": false
           }
@@ -1615,7 +1706,7 @@
     }
   ],
   "extraction_metadata": {
-    "compiled_at_unix": 1796864326,
+    "compiled_at_unix": 1796959219,
     "compiler_script": "pipeline/phase3_compile.py",
     "api_calls_used_in_phase3": 0,
     "calibration_summary": {

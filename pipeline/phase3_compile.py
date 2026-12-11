@@ -895,26 +895,27 @@ def compile_scene(scene_id: str, char_radius_m: float = 0.20, cell_size_m: float
     if "seatable_surfaces" in reasoning_masks:
         seat_mask_full = reasoning_masks["seatable_surfaces"]
         seat_mask_sub = seat_mask_full[::stride, ::stride][:hs, :ws]
-        seat_cc, seat_n = ndimage.label(seat_mask_sub)
+        # Split seatable pixels by parent furniture instance FIRST so visually overlapping seats
+        # (e.g., a chair in front of a bed in 2D image space) never merge into one floating anchor!
         min_seat_px = int(hs * ws * 0.0008)
         inst_furn_sub = inst_furn_map[::stride, ::stride][:hs, :ws]
 
-        # Group seatable components by parent furniture instance so armrests don't split one chair into 2 seats
         grouped_seats: dict[int, np.ndarray] = {}
-        orphan_idx = -1
-        for cid in range(1, seat_n + 1):
-            cmask = seat_cc == cid
-            if int(cmask.sum()) < min_seat_px:
-                continue
-            overlaps = inst_furn_sub[cmask]
-            overlaps = overlaps[overlaps > 0]
-            parent_id = int(np.bincount(overlaps).argmax()) if len(overlaps) > 0 else orphan_idx
-            if parent_id == orphan_idx:
-                orphan_idx -= 1
-            if parent_id in grouped_seats:
-                grouped_seats[parent_id] |= cmask
-            else:
-                grouped_seats[parent_id] = cmask.copy()
+        for fid in sorted(int(v) for v in np.unique(inst_furn_sub) if int(v) > 0):
+            ov = seat_mask_sub & (inst_furn_sub == fid)
+            if int(ov.sum()) >= min_seat_px:
+                grouped_seats[fid] = ov
+
+        # Also preserve any large orphan seatable blobs not covered by a furniture instance
+        orphan_mask = seat_mask_sub & (inst_furn_sub == 0)
+        if int(orphan_mask.sum()) >= min_seat_px:
+            occ, on = ndimage.label(orphan_mask)
+            orphan_idx = -1
+            for cid in range(1, on + 1):
+                cm = occ == cid
+                if int(cm.sum()) >= min_seat_px:
+                    grouped_seats[orphan_idx] = cm
+                    orphan_idx -= 1
 
         # Precompute walkable XZ coordinates for open-side disambiguation
         nav_rr, nav_cc = np.nonzero(active_nav)
@@ -926,8 +927,17 @@ def compile_scene(scene_id: str, char_radius_m: float = 0.20, cell_size_m: float
             valid_c = cmask & (~flying_sub) & np.isfinite(d_sub) & (d_sub < 12.0)
             if valid_c.sum() < 30:
                 valid_c = cmask
-            pts_c = pts_world[valid_c]
-            n_c = n_world[valid_c]
+            pts_c_all = pts_world[valid_c]
+            n_c_all = n_world[valid_c]
+
+            # Isolate ergonomic seat-pan band (0.28m..0.58m) when AI seatable mask also painted chair backrest/legs
+            pan_sel = (pts_c_all[:, 1] >= 0.28) & (pts_c_all[:, 1] <= 0.58)
+            if int(pan_sel.sum()) >= 35:
+                pts_c = pts_c_all[pan_sel]
+                n_c = n_c_all[pan_sel]
+            else:
+                pts_c = pts_c_all
+                n_c = n_c_all
 
             seat_center = np.median(pts_c, axis=0)
             seat_height = float(seat_center[1])
@@ -947,35 +957,45 @@ def compile_scene(scene_id: str, char_radius_m: float = 0.20, cell_size_m: float
                     if np.linalg.norm(vw) > 0.05:
                         vec_to_walkable = vw / np.linalg.norm(vw)
 
-            # Determine seat span to distinguish wide sofas against walls vs compact chairs
+            # Determine seat span to distinguish wide sofas/beds against walls vs compact chairs
             seat_span_xz = float(np.hypot(
                 np.percentile(pts_c[:, 0], 92) - np.percentile(pts_c[:, 0], 8),
                 np.percentile(pts_c[:, 2], 92) - np.percentile(pts_c[:, 2], 8),
             ))
 
-            # Compute facing direction via backrest centroid above seat within parent furniture
+            # Compute facing direction via backrest centroid strictly above seat pan within parent furniture
+            # (do NOT subtract cmask, since T05 seatable_surfaces often covers the entire chair including backrest!)
             backrest_found = False
             backrest_center = None
             facing_vec = None
             if parent_furn_id > 0:
                 parent_mask = (inst_furn_sub == parent_furn_id) & (~flying_sub) & np.isfinite(d_sub) & (d_sub < 12.0)
-                upper_mask = parent_mask & (y_world > seat_height + 0.14) & (~cmask)
-                if upper_mask.sum() >= 60:
+                upper_mask = parent_mask & (y_world > seat_height + 0.12)
+                if upper_mask.sum() >= 35:
                     b_pts = pts_world[upper_mask]
-                    # For wide sofas/benches (span > 1.05m), a couch faces perpendicular to its long cushion axis
-                    # toward the open walkable floor (robust against rolled armrests near camera).
-                    # For compact chairs (span <= 1.05m), isolate top 45% tallest backrest pixels.
+                    # For wide sofas/beds (span > 1.05m), compute principal long axis from the FULL parent furniture
+                    # footprint (so deep beds whose rear duvet exceeds 0.58m still align along their true long axis),
+                    # face perpendicular toward the open walkable floor, and place deep beds on their open side edge!
                     if seat_span_xz > 1.05 and vec_to_walkable is not None:
-                        seat_xz = pts_c[:, [0, 2]] - seat_center[[0, 2]]
-                        cov = np.cov(seat_xz.T)
+                        p_all_pts = pts_world[parent_mask]
+                        p_all_xz = p_all_pts[:, [0, 2]] - np.median(p_all_pts[:, [0, 2]], axis=0)
+                        cov = np.cov(p_all_xz.T)
                         eigvals, eigvecs = np.linalg.eigh(cov)
-                        long_axis = eigvecs[:, -1]  # principal axis of couch cushion
+                        long_axis = eigvecs[:, -1]
                         perp = np.array([-long_axis[1], long_axis[0]], dtype=np.float64)
                         perp /= np.linalg.norm(perp) + 1e-8
                         if perp[0] * vec_to_walkable[0] + perp[1] * vec_to_walkable[2] < 0:
                             perp = -perp
                         facing_vec = np.array([perp[0], 0.0, perp[1]], dtype=np.float64)
-                        # Record backrest centroid on the opposite (-facing_vec) side for transparency
+                        # If the wide surface is very deep along facing (e.g. a double bed > 0.95m deep),
+                        # seat the character cleanly along its accessible open-room edge so legs reach the floor.
+                        proj_p = (pts_c[:, 0] - seat_center[0]) * perp[0] + (pts_c[:, 2] - seat_center[2]) * perp[1]
+                        depth_span = float(np.percentile(proj_p, 92) - np.percentile(proj_p, 8))
+                        if depth_span > 0.95:
+                            edge_pts = pts_c[proj_p >= float(np.percentile(proj_p, 65))]
+                            if len(edge_pts) >= 25:
+                                seat_center = np.median(edge_pts, axis=0)
+                                seat_height = float(seat_center[1])
                         rel_xz = b_pts[:, [0, 2]] - seat_center[[0, 2]]
                         rear_pts = b_pts[(rel_xz[:, 0] * perp[0] + rel_xz[:, 1] * perp[1]) < 0.0]
                         backrest_center = np.median(rear_pts, axis=0) if len(rear_pts) >= 20 else np.median(b_pts, axis=0)
@@ -983,12 +1003,12 @@ def compile_scene(scene_id: str, char_radius_m: float = 0.20, cell_size_m: float
                     else:
                         y_cut = float(np.percentile(b_pts[:, 1], 55))
                         tall_pts = b_pts[b_pts[:, 1] >= y_cut]
-                        if len(tall_pts) >= 40:
+                        if len(tall_pts) >= 25:
                             b_pts = tall_pts
                         backrest_center = np.median(b_pts, axis=0)
                         f_xz = np.array([seat_center[0] - backrest_center[0], 0.0, seat_center[2] - backrest_center[2]])
                         fn = float(np.linalg.norm(f_xz))
-                        if fn > 0.05:
+                        if fn > 0.04:
                             facing_vec = f_xz / fn
                             backrest_found = True
 
