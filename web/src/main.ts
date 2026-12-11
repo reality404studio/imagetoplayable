@@ -168,6 +168,7 @@ async function bootstrap(): Promise<void> {
       z: defaultSpawnTarget[1],
     };
   const detective = new DetectiveCharacter(spawnSnap.x, spawnSnap.z, 0.22);
+  detective.setSceneObjects(loaded.scene.objects);
   foregroundScene.add(detective.group);
 
   let characterStyle: CharacterRenderStyle = '25d_sprite';

@@ -3,6 +3,7 @@ import type {
   CharacterRenderStyle,
   CharacterState,
   RelightingState,
+  SceneObject,
   SeatingAnchor,
   SpriteAtlasManifest,
   SpriteDirection5,
@@ -86,12 +87,14 @@ const VOLUMETRIC_SPRITE_VERTEX = /* glsl */ `
 uniform vec4 uUvRect;
 
 out vec2 vUv;
+out vec2 vCellUv;
 out vec3 vWorldPos;
 out vec3 vSpriteRightWorld;
 out vec3 vSpriteUpWorld;
 out vec3 vSpriteFwdWorld;
 
 void main() {
+  vCellUv = uv;
   vUv = uv * uUvRect.zw + uUvRect.xy;
   vec4 wp = modelMatrix * vec4(position, 1.0);
   vWorldPos = wp.xyz;
@@ -108,6 +111,7 @@ precision highp float;
 uniform sampler2D uMap;
 uniform sampler2D uDepthMap;
 uniform sampler2D uNormalMap;
+uniform vec4 uUvRect;
 
 uniform mat4 uViewMat;
 uniform mat4 uProjMat;
@@ -130,6 +134,7 @@ uniform vec3 uFlashlightColor;
 uniform float uFlashlightIntensity;
 
 in vec2 vUv;
+in vec2 vCellUv;
 in vec3 vWorldPos;
 in vec3 vSpriteRightWorld;
 in vec3 vSpriteUpWorld;
@@ -146,13 +151,48 @@ vec3 linearToSrgb(vec3 c) {
 
 void main() {
   vec4 texel = texture(uMap, vUv);
-  if (texel.a < 0.45) {
+  if (texel.a < 0.14) {
     discard;
   }
 
-  // 1. Per-pixel 2.5D Volumetric Depth Offset (NB3 PVP Depth -> hardware gl_FragDepth)
+  // 1. Edge-Safe Per-Pixel 2.5D Volumetric Depth Offset (NB3 PVP Depth -> hardware gl_FragDepth)
+  // Prevent background depth=0 from bleeding into anti-aliased silhouette edges via LinearFilter,
+  // which previously caused jagged -0.35m Z-cutting along seated butt/chair/prop contact seams!
   float dEnc = texture(uDepthMap, vUv).r;
+  if (texel.a < 0.96 || dEnc < 0.08) {
+    vec2 stepUv = vec2(0.0055, 0.0042) * uUvRect.zw;
+    vec2 uvLo = uUvRect.xy + vec2(0.0005);
+    vec2 uvHi = uUvRect.xy + uUvRect.zw - vec2(0.0005);
+    float dSafe = (texel.a > 0.85 && dEnc >= 0.08) ? dEnc : 0.0;
+    vec2 offs[8];
+    offs[0] = vec2( stepUv.x,  0.0);
+    offs[1] = vec2(-stepUv.x,  0.0);
+    offs[2] = vec2( 0.0,  stepUv.y);
+    offs[3] = vec2( 0.0, -stepUv.y);
+    offs[4] = vec2( stepUv.x * 1.8,  stepUv.y * 1.8);
+    offs[5] = vec2(-stepUv.x * 1.8,  stepUv.y * 1.8);
+    offs[6] = vec2( stepUv.x * 1.8, -stepUv.y * 1.8);
+    offs[7] = vec2(-stepUv.x * 1.8, -stepUv.y * 1.8);
+    for (int i = 0; i < 8; i++) {
+      vec2 suv = clamp(vUv + offs[i], uvLo, uvHi);
+      if (texture(uMap, suv).a > 0.82) {
+        float dn = texture(uDepthMap, suv).r;
+        if (dn >= 0.08) {
+          dSafe = max(dSafe, dn);
+        }
+      }
+    }
+    dEnc = (dSafe >= 0.08) ? dSafe : 0.5;
+  }
+
   float relFwdM = (dEnc - 0.5) * 2.0 * uDepthMaxHalfM * uVolumeDepthEnabled;
+
+  // Foot-zone floor clamp: prevent the far/back shoe from recessing up to -20cm below the floor plane
+  // and getting clipped with black holes by the floorboard depth buffer!
+  float footZone = 1.0 - smoothstep(0.07, 0.22, vCellUv.y);
+  float minRelFwd = mix(-uDepthMaxHalfM, -0.025, footZone);
+  relFwdM = max(relFwdM, minRelFwd);
+
   vec3 surfWorldPos = vWorldPos + vSpriteFwdWorld * relFwdM;
 
   vec4 clip = uProjMat * uViewMat * vec4(surfWorldPos, 1.0);
@@ -201,7 +241,9 @@ void main() {
     outLin = outLin / (vec3(1.0) + outLin * 0.16);
   }
 
-  fragColor = vec4(linearToSrgb(outLin), uFadeOpacity);
+  // Smooth anti-aliased silhouette alpha (eliminates harsh opaque cutout halos along edges!)
+  float smoothAlpha = smoothstep(0.14, 0.90, texel.a) * uFadeOpacity;
+  fragColor = vec4(linearToSrgb(outLin), smoothAlpha);
 }
 `;
 
@@ -261,6 +303,7 @@ export class DetectiveCharacter {
 
   private renderStyle: CharacterRenderStyle = '25d_sprite';
   private spriteAtlas: SpriteAtlasManifest | null = null;
+  private sceneProps: SceneObject[] = [];
   private spriteTextures = new Map<string, THREE.Texture>();
   private spriteDepthTextures = new Map<string, THREE.Texture>();
   private spriteNormalTextures = new Map<string, THREE.Texture>();
@@ -429,7 +472,7 @@ export class DetectiveCharacter {
         uFlashlightColor: { value: new THREE.Color('#ffe9c4') },
         uFlashlightIntensity: { value: 2.0 },
       },
-      transparent: false,
+      transparent: true,
       depthWrite: true,
       depthTest: true,
       side: THREE.DoubleSide,
@@ -681,6 +724,47 @@ export class DetectiveCharacter {
 
   setVolumeDepthEnabled(enabled: boolean): void {
     this.spriteMat.uniforms.uVolumeDepthEnabled.value = enabled ? 1.0 : 0.0;
+  }
+
+  setSceneObjects(objects: SceneObject[]): void {
+    this.sceneProps = objects.filter((o) => o.group === 'prop');
+  }
+
+  /**
+   * Detect whether any non-flat 3D prop (e.g. open briefcase, telephone, typewriter, lamp)
+   * occupies the forward hand-reach zone directly in front of a compact chair so the sitter
+   * automatically switches from arms-extended desk reach to a clean hands-on-lap pose.
+   */
+  private hasFrontPropObstruction(seat: SeatingAnchor): boolean {
+    if (this.sceneProps.length === 0) return false;
+    const fx = Math.sin(seat.facing_yaw_rad);
+    const fz = Math.cos(seat.facing_yaw_rad);
+    const rx = fz;
+    const rz = -fx;
+    const [sx, sy, sz] = seat.seat_center;
+    const seatY = seat.seat_height_m ?? sy;
+
+    for (const prop of this.sceneProps) {
+      const [px, py, pz] = prop.position;
+      const [dw, dh, dd] = prop.dimensions;
+      // Ignore flat papers/folders lying flush on the table (< 10cm tall)
+      if (dh < 0.10) continue;
+      const propTop = py + dh * 0.5;
+      const propBot = py - dh * 0.5;
+      // Must overlap seated hand-reach elevation band above the seat pan
+      if (propTop < seatY + 0.28 || propBot > seatY + 0.65) continue;
+
+      const dx = px - sx;
+      const dz = pz - sz;
+      const fwd = dx * fx + dz * fz;
+      const lat = Math.abs(dx * rx + dz * rz);
+      const halfRad = 0.5 * Math.hypot(dw, dd);
+
+      if (fwd > 0.14 && fwd - halfRad < 0.58 && lat < 0.28 + halfRad * 0.6) {
+        return true;
+      }
+    }
+    return false;
   }
 
   async loadSpriteAtlas(baseUrl = '/characters/detective_25d'): Promise<boolean> {
@@ -946,7 +1030,10 @@ export class DetectiveCharacter {
       const seat = this.targetSeat;
       const seatSpan = seat?.seat_span_xz_m ?? 0.7;
       const isCompactChair = seatSpan <= 1.05;
-      const sitAnim = isCompactChair
+      // Automatically switch from forward desk-reach arms (`sit_chair`) to clean hands-on-lap (`sit_sofa`)
+      // whenever a bulky 3D prop (briefcase, telephone, etc.) occupies the tabletop right in front of the chair!
+      const useDeskReachPose = isCompactChair && !(seat ? this.hasFrontPropObstruction(seat) : false);
+      const sitAnim = useDeskReachPose
         ? (anims.sit_chair ?? anims.sit_sofa)
         : (anims.sit_sofa ?? anims.sit_chair);
       const sitFrames = sitAnim?.frames.default ?? [];
@@ -959,7 +1046,8 @@ export class DetectiveCharacter {
         const seatFz = seat ? Math.cos(seat.facing_yaw_rad) : 0;
         const screenDotRight = seatFx * vz - seatFz * vx;
         const desiredDir = screenDotRight >= 0 ? 1 : -1; // +1 = screen-right, -1 = screen-left
-        const nativeDir = isCompactChair ? -1 : 1; // sit_chair_sw faces left (-1), sit_sofa_se faces right (+1)
+        // Base native facing direction on the ACTUAL sprite chosen (sit_chair_sw faces left -1, sit_sofa_se faces right +1)
+        const nativeDir = useDeskReachPose ? -1 : 1;
         const sitFlipX = desiredDir !== nativeDir;
 
         // Height-adaptive vertical alignment from actual compiled seat_height_m (sprite hip sits at ~0.445m;
@@ -1055,7 +1143,7 @@ export class DetectiveCharacter {
     this.fadeOpacity = Math.max(0, Math.min(1, alpha));
     this.group.visible = this.fadeOpacity > 0.01;
     this.spriteMat.uniforms.uFadeOpacity.value = this.fadeOpacity;
-    this.spriteMat.transparent = this.fadeOpacity < 0.99;
+    this.spriteMat.transparent = true;
     this.shadowMat.opacity = 0.85 * this.fadeOpacity;
     this.blockRig.traverse((obj) => {
       if (obj instanceof THREE.Mesh && obj.material instanceof THREE.MeshStandardMaterial) {
